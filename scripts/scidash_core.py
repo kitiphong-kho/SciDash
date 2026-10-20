@@ -1,4 +1,5 @@
 """Shared Scopus fetching/normalization logic used by both the sync job and the web server."""
+import html
 import json
 import os
 import re
@@ -15,6 +16,14 @@ ROOT = Path(__file__).resolve().parents[1]
 SCOPUS_ENDPOINT = "https://api.elsevier.com/content/search/scopus"
 SERIAL_TITLE_ENDPOINT = "https://api.elsevier.com/content/serial/title"
 ABSTRACT_RETRIEVAL_ENDPOINT = "https://api.elsevier.com/content/abstract/eid"
+CROSSREF_WORKS_ENDPOINT = "https://api.crossref.org/works"
+CROSSREF_USER_AGENT = "SciDash/1.0 (https://github.com/kitiphong-kho/SciDash)"
+GNFINDER_ENDPOINT = "https://finder.globalnames.org/api/v1/find"
+# APA italicises genus and below; family and higher ranks stay roman.
+ITALIC_RANKS = {"genus", "subgenus", "species", "subspecies", "variety", "form"}
+# Verified genus names that, in these titles, are ordinary words (e.g. "Gut Microbiota").
+SCIENTIFIC_NAME_EXCLUDE = {"microbiota"}
+LOOKUP_CACHE_FIELDS = ("crossrefChecked", "titleItalics", "sciNamesChecked", "titleSciNames")
 AFFILIATION_WIDE_QUERY = 'AFFIL("Mae Fah Luang University") AND AFFIL("School of Science")'
 STAFF_SOURCE_URLS = {
     "Chemistry": "https://science.mfu.ac.th/en/sci-staff/sci-academic-staff/sci-staff-chemistry.html",
@@ -602,13 +611,212 @@ def extract_corresponding_author_names(payload):
     return names
 
 
+def extract_bibliographic_details(payload):
+    """Returns {volume, issue, pages, articleNumber} parsed from Scopus Abstract
+    Retrieval's head.source.volisspag block, for APA-style citation export.
+    Journals that use continuous page ranges populate pages; article-number-only
+    journals (e.g. Scientific Reports) populate articleNumber instead. Any field
+    not present on the record is omitted."""
+    if not payload:
+        return {}
+
+    source = (
+        payload.get("abstracts-retrieval-response", {})
+        .get("item", {})
+        .get("bibrecord", {})
+        .get("head", {})
+        .get("source", {})
+    )
+    volisspag = source.get("volisspag", {}) or {}
+    voliss = volisspag.get("voliss", {}) or {}
+    pagerange = volisspag.get("pagerange", {}) or {}
+
+    details = {}
+    volume = text_value(voliss.get("@volume"))
+    if volume:
+        details["volume"] = volume
+    issue = text_value(voliss.get("@issue"))
+    if issue:
+        details["issue"] = issue
+    first_page = text_value(pagerange.get("@first"))
+    last_page = text_value(pagerange.get("@last"))
+    if first_page:
+        details["pages"] = f"{first_page}-{last_page}" if last_page and last_page != first_page else first_page
+    article_number = text_value(source.get("article-number"))
+    if article_number:
+        details["articleNumber"] = article_number
+    return details
+
+
+def request_crossref_title(doi):
+    """Returns the publisher-deposited title (may contain <i>/<italic> markup),
+    "" when Crossref has no record for the DOI, or None on a transient failure
+    so the lookup is retried next sync."""
+    url = f"{CROSSREF_WORKS_ENDPOINT}/{urllib.parse.quote(doi)}"
+    request = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": CROSSREF_USER_AGENT})
+    cert_file = os.environ.get("SSL_CERT_FILE") or "/etc/ssl/cert.pem"
+    context = ssl.create_default_context(cafile=cert_file if Path(cert_file).exists() else None)
+
+    for attempt in range(2):
+        try:
+            with urllib.request.urlopen(request, timeout=25, context=context) as response:
+                titles = json.loads(response.read().decode("utf-8")).get("message", {}).get("title") or []
+                return titles[0] if titles else ""
+        except urllib.error.HTTPError as error:
+            if error.code == 404:
+                return ""
+            if error.code not in (429, 500, 502, 503, 504) or attempt == 1:
+                return None
+            time.sleep(2)
+        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError):
+            if attempt == 1:
+                return None
+            time.sleep(2)
+    return None
+
+
+def extract_italic_phrases(raw_title):
+    phrases = []
+    for match in re.finditer(r"<(i|italic|em)\b[^>]*>(.*?)</\1\s*>", raw_title or "", re.IGNORECASE | re.DOTALL):
+        text = re.sub(r"<[^>]+>", "", match.group(2))
+        text = re.sub(r"\s+", " ", html.unescape(text)).strip(" .,;:")
+        if text and text not in phrases:
+            phrases.append(text)
+    return phrases
+
+
+def build_title_html(title, italic_phrases):
+    """Wraps each phrase's occurrences in the (Scopus) title with <i>, escaping
+    everything else. Italics are applied onto the Scopus wording rather than
+    adopting Crossref's title, so the title text itself never changes."""
+    if not title or not italic_phrases:
+        return None
+    spans = []
+    for phrase in sorted(italic_phrases, key=len, reverse=True):
+        pattern = re.compile(r"(?<![\w-])" + re.escape(phrase) + r"(?![\w-])", re.IGNORECASE)
+        for match in pattern.finditer(title):
+            if all(match.end() <= start or match.start() >= end for start, end in spans):
+                spans.append((match.start(), match.end()))
+    if not spans:
+        return None
+
+    parts, cursor = [], 0
+    for start, end in sorted(spans):
+        parts.append(html.escape(title[cursor:start], quote=False))
+        parts.append(f"<i>{html.escape(title[start:end], quote=False)}</i>")
+        cursor = end
+    parts.append(html.escape(title[cursor:], quote=False))
+    return "".join(parts)
+
+
+def request_gnfinder(text):
+    request = urllib.request.Request(
+        GNFINDER_ENDPOINT,
+        data=json.dumps({"text": text, "verification": True}).encode("utf-8"),
+        headers={"Content-Type": "application/json", "Accept": "application/json", "User-Agent": CROSSREF_USER_AGENT},
+    )
+    cert_file = os.environ.get("SSL_CERT_FILE") or "/etc/ssl/cert.pem"
+    context = ssl.create_default_context(cafile=cert_file if Path(cert_file).exists() else None)
+    for attempt in range(2):
+        try:
+            with urllib.request.urlopen(request, timeout=120, context=context) as response:
+                return json.loads(response.read().decode("utf-8")).get("names") or []
+        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError):
+            if attempt == 1:
+                return None
+            time.sleep(3)
+    return None
+
+
+def is_italic_scientific_name(found):
+    verification = found.get("verification") or {}
+    if verification.get("matchType") not in ("Exact", "Fuzzy", "PartialExact"):
+        return False
+    if str(found.get("name", "")).lower() in SCIENTIFIC_NAME_EXCLUDE:
+        return False
+    if (found.get("cardinality") or 0) >= 2:
+        return True
+    ranks = ((verification.get("bestResult") or {}).get("classificationRanks") or "").split("|")
+    return ranks[-1] in ITALIC_RANKS
+
+
+def enrich_publications_with_scientific_names(publications, batch_size=150):
+    """Finds scientific names in titles with Global Names Finder, which verifies
+    candidates against taxonomic databases (Catalogue of Life etc.), and keeps
+    genus-and-below names for italics. Each title is checked once
+    (sciNamesChecked); a failed batch is simply retried next sync."""
+    pending = [p for p in publications if p.get("title") and not p.get("sciNamesChecked")]
+    for offset in range(0, len(pending), batch_size):
+        batch = pending[offset:offset + batch_size]
+        starts, cursor = [], 0
+        for publication in batch:
+            starts.append(cursor)
+            cursor += len(publication["title"]) + 2
+        text = "\n\n".join(p["title"] for p in batch)
+
+        found_names = request_gnfinder(text)
+        if found_names is None:
+            continue
+
+        names_by_index = {}
+        for found in found_names:
+            if not is_italic_scientific_name(found):
+                continue
+            start, end = found.get("start"), found.get("end")
+            if start is None or end is None:
+                continue
+            index = max(i for i, s in enumerate(starts) if s <= start)
+            name = text[start:end].strip("  ()[],.;:\"'“”")
+            if name:
+                names_by_index.setdefault(index, [])
+                if name not in names_by_index[index]:
+                    names_by_index[index].append(name)
+
+        for index, publication in enumerate(batch):
+            publication["sciNamesChecked"] = True
+            if names_by_index.get(index):
+                publication["titleSciNames"] = names_by_index[index]
+            else:
+                publication.pop("titleSciNames", None)
+
+
+def apply_title_italics(publication):
+    phrases = list(publication.get("titleItalics") or []) + list(publication.get("titleSciNames") or [])
+    title_html = build_title_html(publication.get("title"), phrases)
+    if title_html:
+        publication["titleHtml"] = title_html
+    else:
+        publication.pop("titleHtml", None)
+
+
+def enrich_publications_with_crossref_italics(publications):
+    """Looks up each not-yet-checked DOI on Crossref once (results are kept in
+    the snapshot via crossrefChecked/titleItalics) to recover italic markup,
+    e.g. species names, that Scopus strips from titles. Best-effort."""
+    pending = [p for p in publications if p.get("doi") and not p.get("crossrefChecked")]
+    with ThreadPoolExecutor(max_workers=5) as executor:
+        future_map = {executor.submit(request_crossref_title, p["doi"]): p for p in pending}
+        for future in as_completed(future_map):
+            publication = future_map[future]
+            raw_title = future.result()
+            if raw_title is None:
+                continue
+            publication["crossrefChecked"] = True
+            phrases = extract_italic_phrases(raw_title)
+            if phrases:
+                publication["titleItalics"] = phrases
+            else:
+                publication.pop("titleItalics", None)
+
+
 def enrich_publications_with_corresponding_authors(api_key, publications):
     """Fetches Scopus Abstract Retrieval per publication (one API call each --
     only called for publications actually being (re)fetched this sync run, not
-    the whole accumulated history) and marks matchedStaffRoles entries as
-    "corresponding_author" where a listed staff member is on the
-    correspondence list. Best-effort: a lookup failure just leaves the
-    existing first_author/co_author role in place."""
+    the whole accumulated history), using that single response to both mark
+    matchedStaffRoles entries as "corresponding_author" where a listed staff
+    member is on the correspondence list, and to fill in volume/issue/pages/
+    articleNumber for APA-style citation export. Best-effort: a lookup failure
+    just leaves the existing role/fields in place."""
     with ThreadPoolExecutor(max_workers=6) as executor:
         future_map = {
             executor.submit(request_abstract_retrieval, api_key, publication["id"]): publication
@@ -618,9 +826,13 @@ def enrich_publications_with_corresponding_authors(api_key, publications):
         for future in as_completed(future_map):
             publication = future_map[future]
             try:
-                corresponding_names = extract_corresponding_author_names(future.result())
+                payload = future.result()
             except Exception:
                 continue
+
+            publication.update(extract_bibliographic_details(payload))
+
+            corresponding_names = extract_corresponding_author_names(payload)
             if not corresponding_names:
                 continue
 

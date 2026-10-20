@@ -213,6 +213,8 @@ const elements = {
   lastUpdated: document.querySelector("#lastUpdated"),
   refreshButton: document.querySelector("#refreshButton"),
   exportButton: document.querySelector("#exportButton"),
+  copyApaButton: document.querySelector("#copyApaButton"),
+  exportMenuList: document.querySelector("#exportMenuList"),
   dataSourceTitle: document.querySelector("#dataSourceTitle"),
   dataSourceCopy: document.querySelector("#dataSourceCopy"),
 };
@@ -346,7 +348,7 @@ function getSdgLabel(sdg) {
 }
 
 function getScopeLabel(scope) {
-  return scope === "affiliation" ? "All School of Science Authors" : "Listed Academic Staff";
+  return scope === "affiliation" ? "All School of Science Affiliation" : "Listed Academic Staff";
 }
 
 function getAffiliationParts(item) {
@@ -1159,13 +1161,144 @@ function exportCsv() {
     }).join(",")
   );
   const csv = [headers.join(","), ...rows].join("\n");
-  const blob = new Blob([csv], { type: "text/csv;charset=utf-8" });
+  downloadFile(csv, "text/csv;charset=utf-8", `scidash-publications-${Date.now()}.csv`);
+}
+
+// Scopus indexed names look like "Ma Y.H."; APA wants "Ma, Y. H.".
+function formatApaAuthor(name) {
+  const trimmed = String(name || "").trim();
+  const lastSpace = trimmed.lastIndexOf(" ");
+  if (lastSpace === -1) return trimmed;
+  const surname = trimmed.slice(0, lastSpace);
+  const initials = trimmed
+    .slice(lastSpace + 1)
+    .split(".")
+    .map((part) => part.trim())
+    .filter(Boolean)
+    .map((part) => `${part}.`)
+    .join(" ");
+  return initials ? `${surname}, ${initials}` : surname;
+}
+
+function formatApaAuthorList(authors) {
+  const formatted = (authors || []).map(formatApaAuthor).filter(Boolean);
+  if (formatted.length === 0) return "";
+  if (formatted.length === 1) return formatted[0];
+  if (formatted.length <= 20) {
+    return `${formatted.slice(0, -1).join(", ")}, & ${formatted[formatted.length - 1]}`;
+  }
+  // APA 7: list the first 19, an ellipsis, then the final author.
+  return `${formatted.slice(0, 19).join(", ")}, . . . ${formatted[formatted.length - 1]}`;
+}
+
+// With asHtml, APA's italic parts (journal name and volume) are wrapped in <i>.
+function formatApaCitation(item, asHtml = false) {
+  const esc = asHtml ? escapeHtml : (value) => String(value);
+  const italic = asHtml ? (value) => `<i>${escapeHtml(value)}</i>` : (value) => String(value);
+
+  const authors = esc(formatApaAuthorList(item.authors));
+  const year = item.year ? `(${esc(item.year)}).` : "(n.d.).";
+  // titleHtml is built and escaped at sync time; it only adds <i> around species names etc.
+  const title = asHtml && item.titleHtml
+    ? `${String(item.titleHtml).replace(/\.$/, "")}.`
+    : item.title ? `${esc(String(item.title).replace(/\.$/, ""))}.` : "";
+
+  let source = item.journal ? italic(item.journal) : "";
+  if (item.volume) {
+    source += `, ${italic(item.volume)}`;
+    if (item.issue) source += `(${esc(item.issue)})`;
+  }
+  if (item.pages) {
+    source += `, ${esc(String(item.pages).replace("-", "–"))}`;
+  } else if (item.articleNumber) {
+    source += `, Article ${esc(item.articleNumber)}`;
+  }
+  source = source ? `${source}.` : "";
+
+  const doi = item.doi ? esc(`https://doi.org/${item.doi}`) : "";
+  return [authors, year, title, source, doi].filter(Boolean).join(" ");
+}
+
+function getApaSortedPublications() {
+  return [...getFilteredPublications()].sort((a, b) =>
+    (Number(b.year) || 0) - (Number(a.year) || 0)
+    || formatApaAuthorList(a.authors).localeCompare(formatApaAuthorList(b.authors), "en")
+  );
+}
+
+function downloadFile(content, mimeType, filename) {
+  const blob = new Blob([content], { type: mimeType });
   const url = URL.createObjectURL(blob);
   const link = document.createElement("a");
   link.href = url;
-  link.download = `scidash-publications-${Date.now()}.csv`;
+  link.download = filename;
   link.click();
   URL.revokeObjectURL(url);
+}
+
+// Puts both HTML (keeps italics when pasted into Word/Docs) and plain text on the clipboard.
+async function copyApa() {
+  const items = getApaSortedPublications();
+  const html = items
+    .map((item, index) => `<p style="margin:0 0 12pt 0.5in;text-indent:-0.5in;">${index + 1}. ${formatApaCitation(item, true)}</p>`)
+    .join("");
+  const text = items.map((item, index) => `${index + 1}. ${formatApaCitation(item)}`).join("\n\n");
+
+  try {
+    if (window.ClipboardItem && navigator.clipboard?.write) {
+      await navigator.clipboard.write([
+        new ClipboardItem({
+          "text/html": new Blob([html], { type: "text/html" }),
+          "text/plain": new Blob([text], { type: "text/plain" }),
+        }),
+      ]);
+    } else {
+      const holder = document.createElement("div");
+      holder.innerHTML = html;
+      holder.style.position = "fixed";
+      holder.style.left = "-9999px";
+      document.body.append(holder);
+      const range = document.createRange();
+      range.selectNodeContents(holder);
+      const selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      const copied = document.execCommand("copy");
+      selection.removeAllRanges();
+      holder.remove();
+      if (!copied) throw new Error("copy command rejected");
+    }
+    flashCopyLabel(`Copied ${items.length} ${items.length === 1 ? "citation" : "citations"} ✓`);
+  } catch {
+    flashCopyLabel("Copy failed");
+  }
+}
+
+function flashCopyLabel(message) {
+  const button = elements.copyApaButton;
+  clearTimeout(flashCopyLabel.timer);
+  button.textContent = message;
+  flashCopyLabel.timer = setTimeout(() => {
+    button.textContent = "Copy APA citations";
+  }, 2000);
+}
+
+// Word opens an HTML document saved as .doc and keeps its formatting.
+function exportApaDoc() {
+  const entries = getApaSortedPublications()
+    .map((item, index) => `<p class="ref">${index + 1}. ${formatApaCitation(item, true)}</p>`)
+    .join("\n");
+  const html = `<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">
+<head><meta charset="utf-8"><title>SciDash References</title>
+<style>
+  body { font-family: "Times New Roman", serif; font-size: 12pt; }
+  h1 { font-size: 12pt; font-weight: bold; text-align: center; }
+  p.ref { margin: 0 0 12pt 0.5in; text-indent: -0.5in; line-height: 200%; }
+</style></head>
+<body><h1>References</h1>
+${entries}
+</body></html>`;
+  downloadFile("﻿" + html, "application/msword", `scidash-publications-apa-${Date.now()}.doc`);
 }
 
 function applyFilterChange() {
@@ -1228,7 +1361,31 @@ function wireEvents() {
     render();
   });
   elements.refreshButton.addEventListener("click", loadScopusData);
-  elements.exportButton.addEventListener("click", exportCsv);
+  const setExportMenuOpen = (open) => {
+    elements.exportMenuList.hidden = !open;
+    elements.exportButton.setAttribute("aria-expanded", String(open));
+  };
+  elements.copyApaButton.addEventListener("click", copyApa);
+  const exporters = { csv: exportCsv, "apa-doc": exportApaDoc };
+  elements.exportButton.addEventListener("click", (event) => {
+    event.stopPropagation();
+    setExportMenuOpen(elements.exportMenuList.hidden);
+  });
+  elements.exportMenuList.addEventListener("click", (event) => {
+    const option = event.target.closest("[data-export]");
+    if (!option) return;
+    setExportMenuOpen(false);
+    exporters[option.dataset.export]();
+  });
+  document.addEventListener("click", (event) => {
+    if (!event.target.closest(".export-menu")) setExportMenuOpen(false);
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && !elements.exportMenuList.hidden) {
+      setExportMenuOpen(false);
+      elements.exportButton.focus();
+    }
+  });
   window.addEventListener("resize", render);
 }
 

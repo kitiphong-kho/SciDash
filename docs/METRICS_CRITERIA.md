@@ -65,11 +65,34 @@
   - **ข้อจำกัด:** ถ้า Scopus ไม่มีข้อมูล correspondence สำหรับผลงานนั้น (พบได้บ่อยในวารสารเก่าหรือวารสารท้องถิ่น) ระบบจะไม่ระบุ corresponding author ให้เลย ไม่ได้แปลว่าไม่มีคนเป็น corresponding author จริง
 - **การกรองในหน้าเว็บ (ตัวกรอง "ผู้แต่ง" + "บทบาทผู้แต่ง")**: `app.js: getFilteredPublications` — เมื่อเลือกทั้งชื่ออาจารย์และ role พร้อมกัน ระบบจะเช็คว่า role นั้นเป็นของ**อาจารย์คนที่เลือกจริง** ไม่ใช่ของ staff คนอื่นที่ match อยู่ในผลงานเดียวกัน (ถ้าไม่ได้เลือกชื่ออาจารย์ จะเช็คว่ามี staff คนไหนก็ได้ในผลงานนั้นมี role ตรงที่เลือก)
 
+## 5. ข้อมูลบรรณานุกรมสำหรับ export แบบ APA (volume / issue / pages / ตัวเอียงในชื่อเรื่อง)
+
+**ตัวเอียงในชื่อเรื่อง (เช่น ชื่อวิทยาศาสตร์)** — `scidash_core.py: enrich_publications_with_crossref_italics`, `build_title_html`: Scopus ส่งชื่อเรื่องเป็นข้อความล้วน ไม่มีข้อมูลตัวเอียง จึงดึงชื่อเรื่องจาก Crossref (ด้วย DOI, ฟรี ไม่ต้องใช้ key) เอาเฉพาะ "คำที่เป็นตัวเอียง" มาใส่ `<i>` ลงบนชื่อเรื่องของ Scopus (ข้อความชื่อเรื่องไม่เปลี่ยน) เก็บเป็น `titleItalics` / `titleHtml`; แต่ละ DOI เช็ค Crossref แค่ครั้งเดียว (`crossrefChecked`) ไม่ซ้ำทุกรอบ sync
+- เสริมด้วย **Global Names Finder** (`enrich_publications_with_scientific_names`, ฟรี ไม่ต้องใช้ key) ซึ่งหาชื่อวิทยาศาสตร์ในชื่อเรื่องแล้ว **ตรวจกับฐานข้อมูลอนุกรมวิธานจริง** (Catalogue of Life ฯลฯ) ไม่ใช่การเดาจากรูปแบบตัวอักษร — เก็บเป็น `titleSciNames`, เช็คแค่ครั้งเดียวต่อชื่อเรื่อง (`sciNamesChecked`)
+  - ทำตัวเอียงเฉพาะชื่อ 2 คำขึ้นไป (binomial) หรือชื่อ 1 คำที่เป็นระดับ genus/subgenus ตามหลัก APA — family ขึ้นไปไม่ทำตัวเอียง
+  - คำยกเว้น `SCIENTIFIC_NAME_EXCLUDE` (ปัจจุบัน: "Microbiota" — เป็นชื่อสกุลพืชจริงแต่ในชื่อเรื่องหมายถึง "Gut Microbiota") — เพิ่มคำได้ถ้าเจอกรณีทำตัวเอียงผิด
+- ผล ณ 2026-10-20: 552 จาก 952 ชื่อเรื่องมีตัวเอียง (Crossref อย่างเดียวได้ 84)
+- ข้อจำกัด: ไม่ถึง 100% — ควรให้คนตรวจก่อนส่งรายงานสำคัญ; ตัวเอียงจาก Crossref เป็นสไตล์ของสำนักพิมพ์ บางเรื่องจึงมี family/order เป็นตัวเอียงด้วย (เช่น *Lasiosphaeriaceae*)
+
+
+ที่มาโค้ด: `scripts/scidash_core.py` — `extract_bibliographic_details`, `enrich_publications_with_corresponding_authors`; `app.js` — `formatApaCitation`, `exportApaDoc`, `copyApa`
+
+- ดึง `volume`, `issue`, `pages` (หรือ `articleNumber` สำหรับวารสารที่ใช้เลขบทความแทนเลขหน้า เช่น Scientific Reports) จาก **response เดียวกัน** กับที่เรียกอยู่แล้วเพื่อหา corresponding author (Scopus Abstract Retrieval API, block `head.source.volisspag`) — ไม่ได้เพิ่ม API call ใหม่
+- เพราะฉะนั้นข้อจำกัดเดียวกับ corresponding author ใช้ที่นี่ด้วย: **มีเฉพาะผลงานที่มี `matchedStaff`** และถูก (re)fetch ในรอบ sync นั้นๆ เท่านั้น ผลงานอื่น (เช่น affiliation-wide ที่ไม่ match กับอาจารย์คนไหนเลย) จะไม่มีฟิลด์เหล่านี้
+- ปุ่ม "Copy APA citations" คัดลอกรายการอ้างอิง APA ลง clipboard เป็น rich text (ตัวเอียงยังอยู่เมื่อวางใน Word/Google Docs); เมนู Export → "APA citations as MS Word (.doc)" ดาวน์โหลดไฟล์ที่มีตัวเอียงชื่อวารสาร/volume และ hanging indent, "CSV" คือข้อมูลดิบ — ประกอบ citation จากฟิลด์ที่มี — ถ้าไม่มี `volume`/`pages`/`articleNumber` จะตัดส่วนนั้นออกจากข้อความ ไม่ใช่ error; เรียงปีใหม่ → เก่า (ภายในปีเรียงตามชื่อผู้แต่ง) และใส่เลขลำดับเริ่มที่ 1
+
 ---
 
 ## Changelog
 
 การแก้ไขเกณฑ์ข้างต้นทุกครั้งต้องบันทึกที่นี่ (วันที่ / เกณฑ์ที่แก้ / เหตุผล)
+
+### 2026-10-20
+- **เพิ่มข้อมูล volume/issue/pages สำหรับ export APA citation** (`scripts/scidash_core.py: extract_bibliographic_details`) — ผู้ใช้อยากเพิ่มปุ่ม export แบบ APA แต่ข้อมูลเดิมไม่มี volume/issue/page range เก็บไว้ (มีแค่ title/authors/journal/year/DOI) แก้โดยดึงฟิลด์เหล่านี้จาก response ของ Abstract Retrieval API ที่เรียกอยู่แล้วสำหรับ corresponding author (ไม่เพิ่ม API call ใหม่)
+  - trade-off ที่ตกลงกันไว้: มีเฉพาะผลงานที่มี `matchedStaff` เท่านั้น (เหมือนข้อจำกัดเดิมของ corresponding author) แทนที่จะขยายไปทุกผลงานซึ่งจะเพิ่มเวลา sync และความเสี่ยงชน rate limit
+  - เรียก SciDash เวอร์ชันนี้ว่า **Version 1**
+- **เพิ่มตัวเอียงชื่อวิทยาศาสตร์ในชื่อเรื่องสำหรับ APA** (`enrich_publications_with_crossref_italics`) — ผู้ใช้ถามว่าทำไมชื่อวิทยาศาสตร์ไม่เป็นตัวเอียง ตรวจพบว่า Scopus (ทั้ง JSON และ XML) ไม่ส่ง markup ตัวเอียงมาเลย จึงดึงจาก Crossref แทน ได้ 84/952 ผลงาน; รอบแรกเพิ่มเวลา sync ประมาณ 2 นาที รอบต่อไปเช็คเฉพาะ DOI ใหม่
+- **เพิ่ม Global Names Finder** (`enrich_publications_with_scientific_names`) — ผู้ใช้ถามหาวิธีที่แม่นยำกว่า Crossref; ตรวจชื่อกับฐานข้อมูลอนุกรมวิธานจริง เพิ่มเป็น 552/952 ชื่อเรื่อง ใช้เวลาประมาณ 40 วินาทีครั้งแรก
 
 ### 2026-09-15
 - **แก้เกณฑ์ International Co-authors ให้ใช้ country code จริงจาก Scopus** (`scripts/scidash_core.py: normalize_scopus_entry` เพิ่มฟิลด์ `affiliationCountries`; `app.js: hasForeignCoauthorAffiliation`) — เดิมเดาจาก keyword matching (เช็คคำว่า "university"/"thailand" ในข้อความ affiliation) ผู้ใช้ถามว่าดึง country จริงได้ไหม ตรวจสอบพบว่า Scopus ส่ง `affiliation-country` มาให้ตรงๆ อยู่แล้วในข้อมูลที่ดึงมาอยู่แล้ว (ไม่ต้องเพิ่ม API call) แค่โค้ดเดิมทิ้งฟิลด์นี้ไป

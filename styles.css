@@ -250,43 +250,134 @@ h2 {
   transform: none;
 }
 
+.secondary-button {
+  min-height: 42px;
+  padding: 0 16px;
+  border: 1px solid var(--primary);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--primary-strong);
+  font-weight: 750;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.secondary-button:hover {
+  transform: translateY(-1px);
+}
+
+.export-menu {
+  position: relative;
+}
+
+.export-menu-list {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  z-index: 20;
+  display: grid;
+  gap: 2px;
+  width: max-content;
+  min-width: 100%;
+  max-width: calc(100vw - 32px);
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.export-menu-list[hidden] {
+  display: none;
+}
+
+.export-menu-list button {
+  padding: 9px 12px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--ink);
+  text-align: left;
+  white-space: nowrap;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 650;
+}
+
+.export-menu-list button:hover,
+.export-menu-list button:focus-visible {
+  background: var(--surface-soft);
+  color: var(--primary-strong);
+  outline: none;
+}
+
+/* 4 columns x 2 rows; Search spans 2 so both rows fill evenly. */
 .filters {
   display: grid;
-  grid-template-columns: minmax(220px, 1fr) minmax(260px, 1.25fr) minmax(170px, 1fr) minmax(180px, 1fr) minmax(160px, 0.9fr) minmax(130px, 0.7fr) minmax(210px, 1.15fr);
-  gap: 12px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px 20px;
   margin-bottom: 14px;
-  padding: 16px;
+  padding: 18px 20px;
   border: 1px solid var(--line);
   border-radius: 8px;
   background: var(--surface);
 }
 
 .filters > label,
-.filters > fieldset {
+.filters > .year-range-filter {
   display: grid;
-  gap: 7px;
+  grid-template-rows: auto 42px;
+  gap: 8px;
   min-width: 0;
-  margin: 0;
-  padding: 0;
-  border: 0;
   color: var(--muted);
   font-size: 12px;
   font-weight: 700;
 }
 
-.filters legend {
-  padding: 0;
+.filters > .search-filter {
+  grid-column: span 2;
 }
 
 .filters select,
 .filters input {
   width: 100%;
-  min-height: 40px;
+  height: 42px;
+  box-sizing: border-box;
   border: 1px solid var(--line);
   border-radius: 8px;
   padding: 0 12px;
-  background: #fff;
+  background-color: #fff;
   color: var(--ink);
+  font-size: 14px;
+  font-weight: 650;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.filters select {
+  padding-right: 34px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M3 4.5 6 7.5 9 4.5' fill='none' stroke='%235c6b7a' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  cursor: pointer;
+}
+
+.filters input::placeholder {
+  color: #9aa6b2;
+  font-weight: 500;
+}
+
+.filters select:focus-visible,
+.filters input:focus-visible {
+  border-color: var(--primary);
+  outline: 2px solid color-mix(in srgb, var(--primary) 25%, transparent);
+  outline-offset: 0;
+}
+
+@media (min-width: 1800px) {
+  .filters {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+  }
 }
 
 .filters select:disabled,
@@ -300,20 +391,11 @@ h2 {
   display: flex;
   align-items: center;
   gap: 8px;
-  min-height: 40px;
 }
 
 .year-range-options select {
   min-width: 0;
   flex: 1;
-  min-height: 40px;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  padding: 0 10px;
-  background: #fff;
-  color: var(--ink);
-  font-size: 13px;
-  font-weight: 750;
 }
 
 .year-range-sep {
@@ -797,8 +879,18 @@ tbody tr:last-child td {
     width: 100%;
   }
 
-  .primary-button {
+  .secondary-button,
+  .export-menu {
     flex: 1;
+    min-width: 0;
+  }
+
+  .secondary-button {
+    padding: 0 10px;
+  }
+
+  .export-menu .primary-button {
+    width: 100%;
   }
 
   .nav-list,
@@ -807,6 +899,10 @@ tbody tr:last-child td {
   .dashboard-grid,
   .review-grid {
     grid-template-columns: 1fr;
+  }
+
+  .filters > .search-filter {
+    grid-column: auto;
   }
 
   .nav-item {

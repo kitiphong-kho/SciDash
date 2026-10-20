@@ -51,7 +51,14 @@
           </div>
           <div class="topbar-actions">
             <button class="icon-button" id="refreshButton" type="button" title="Sync Scopus" aria-label="Sync Scopus">↻</button>
-            <button class="primary-button" id="exportButton" type="button">Export CSV</button>
+            <button class="secondary-button" id="copyApaButton" type="button">Copy APA citations</button>
+            <div class="export-menu">
+              <button class="primary-button" id="exportButton" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="exportMenuList">Export ▾</button>
+              <div class="export-menu-list" id="exportMenuList" role="menu" hidden>
+                <button type="button" role="menuitem" data-export="apa-doc">APA citations as MS Word (.doc)</button>
+                <button type="button" role="menuitem" data-export="csv">CSV</button>
+              </div>
+            </div>
           </div>
         </header>
 
@@ -60,17 +67,21 @@
             <span>Publication Scope</span>
             <select id="dataScopeFilter">
               <option value="staff">Listed Academic Staff</option>
-              <option value="affiliation">All School of Science Authors</option>
+              <option value="affiliation">All School of Science Affiliation</option>
             </select>
           </label>
-          <fieldset class="year-range-filter">
-            <legend>Year Range</legend>
+          <div class="year-range-filter" role="group" aria-labelledby="yearRangeLabel">
+            <span id="yearRangeLabel">Year Range</span>
             <div class="year-range-options">
               <select id="yearFromFilter" aria-label="From year"></select>
               <span class="year-range-sep" aria-hidden="true">–</span>
               <select id="yearToFilter" aria-label="To year"></select>
             </div>
-          </fieldset>
+          </div>
+          <label class="search-filter">
+            <span>Search</span>
+            <input id="searchInput" type="search" placeholder="keywords" />
+          </label>
           <label>
             <span>สาขา</span>
             <select id="staffGroupFilter">
@@ -105,10 +116,6 @@
               <option value="Q4">Q4</option>
               <option value="NA">NA</option>
             </select>
-          </label>
-          <label>
-            <span>Search</span>
-            <input id="searchInput" type="search" placeholder="keywords" />
           </label>
         </section>
 

@@ -118,7 +118,25 @@ def run_sync(full: bool):
         traceback.print_exc()
         return 1
 
+    # Re-fetched records replace stored ones wholesale, so keep the cached
+    # Crossref / Global Names lookups instead of repeating them every sync.
+    for pub_id, publication in fetched.items():
+        previous = existing_publications.get(pub_id)
+        if (
+            previous
+            and previous.get("doi") == publication.get("doi")
+            and previous.get("title") == publication.get("title")
+        ):
+            for field in core.LOOKUP_CACHE_FIELDS:
+                if field in previous:
+                    publication[field] = previous[field]
+
     existing_publications.update(fetched)
+    all_publications = list(existing_publications.values())
+    core.enrich_publications_with_crossref_italics(all_publications)
+    core.enrich_publications_with_scientific_names(all_publications)
+    for publication in all_publications:
+        core.apply_title_italics(publication)
     synced_at = datetime.now(timezone.utc).isoformat()
     meta["lastSyncedAt"] = synced_at
     if is_full_sync:

@@ -311,11 +311,13 @@ h2 {
   outline: none;
 }
 
-/* 4 columns x 2 rows; Search spans 2 so both rows fill evenly. */
+/* Row 1 = whose work (scope, department, author, role); row 2 = what kind
+   (year, quartile, keywords). Spans are chosen so 6 and 3 columns both fill
+   every row exactly. */
 .filters {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 16px 20px;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 20px 20px;
   margin-bottom: 14px;
   padding: 18px 20px;
   border: 1px solid var(--line);
@@ -324,7 +326,9 @@ h2 {
 }
 
 .filters > label,
-.filters > .year-range-filter {
+.filters > .year-range-filter,
+.filters > .quartile-filter,
+.filters > .clear-filters-cell {
   display: grid;
   grid-template-rows: auto 42px;
   gap: 8px;
@@ -334,8 +338,64 @@ h2 {
   font-weight: 700;
 }
 
-.filters > .search-filter {
+.filters > .span-2 {
   grid-column: span 2;
+}
+
+.quartile-toggles {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.quartile-toggle {
+  height: 42px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--muted);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.quartile-toggle:hover {
+  border-color: var(--primary);
+  color: var(--primary-strong);
+}
+
+.quartile-toggle[aria-pressed="true"].q1 { background: #e3ebfb; border-color: var(--mfu-blue-strong); color: var(--mfu-blue-strong); }
+.quartile-toggle[aria-pressed="true"].q2 { background: #e6f7fc; border-color: #0d7ea8; color: #0d7ea8; }
+.quartile-toggle[aria-pressed="true"].q3 { background: #fffbcc; border-color: #6b6300; color: #6b6300; }
+.quartile-toggle[aria-pressed="true"].q4 { background: #fbe4e7; border-color: var(--mfu-crimson); color: var(--mfu-crimson); }
+.quartile-toggle[aria-pressed="true"].na { background: #edf0f2; border-color: #4f5d66; color: #4f5d66; }
+
+.quartile-toggle:focus-visible,
+.clear-filters-button:focus-visible {
+  outline: 2px solid color-mix(in srgb, var(--primary) 35%, transparent);
+  outline-offset: 1px;
+}
+
+/* Empty first row keeps the button level with the other controls. */
+.clear-filters-cell::before {
+  content: "";
+}
+
+.clear-filters-button {
+  height: 42px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface-soft);
+  color: var(--primary-strong);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.clear-filters-button:hover {
+  border-color: var(--primary);
 }
 
 .filters select,
@@ -374,9 +434,9 @@ h2 {
   outline-offset: 0;
 }
 
-@media (min-width: 1800px) {
+@media (max-width: 1400px) {
   .filters {
-    grid-template-columns: repeat(8, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
@@ -423,7 +483,7 @@ h2 {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  margin-bottom: 18px;
+  margin-top: 24px;
   padding: 10px 14px;
   border: 1px solid #c4d7f5;
   border-radius: 8px;
@@ -653,6 +713,17 @@ tbody tr:last-child td {
   font-size: 12px;
 }
 
+.doi-link {
+  color: var(--primary);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.doi-link:hover,
+.doi-link:focus-visible {
+  text-decoration: underline;
+}
+
 .staff-name {
   display: flex;
   flex-wrap: wrap;
@@ -856,6 +927,10 @@ tbody tr:last-child td {
   .review-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  .filters > .span-2 {
+    grid-column: auto;
+  }
 }
 
 @media (max-width: 720px) {
@@ -899,10 +974,6 @@ tbody tr:last-child td {
   .dashboard-grid,
   .review-grid {
     grid-template-columns: 1fr;
-  }
-
-  .filters > .search-filter {
-    grid-column: auto;
   }
 
   .nav-item {

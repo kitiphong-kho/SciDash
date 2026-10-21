@@ -166,6 +166,8 @@ let staffDirectory = [];
 const TABLE_PAGE_SIZE = 50;
 const DEFAULT_YEAR_WINDOW = 5;
 
+let defaultYearRange = null;
+
 const state = {
   activeView: "overview",
   dataScope: "staff",
@@ -174,7 +176,7 @@ const state = {
   author: "",
   staffGroup: "all",
   authorRole: "all",
-  quartile: "all",
+  quartiles: new Set(),
   search: "",
   dataSource: "empty",
   tableVisibleCount: TABLE_PAGE_SIZE,
@@ -190,7 +192,8 @@ const elements = {
   authorOptions: document.querySelector("#authorOptions"),
   staffGroupFilter: document.querySelector("#staffGroupFilter"),
   authorRoleFilter: document.querySelector("#authorRoleFilter"),
-  quartileFilter: document.querySelector("#quartileFilter"),
+  quartileToggles: document.querySelectorAll("#quartileToggles [data-quartile]"),
+  clearFiltersButton: document.querySelector("#clearFiltersButton"),
   searchInput: document.querySelector("#searchInput"),
   totalPublications: document.querySelector("#totalPublications"),
   internationalCollaborations: document.querySelector("#internationalCollaborations"),
@@ -218,6 +221,10 @@ const elements = {
   dataSourceTitle: document.querySelector("#dataSourceTitle"),
   dataSourceCopy: document.querySelector("#dataSourceCopy"),
 };
+
+function formatDateTime(value) {
+  return new Date(value).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" });
+}
 
 function unique(values) {
   return [...new Set(values)].sort((a, b) => String(a).localeCompare(String(b), "th"));
@@ -402,7 +409,7 @@ function renderSdgs(item) {
 function populateFilters() {
   const years = unique(publications.map((item) => item.year)).sort((a, b) => b - a);
   populateYearRange(years);
-  elements.staffGroupFilter.innerHTML = '<option value="all">ทุกสาขา</option>';
+  elements.staffGroupFilter.innerHTML = '<option value="all">All Departments</option>';
 
   staffGroupOptions.forEach((group) => {
     const option = document.createElement("option");
@@ -480,9 +487,27 @@ function populateYearRange(years) {
 
   // Default to the last DEFAULT_YEAR_WINDOW years -- keeps the initial load
   // fast and focused even as data accumulates across many more years.
-  state.yearFrom = Math.max(minYear, maxYear - (DEFAULT_YEAR_WINDOW - 1));
-  state.yearTo = maxYear;
+  defaultYearRange = { from: Math.max(minYear, maxYear - (DEFAULT_YEAR_WINDOW - 1)), to: maxYear };
+  state.yearFrom = defaultYearRange.from;
+  state.yearTo = defaultYearRange.to;
   syncYearRangeControls();
+}
+
+function syncQuartileToggles() {
+  elements.quartileToggles.forEach((button) => {
+    button.setAttribute("aria-pressed", String(state.quartiles.has(button.dataset.quartile)));
+  });
+}
+
+// Publication Scope is a dataset choice, not a filter, so it is kept.
+function clearFilters() {
+  resetFilterValues();
+  if (defaultYearRange) {
+    state.yearFrom = defaultYearRange.from;
+    state.yearTo = defaultYearRange.to;
+    syncYearRangeControls();
+  }
+  applyFilterChange();
 }
 
 function syncYearRangeControls() {
@@ -523,7 +548,7 @@ function getFilteredPublications() {
         : matchedNames;
       return relevantNames.some((name) => (roles[name] || "co_author") === state.authorRole);
     })();
-    const matchesQuartile = state.quartile === "all" || item.quartile === state.quartile;
+    const matchesQuartile = state.quartiles.size === 0 || state.quartiles.has(item.quartile);
     const sdgText = getSdgs(item).map(getSdgLabel).join(" ");
     const groupText = getStaffGroups(item).join(" ");
     const text = `${item.title} ${item.doi} ${item.journal} ${sdgText} ${groupText} ${item.authors.join(" ")} ${authorNames.join(" ")} ${matchedStaffNames.join(" ")}`.toLowerCase();
@@ -644,7 +669,7 @@ function drawTrendChart(data) {
     context.fillStyle = "#64727f";
     context.textAlign = "center";
     context.font = "14px system-ui";
-    context.fillText("ไม่มีข้อมูล", width / 2, height / 2);
+    context.fillText("No data", width / 2, height / 2);
     return;
   }
   const padding = { top: 24, right: 18, bottom: 36, left: 38 };
@@ -696,7 +721,7 @@ function drawSdgTrendChart(data) {
     context.fillStyle = "#64727f";
     context.textAlign = "center";
     context.font = "14px system-ui";
-    context.fillText("ไม่มีข้อมูล", width / 2, height / 2);
+    context.fillText("No data", width / 2, height / 2);
     return;
   }
 
@@ -783,7 +808,7 @@ function drawQuartileChart(data) {
     context.fillStyle = "#64727f";
     context.textAlign = "center";
     context.font = "14px system-ui";
-    context.fillText("ไม่มีข้อมูล", centerX, centerY);
+    context.fillText("No data", centerX, centerY);
     return;
   }
 
@@ -844,10 +869,10 @@ function renderKpis(items) {
   const latestYear = years.length ? Math.max(...years) : "-";
   const latestCount = items.filter((item) => item.year === latestYear).length;
 
-  elements.totalPublications.textContent = items.length.toLocaleString("th-TH");
-  elements.internationalCollaborations.textContent = internationalItems.length.toLocaleString("th-TH");
-  elements.internationalDelta.textContent = `${internationalRatio}% ของรายการที่เลือก`;
-  elements.totalCitations.textContent = totalCitations.toLocaleString("th-TH");
+  elements.totalPublications.textContent = items.length.toLocaleString("en-US");
+  elements.internationalCollaborations.textContent = internationalItems.length.toLocaleString("en-US");
+  elements.internationalDelta.textContent = `${internationalRatio}% of selected publications`;
+  elements.totalCitations.textContent = totalCitations.toLocaleString("en-US");
   elements.topQuartileRatio.textContent = `${ratio}%`;
   elements.hIndex.textContent = calculateHIndex(items);
   elements.publicationDelta.textContent = latestYear === "-" ? "No publication year available" : `${latestCount} records in ${latestYear}`;
@@ -859,7 +884,7 @@ function renderAuthorRanking(items) {
   elements.authorRankList.innerHTML = "";
 
   if (!ranking.length) {
-    elements.authorRankList.innerHTML = '<div class="empty-state">ไม่มีข้อมูลผู้แต่งตามตัวกรองนี้</div>';
+    elements.authorRankList.innerHTML = '<div class="empty-state">No authors match these filters</div>';
     return;
   }
 
@@ -882,7 +907,7 @@ function renderYearlySummary(items) {
   elements.yearlySummary.innerHTML = "";
 
   if (!summary.length) {
-    elements.yearlySummary.innerHTML = '<div class="empty-state">ไม่มีข้อมูล publication แบบ dedupe</div>';
+    elements.yearlySummary.innerHTML = '<div class="empty-state">No publications to summarise</div>';
     return;
   }
 
@@ -894,7 +919,7 @@ function renderYearlySummary(items) {
     row.innerHTML = `
       <div class="yearly-row">
         <strong>${item.year}</strong>
-        <span>${item.count.toLocaleString("th-TH")} publications</span>
+        <span>${item.count.toLocaleString("en-US")} publications</span>
       </div>
       <div class="rank-bar" aria-hidden="true"><span style="width: ${percent}%"></span></div>
     `;
@@ -909,7 +934,7 @@ function renderTable(items) {
     elements.recordCount.textContent = "0 records";
     elements.loadMoreButton.hidden = true;
     const row = document.createElement("tr");
-    row.innerHTML = '<td colspan="9" class="empty-state">ไม่พบข้อมูลตามตัวกรองนี้</td>';
+    row.innerHTML = '<td colspan="9" class="empty-state">No publications match these filters</td>';
     elements.publicationTable.append(row);
     return;
   }
@@ -925,7 +950,9 @@ function renderTable(items) {
       <td>
         <div class="pub-title">
           <strong>${item.title}</strong>
-          <span>${item.doi} · ${item.type}</span>
+          <span>${item.doi
+            ? `<a class="doi-link" href="${escapeHtml(doiUrl(item.doi))}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.doi)} ↗</a>`
+            : "No DOI"} · ${item.type}</span>
         </div>
       </td>
       <td>${renderMatchedStaff(item)}</td>
@@ -951,7 +978,7 @@ function renderReview(items) {
   elements.reviewCount.textContent = `${reviewItems.length} pending`;
 
   if (!reviewItems.length) {
-    elements.reviewGrid.innerHTML = '<div class="empty-state">ไม่มีรายการที่ต้องตรวจสอบในตัวกรองนี้</div>';
+    elements.reviewGrid.innerHTML = '<div class="empty-state">Nothing to review for these filters</div>';
     return;
   }
 
@@ -1018,7 +1045,7 @@ function syncScopeControls() {
 
 function setSyncMessage(message) {
   elements.syncStatus.textContent = message;
-  elements.lastUpdated.textContent = `Last updated: ${new Date().toLocaleString("th-TH")}`;
+  elements.lastUpdated.textContent = `Last updated: ${formatDateTime(new Date())}`;
 }
 
 function resetFilterValues() {
@@ -1027,14 +1054,14 @@ function resetFilterValues() {
   state.author = "";
   state.staffGroup = "all";
   state.authorRole = "all";
-  state.quartile = "all";
+  state.quartiles.clear();
   state.search = "";
   state.tableVisibleCount = TABLE_PAGE_SIZE;
   elements.dataScopeFilter.value = state.dataScope;
   elements.authorFilter.value = "";
   elements.staffGroupFilter.value = "all";
   elements.authorRoleFilter.value = "all";
-  elements.quartileFilter.value = "all";
+  syncQuartileToggles();
   elements.searchInput.value = "";
   syncScopeControls();
 }
@@ -1070,7 +1097,7 @@ async function fetchSnapshot(forceReload) {
   }
   const response = await fetch(`site-data/publications.json?ts=${Date.now()}`);
   if (!response.ok) {
-    throw new Error(`ไม่พบไฟล์ข้อมูลที่ sync ไว้ (HTTP ${response.status})`);
+    throw new Error(`Synced data file not found (HTTP ${response.status})`);
   }
   const payload = await response.json();
   cachedSnapshot = payload;
@@ -1090,26 +1117,26 @@ async function loadScopusData(forceReload) {
   elements.dataScopeFilter.disabled = true;
   const scope = state.dataScope;
   const scopeLabel = getScopeLabel(scope);
-  setSyncMessage(`กำลังโหลดข้อมูลที่ sync ไว้ (${scopeLabel})...`);
+  setSyncMessage(`Loading synced data (${scopeLabel})...`);
 
   try {
     const payload = await fetchSnapshot(Boolean(forceReload));
     const scoped = filterSnapshotForScope(payload, scope);
     if (!scoped.length) {
-      throw new Error("ไม่พบข้อมูลผลงานตีพิมพ์ในไฟล์ที่ sync ไว้");
+      throw new Error("The synced data file contains no publications");
     }
 
     setPublications(scoped, "scopus", payload.staff || []);
-    const syncedAtText = payload.lastSyncedAt ? new Date(payload.lastSyncedAt).toLocaleString("th-TH") : "ไม่ทราบเวลา";
+    const syncedAtText = payload.lastSyncedAt ? formatDateTime(payload.lastSyncedAt) : "unknown";
     elements.dataSourceTitle.textContent = `Scopus data updated: ${syncedAtText}`;
-    const groupSummary = scope === "staff" && payload.staffGroups?.length ? ` กลุ่มสาขา: ${payload.staffGroups.join(", ")}` : "";
-    elements.dataSourceCopy.textContent = `โหมด ${scopeLabel}: ${scoped.length} รายการ.${groupSummary}`;
-    setSyncMessage("โหลดข้อมูลสำเร็จ");
+    const groupSummary = scope === "staff" && payload.staffGroups?.length ? ` Departments: ${payload.staffGroups.join(", ")}` : "";
+    elements.dataSourceCopy.textContent = `${scopeLabel}: ${scoped.length} publications.${groupSummary}`;
+    setSyncMessage("Data loaded");
   } catch (error) {
     setPublications([], "empty", []);
     elements.dataSourceTitle.textContent = "No data";
-    elements.dataSourceCopy.textContent = "ยังไม่มีข้อมูลให้แสดง เพราะยังไม่มีไฟล์ข้อมูลที่ sync ไว้ หรือโหลดไม่สำเร็จ";
-    setSyncMessage(`ไม่มีข้อมูล: ${error.message}`);
+    elements.dataSourceCopy.textContent = "No data to show: the synced data file is missing or failed to load.";
+    setSyncMessage(`No data: ${error.message}`);
   } finally {
     elements.refreshButton.disabled = false;
     elements.dataScopeFilter.disabled = false;
@@ -1120,8 +1147,8 @@ async function loadScopusData(forceReload) {
 async function autoSyncIfConfigured() {
   setPublications([], "empty", []);
   elements.dataSourceTitle.textContent = "Loading";
-  elements.dataSourceCopy.textContent = "กำลังโหลดข้อมูลที่ sync ไว้ล่าสุด";
-  setSyncMessage("กำลังโหลดข้อมูล...");
+  elements.dataSourceCopy.textContent = "Loading the latest synced data";
+  setSyncMessage("Loading data...");
   await loadScopusData(true);
 }
 
@@ -1191,6 +1218,10 @@ function formatApaAuthorList(authors) {
   return `${formatted.slice(0, 19).join(", ")}, . . . ${formatted[formatted.length - 1]}`;
 }
 
+function doiUrl(doi) {
+  return `https://doi.org/${encodeURIComponent(String(doi).trim()).replace(/%2F/gi, "/")}`;
+}
+
 // With asHtml, APA's italic parts (journal name and volume) are wrapped in <i>.
 function formatApaCitation(item, asHtml = false) {
   const esc = asHtml ? escapeHtml : (value) => String(value);
@@ -1215,7 +1246,11 @@ function formatApaCitation(item, asHtml = false) {
   }
   source = source ? `${source}.` : "";
 
-  const doi = item.doi ? esc(`https://doi.org/${item.doi}`) : "";
+  let doi = "";
+  if (item.doi) {
+    const url = doiUrl(item.doi);
+    doi = asHtml ? `<a href="${escapeHtml(url)}">${escapeHtml(url)}</a>` : url;
+  }
   return [authors, year, title, source, doi].filter(Boolean).join(" ");
 }
 
@@ -1348,10 +1383,19 @@ function wireEvents() {
     state.authorRole = event.target.value;
     applyFilterChange();
   });
-  elements.quartileFilter.addEventListener("change", (event) => {
-    state.quartile = event.target.value;
-    applyFilterChange();
+  elements.quartileToggles.forEach((button) => {
+    button.addEventListener("click", () => {
+      const quartile = button.dataset.quartile;
+      if (state.quartiles.has(quartile)) {
+        state.quartiles.delete(quartile);
+      } else {
+        state.quartiles.add(quartile);
+      }
+      syncQuartileToggles();
+      applyFilterChange();
+    });
   });
+  elements.clearFiltersButton.addEventListener("click", clearFilters);
   elements.searchInput.addEventListener("input", (event) => {
     state.search = event.target.value;
     applyFilterChange();

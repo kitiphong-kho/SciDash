@@ -413,11 +413,11 @@
     "Material Science and Engineering": "https://science.mfu.ac.th/en/sci-staff/sci-academic-staff/sci-staff-material-and-enginee.html",
     "Computational Science": "https://science.mfu.ac.th/en/sci-staff/sci-academic-staff/sci-staff-computational-science.html"
   },
-  "lastSyncedAt": "2026-10-20T16:37:03.449043+00:00",
+  "lastSyncedAt": "2026-11-01T09:53:09.329442+00:00",
   "lastFullSyncAt": "2026-10-20T15:45:51.132940+00:00",
   "lastSyncMode": "incremental",
   "lastSyncDateRange": "2025-2026",
-  "totalPublications": 952,
+  "totalPublications": 955,
   "publications": [
     {
       "id": "2-s2.0-105033874976",
@@ -731,12 +731,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -859,12 +859,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -876,12 +876,12 @@
         "Nigropunctata",
         "Bambusa vulgaris"
       ],
-      "titleHtml": "Taxonomy of a novel and a new geographical record of <i>Nigropunctata</i> species (Pallidoperidiaceae) on <i>Bambusa vulgaris</i> from northern Thailand",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Nigropunctata",
         "Bambusa vulgaris"
-      ]
+      ],
+      "titleHtml": "Taxonomy of a novel and a new geographical record of <i>Nigropunctata</i> species (Pallidoperidiaceae) on <i>Bambusa vulgaris</i> from northern Thailand"
     },
     {
       "id": "2-s2.0-105046885584",
@@ -930,12 +930,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -1478,7 +1478,7 @@
       "matchedStaff": [
         "Asst. Prof. Dr. Patchara Punyamoonwongsa"
       ],
-      "affiliation": "Chulalongkorn University; Chiang Mai University; Aston University; Faculty of Science, Mahidol University; Naresuan University; Mae Fah Luang University; School of Medicine, Mae Fah Luang University; Center of Excellence in Materials Science and Technology",
+      "affiliation": "Chulalongkorn University; Chiang Mai University; Aston University; Faculty of Science, Mahidol University; Naresuan University; Mae Fah Luang University; Center of Excellence in Materials Science and Technology; School of Medicine, Mae Fah Luang University",
       "affiliationCountries": [
         "Thailand",
         "United Kingdom"
@@ -1697,7 +1697,7 @@
       "quartileYear": "2026",
       "citeScore": "1.7",
       "citeScorePercentile": "40",
-      "citations": 0,
+      "citations": 1,
       "authors": [
         "Linn M.M.",
         "Bhunjun C.S.",
@@ -1740,12 +1740,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -1801,12 +1801,12 @@
       "sdgs": [],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -2304,11 +2304,11 @@
       "titleItalics": [
         "Tiliacora triandra"
       ],
-      "titleHtml": "Neuroprotective effects of <i>Tiliacora triandra</i> (Colebr.) Diels leaf extract against lipopolysaccharide‑induced memory impairment via anti‑neuroinflammation",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Tiliacora triandra"
-      ]
+      ],
+      "titleHtml": "Neuroprotective effects of <i>Tiliacora triandra</i> (Colebr.) Diels leaf extract against lipopolysaccharide‑induced memory impairment via anti‑neuroinflammation"
     },
     {
       "id": "2-s2.0-105042778930",
@@ -2411,13 +2411,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Pattana Kakumyan": "co_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Pattana Kakumyan": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -2429,12 +2429,12 @@
         "Kirschsteiniothelia",
         "Litchi chinensis"
       ],
-      "titleHtml": "Morphological and Phylogenetic Analysis Reveals a Novel Taxon and a New Host Record of <i>Kirschsteiniothelia</i> on <i>Litchi chinensis</i> Litter From Southern China",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Kirschsteiniothelia",
         "Litchi chinensis"
-      ]
+      ],
+      "titleHtml": "Morphological and Phylogenetic Analysis Reveals a Novel Taxon and a New Host Record of <i>Kirschsteiniothelia</i> on <i>Litchi chinensis</i> Litter From Southern China"
     },
     {
       "id": "2-s2.0-105037581868",
@@ -2449,7 +2449,7 @@
       "quartileYear": "2026",
       "citeScore": "3.2",
       "citeScorePercentile": "67",
-      "citations": 0,
+      "citations": 1,
       "authors": [
         "Li H.",
         "Wanasinghe D.N.",
@@ -2498,13 +2498,13 @@
         "Dinemasporium",
         "Periconia"
       ],
-      "titleHtml": "Multilocus Phylogeny and Morphology Reveal New Host Records of <i>Didymella</i>, <i>Dinemasporium</i>, and <i>Periconia</i> From Bryophytes and Ferns in Southern China",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Didymella",
         "Dinemasporium",
         "Periconia"
-      ]
+      ],
+      "titleHtml": "Multilocus Phylogeny and Morphology Reveal New Host Records of <i>Didymella</i>, <i>Dinemasporium</i>, and <i>Periconia</i> From Bryophytes and Ferns in Southern China"
     },
     {
       "id": "2-s2.0-105039178882",
@@ -2570,7 +2570,7 @@
         "Hamamoto H."
       ],
       "matchedStaff": [],
-      "affiliation": "The University of Queensland; Monash University; Tohoku University; The University of Sheffield; University of Toronto Faculty of Medicine; University of Auckland; Universidade Federal de Minas Gerais; Curtin University; Mahidol University; Chulalongkorn University; Academy of Scientific and Innovative Research (AcSIR); American University of Beirut; Jichi Medical University; Graduate School of Medicine; Thammasat University; UK Centre for Ecology & Hydrology; National Chemical Laboratory India; Juntendo University School of Medicine; Faculty of Science, Mahidol University; The Kids Research Institute Australia; Yamagata University Faculty of Medicine; Medizinische Fakultät; Acıbadem Mehmet Ali Aydınlar Üniversitesi; School of Public Health; Faculty of Medicine, Chulalongkorn University; UWA Medical School; King Chulalongkorn Memorial Hospital; Mae Fah Luang University; Ministry of Higher Education, Science, Research and Innovation; Perth Children's Hospital; Faculty of Medicine, Thammasat University; University of Malaya Medical Centre; University of the Philippines College of Medicine; Armed Forces Research Institute of Medical Sciences, Thailand; Chulabhorn Royal Academy; Wayamba University of Sri Lanka; Yamagata Prefectural Central Hospital; Kitasato University Graduate School of Medical Science; Royal University of Phnom Penh; The Tokyo Foundation for Policy Research; Hospital of Chongqing University; Yamagata Prefectural University of Health Sciences; Adamawa State University, Mubi; Mahidol University, Center of Excellence for Vectors and Vector-Borne Diseases; St. Carolus Hospital; University of Goroka; Partner Site Bonn-Cologne; Centre of Excellence in Mathematics; Fuyang Women and Children's Hospital; National Institute of Health; Bioberrys Healthcare and Research Centre; National University of Vanuatu; Mahosot Hospital; So Pyay Clinic",
+      "affiliation": "The University of Queensland; Monash University; Tohoku University; The University of Sheffield; University of Toronto Faculty of Medicine; University of Auckland; Universidade Federal de Minas Gerais; Curtin University; Mahidol University; Chulalongkorn University; Academy of Scientific and Innovative Research (AcSIR); American University of Beirut; Jichi Medical University; Graduate School of Medicine; Thammasat University; UK Centre for Ecology & Hydrology; National Chemical Laboratory India; Juntendo University School of Medicine; Faculty of Science, Mahidol University; The Kids Research Institute Australia; Yamagata University Faculty of Medicine; Medizinische Fakultät; Acıbadem Mehmet Ali Aydınlar Üniversitesi; School of Public Health; Faculty of Medicine, Chulalongkorn University; King Chulalongkorn Memorial Hospital; UWA Medical School; Mae Fah Luang University; Ministry of Higher Education, Science, Research and Innovation; Perth Children's Hospital; Faculty of Medicine, Thammasat University; University of Malaya Medical Centre; University of the Philippines College of Medicine; Armed Forces Research Institute of Medical Sciences, Thailand; Chulabhorn Royal Academy; Wayamba University of Sri Lanka; Yamagata Prefectural Central Hospital; Kitasato University Graduate School of Medical Science; Royal University of Phnom Penh; The Tokyo Foundation for Policy Research; Hospital of Chongqing University; Yamagata Prefectural University of Health Sciences; Adamawa State University, Mubi; Mahidol University, Center of Excellence for Vectors and Vector-Borne Diseases; St. Carolus Hospital; University of Goroka; Partner Site Bonn-Cologne; Centre of Excellence in Mathematics; Fuyang Women and Children's Hospital; National Institute of Health; Bioberrys Healthcare and Research Centre; National University of Vanuatu; Mahosot Hospital; So Pyay Clinic",
       "affiliationCountries": [
         "Australia",
         "Brazil",
@@ -2611,11 +2611,11 @@
       "titleItalics": [
         "Plasmodium knowlesi"
       ],
-      "titleHtml": "Tracking <i>Plasmodium knowlesi</i> Through Fecal DNA for Monitoring Zoonotic Transmission in Wild Macaques Across Southeast and South Asia",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Plasmodium knowlesi"
-      ]
+      ],
+      "titleHtml": "Tracking <i>Plasmodium knowlesi</i> Through Fecal DNA for Monitoring Zoonotic Transmission in Wild Macaques Across Southeast and South Asia"
     },
     {
       "id": "2-s2.0-105038400807",
@@ -2669,12 +2669,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -3108,11 +3108,11 @@
         "purM",
         "Burkholderia cenocepacia"
       ],
-      "titleHtml": "Functional analysis of <i>purM</i> in <i>Burkholderia cenocepacia</i> using a trimethoprim-selectable allelic exchange and mini-Tn7 complementation approach",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Burkholderia cenocepacia"
-      ]
+      ],
+      "titleHtml": "Functional analysis of <i>purM</i> in <i>Burkholderia cenocepacia</i> using a trimethoprim-selectable allelic exchange and mini-Tn7 complementation approach"
     },
     {
       "id": "2-s2.0-105039227745",
@@ -3235,12 +3235,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -3251,11 +3251,11 @@
       "titleItalics": [
         "Helicosporium sexuale"
       ],
-      "titleHtml": "Four New Dibenzo-α-pyrones From <i>Helicosporium sexuale</i> LZ15",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Helicosporium sexuale"
-      ]
+      ],
+      "titleHtml": "Four New Dibenzo-α-pyrones From <i>Helicosporium sexuale</i> LZ15"
     },
     {
       "id": "2-s2.0-105037096387",
@@ -3473,12 +3473,12 @@
       "sdgs": [],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -3548,13 +3548,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Natsaran Saichana": "co_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Natsaran Saichana": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -3615,13 +3615,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Kitiphong Khongphinitbunjong": "co_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Kitiphong Khongphinitbunjong": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -3737,12 +3737,12 @@
       "sdgs": [],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -3769,7 +3769,7 @@
       "quartileYear": "2026",
       "citeScore": "13.9",
       "citeScorePercentile": "95",
-      "citations": 3,
+      "citations": 4,
       "authors": [
         "Pankongadisak P.",
         "Kiti K.",
@@ -3857,11 +3857,11 @@
       "titleItalics": [
         "Lasiobelonium sublanceolatum"
       ],
-      "titleHtml": "<i>Lasiobelonium sublanceolatum</i> sp. nov. (Solenopeziaceae, Helotiales) from Yunnan, China",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Lasiobelonium sublanceolatum"
-      ]
+      ],
+      "titleHtml": "<i>Lasiobelonium sublanceolatum</i> sp. nov. (Solenopeziaceae, Helotiales) from Yunnan, China"
     },
     {
       "id": "2-s2.0-105033632665",
@@ -3992,11 +3992,11 @@
       "titleItalics": [
         "Nagrajchalara"
       ],
-      "titleHtml": "Three New Species of <i>Nagrajchalara</i> in Yunnan Province, China",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Nagrajchalara"
-      ]
+      ],
+      "titleHtml": "Three New Species of <i>Nagrajchalara</i> in Yunnan Province, China"
     },
     {
       "id": "2-s2.0-105024007513",
@@ -4119,12 +4119,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -4191,11 +4191,11 @@
       "titleItalics": [
         "Nigrograna jinghongensis"
       ],
-      "titleHtml": "First Report on the Asexual Morphology of <i>Nigrograna jinghongensis</i> (Nigrogranaceae, Pleosporales) with a New Host Record from China",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Nigrograna jinghongensis"
-      ]
+      ],
+      "titleHtml": "First Report on the Asexual Morphology of <i>Nigrograna jinghongensis</i> (Nigrogranaceae, Pleosporales) with a New Host Record from China"
     },
     {
       "id": "2-s2.0-105035335150",
@@ -4261,11 +4261,11 @@
       "titleItalics": [
         "Aquapteridospora guangxiensis"
       ],
-      "titleHtml": "Identification of <i>Aquapteridospora guangxiensis</i> sp. nov., a Novel Lignicolous Freshwater Fungus from Guangxi Province, China",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Aquapteridospora guangxiensis"
-      ]
+      ],
+      "titleHtml": "Identification of <i>Aquapteridospora guangxiensis</i> sp. nov., a Novel Lignicolous Freshwater Fungus from Guangxi Province, China"
     },
     {
       "id": "2-s2.0-105035014852",
@@ -4280,7 +4280,7 @@
       "quartileYear": "2026",
       "citeScore": "3.2",
       "citeScorePercentile": "67",
-      "citations": 3,
+      "citations": 4,
       "authors": [
         "Liu X.F.",
         "Tibpromma S.",
@@ -4324,11 +4324,11 @@
       "titleItalics": [
         "Paracremonium yunnanense"
       ],
-      "titleHtml": "<i>Paracremonium yunnanense</i> (Sordariomycetes), a New Fungus From Swallow Cave in Yunnan Province, China",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Paracremonium yunnanense"
-      ]
+      ],
+      "titleHtml": "<i>Paracremonium yunnanense</i> (Sordariomycetes), a New Fungus From Swallow Cave in Yunnan Province, China"
     },
     {
       "id": "2-s2.0-105035357534",
@@ -4387,11 +4387,11 @@
       "titleItalics": [
         "Vamsapriya pseudosasae"
       ],
-      "titleHtml": "<i>Vamsapriya pseudosasae</i> sp. nov. (Vamsapriyaceae, Xylariales): A Synnematous Bambusicolous Hyphomycete from Guangdong Province, China",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Vamsapriya pseudosasae"
-      ]
+      ],
+      "titleHtml": "<i>Vamsapriya pseudosasae</i> sp. nov. (Vamsapriyaceae, Xylariales): A Synnematous Bambusicolous Hyphomycete from Guangdong Province, China"
     },
     {
       "id": "2-s2.0-105028495884",
@@ -4437,12 +4437,12 @@
       "sdgs": [],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -4574,12 +4574,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -4798,7 +4798,7 @@
       "quartileYear": "2026",
       "citeScore": "9.1",
       "citeScorePercentile": "80",
-      "citations": 1,
+      "citations": 2,
       "authors": [
         "Madech P.",
         "Khammata N.",
@@ -4999,12 +4999,12 @@
         "Daldinia eschscholtzii",
         "Oncosperma"
       ],
-      "titleHtml": "The Power of <i>Daldinia eschscholtzii</i> MFLUCC 20-0215 Fungal Endophytes Native to Nibung Palm (<i>Oncosperma</i> sp.) in Stimulating Plant Growth",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Daldinia eschscholtzii",
         "Oncosperma"
-      ]
+      ],
+      "titleHtml": "The Power of <i>Daldinia eschscholtzii</i> MFLUCC 20-0215 Fungal Endophytes Native to Nibung Palm (<i>Oncosperma</i> sp.) in Stimulating Plant Growth"
     },
     {
       "id": "2-s2.0-105027705504",
@@ -5061,13 +5061,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Pattana Kakumyan": "corresponding_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Pattana Kakumyan": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -5136,12 +5136,12 @@
         "Paraconiothyrium bonneyae",
         "Pteris multifida"
       ],
-      "titleHtml": "Bioactive Isocoumarin Derivatives from the Endophytic Fungus <i>Paraconiothyrium bonneyae</i> NS16 of <i>Pteris multifida</i>",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Paraconiothyrium bonneyae",
         "Pteris multifida"
-      ]
+      ],
+      "titleHtml": "Bioactive Isocoumarin Derivatives from the Endophytic Fungus <i>Paraconiothyrium bonneyae</i> NS16 of <i>Pteris multifida</i>"
     },
     {
       "id": "2-s2.0-105034086285",
@@ -5437,11 +5437,11 @@
       "titleItalics": [
         "Pestalotiopsis"
       ],
-      "titleHtml": "Antibacterial activity of volatile compounds and crude extracts from <i>Pestalotiopsis</i> species with GC-MS chemical profiling",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Pestalotiopsis"
-      ]
+      ],
+      "titleHtml": "Antibacterial activity of volatile compounds and crude extracts from <i>Pestalotiopsis</i> species with GC-MS chemical profiling"
     },
     {
       "id": "2-s2.0-105031730658",
@@ -5602,12 +5602,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -5619,11 +5619,11 @@
         "Citrus",
         "Psidium"
       ],
-      "titleHtml": "Revealing Pathogens and Disease-Associated Ascomycetes in Post-Harvest <i>Citrus</i> and <i>Psidium</i> Fruits in Markets in Northern Thailand",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Psidium"
-      ]
+      ],
+      "titleHtml": "Revealing Pathogens and Disease-Associated Ascomycetes in Post-Harvest <i>Citrus</i> and <i>Psidium</i> Fruits in Markets in Northern Thailand"
     },
     {
       "id": "2-s2.0-105035588643",
@@ -5805,8 +5805,8 @@
       "titleItalics": [
         "cordyceps sinensis, C. militaris and C. cicadae"
       ],
-      "titleHtml": "Anti-cancer effects of <i>cordyceps sinensis, C. militaris and C. cicadae</i> and their mechanisms of action",
-      "sciNamesChecked": true
+      "sciNamesChecked": true,
+      "titleHtml": "Anti-cancer effects of <i>cordyceps sinensis, C. militaris and C. cicadae</i> and their mechanisms of action"
     },
     {
       "id": "2-s2.0-105032432139",
@@ -6354,13 +6354,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Khanobporn Tangtrakulwanich": "co_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Khanobporn Tangtrakulwanich": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -6413,13 +6413,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Pattana Kakumyan": "co_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Pattana Kakumyan": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -6790,12 +6790,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -6806,11 +6806,11 @@
       "titleItalics": [
         "Diaporthe"
       ],
-      "titleHtml": "Species diversity of <i>Diaporthe</i> on mangroves: Taxonomic novelties, pathogenic associations, and phylogenetic reassessment of endophytes",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Diaporthe"
-      ]
+      ],
+      "titleHtml": "Species diversity of <i>Diaporthe</i> on mangroves: Taxonomic novelties, pathogenic associations, and phylogenetic reassessment of endophytes"
     },
     {
       "id": "2-s2.0-105048196587",
@@ -6859,13 +6859,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Natsaran Saichana": "co_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Natsaran Saichana": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -7018,7 +7018,7 @@
     {
       "id": "2-s2.0-105037171398",
       "year": 2026,
-      "title": "Synthetic Strategies for Mono-Carbonyl Curcumin Analogues: Reaction Optimisation, Substituent Influence, and Emerging Sustainable Methods",
+      "title": "Synthetic Strategies for Mono-Carbonyl Curcumin Analogues: Reaction Optimization, Substituent Influence, and Emerging Sustainable Methods",
       "doi": "10.2174/0115701794450098260224075443",
       "journal": "Current Organic Synthesis",
       "sourceId": "4700152613",
@@ -7074,6 +7074,9 @@
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
+      "volume": "23",
+      "issue": "4",
+      "pages": "261-274",
       "crossrefChecked": true,
       "sciNamesChecked": true
     },
@@ -7298,7 +7301,7 @@
       "quartileYear": "2026",
       "citeScore": "4.5",
       "citeScorePercentile": "81",
-      "citations": 0,
+      "citations": 1,
       "authors": [
         "Xu R.F.",
         "Karunarathna S.C.",
@@ -7527,13 +7530,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Natsaran Saichana": "co_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Natsaran Saichana": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -7607,12 +7610,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -7792,11 +7795,11 @@
       "titleItalics": [
         "Derris scandens"
       ],
-      "titleHtml": "Phytochemical and Geographical Comparison of <i>Derris scandens</i> (Roxb.) Benth. Leaves and Stems and Their Nitric Oxide Production Inhibitory Activity",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Derris scandens"
-      ]
+      ],
+      "titleHtml": "Phytochemical and Geographical Comparison of <i>Derris scandens</i> (Roxb.) Benth. Leaves and Stems and Their Nitric Oxide Production Inhibitory Activity"
     },
     {
       "id": "2-s2.0-105048988179",
@@ -7953,12 +7956,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -8312,12 +8315,12 @@
       "sdgs": [],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -8394,12 +8397,12 @@
         "Sordariales",
         "Carex"
       ],
-      "titleHtml": "Unveiling a novel <i>Zopfiella</i> species (<i>Lasiosphaeriaceae</i>, <i>Sordariales</i>): morphological characteristics and multigene phylogeny from <i>Carex</i> sp., (Cyperaceae) in Thailand",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Zopfiella",
         "Carex"
-      ]
+      ],
+      "titleHtml": "Unveiling a novel <i>Zopfiella</i> species (<i>Lasiosphaeriaceae</i>, <i>Sordariales</i>): morphological characteristics and multigene phylogeny from <i>Carex</i> sp., (Cyperaceae) in Thailand"
     },
     {
       "id": "2-s2.0-105023699751",
@@ -8524,11 +8527,11 @@
       "titleItalics": [
         "Fitzroyomyces"
       ],
-      "titleHtml": "Morphological and phylogenic appraisal of a novel species and a new record of <i>Fitzroyomyces</i> in Yunnan Province, China",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Fitzroyomyces"
-      ]
+      ],
+      "titleHtml": "Morphological and phylogenic appraisal of a novel species and a new record of <i>Fitzroyomyces</i> in Yunnan Province, China"
     },
     {
       "id": "2-s2.0-105008990670",
@@ -8591,11 +8594,11 @@
       "titleItalics": [
         "Rhodophana"
       ],
-      "titleHtml": "A new entolomatoid species of <i>Rhodophana</i> (Entolomataceae, Agaricales) from Thailand",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Rhodophana"
-      ]
+      ],
+      "titleHtml": "A new entolomatoid species of <i>Rhodophana</i> (Entolomataceae, Agaricales) from Thailand"
     },
     {
       "id": "2-s2.0-105009458995",
@@ -8647,12 +8650,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -8666,12 +8669,12 @@
         "Heynea trijuga",
         "Meliaceae"
       ],
-      "titleHtml": "<i>Anacacumisporium thailandicum</i> (<i>Chaetosphaeriaceae, Sordariomycetes</i>), a new species from <i>Heynea trijuga</i> (<i>Meliaceae</i>) in Northern Thailand",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Anacacumisporium thailandicum",
         "Heynea trijuga"
-      ]
+      ],
+      "titleHtml": "<i>Anacacumisporium thailandicum</i> (<i>Chaetosphaeriaceae, Sordariomycetes</i>), a new species from <i>Heynea trijuga</i> (<i>Meliaceae</i>) in Northern Thailand"
     },
     {
       "id": "2-s2.0-85212680048",
@@ -8726,14 +8729,14 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author",
         "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
         "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -8745,11 +8748,11 @@
         "Myxospora",
         "Hypocreales, Sordariomycetes"
       ],
-      "titleHtml": "A new <i>Myxospora</i> (<i>Hypocreales, Sordariomycetes</i>) species from the Tibetan Plateau, China",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Myxospora"
-      ]
+      ],
+      "titleHtml": "A new <i>Myxospora</i> (<i>Hypocreales, Sordariomycetes</i>) species from the Tibetan Plateau, China"
     },
     {
       "id": "2-s2.0-105002248706",
@@ -8764,7 +8767,7 @@
       "quartileYear": "2025",
       "citeScore": "3.2",
       "citeScorePercentile": "63",
-      "citations": 1,
+      "citations": 2,
       "authors": [
         "Gunarathne A.",
         "Bhunjun C.S.",
@@ -8801,12 +8804,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -8817,11 +8820,11 @@
       "titleItalics": [
         "Hyophila involuta"
       ],
-      "titleHtml": "Bryendophyte fungal association of <i>Hyophila involuta</i> in Northern Thailand",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Hyophila involuta"
-      ]
+      ],
+      "titleHtml": "Bryendophyte fungal association of <i>Hyophila involuta</i> in Northern Thailand"
     },
     {
       "id": "2-s2.0-105002060141",
@@ -8836,7 +8839,7 @@
       "quartileYear": "2025",
       "citeScore": "3.2",
       "citeScorePercentile": "63",
-      "citations": 3,
+      "citations": 4,
       "authors": [
         "Kularathnage N.D.",
         "Senanayake I.C.",
@@ -8866,12 +8869,12 @@
       "sdgs": [],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -8885,13 +8888,13 @@
         "Cladophialophora",
         "Epibryon"
       ],
-      "titleHtml": "Systematics and physiology of <i>Cladophialophora matsushimae</i> (<i>Chaetothyriales</i>) associated with ant carton and five new combinations in <i>Cladophialophora</i> and <i>Epibryon</i>",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Cladophialophora matsushimae",
         "Cladophialophora",
         "Epibryon"
-      ]
+      ],
+      "titleHtml": "Systematics and physiology of <i>Cladophialophora matsushimae</i> (<i>Chaetothyriales</i>) associated with ant carton and five new combinations in <i>Cladophialophora</i> and <i>Epibryon</i>"
     },
     {
       "id": "2-s2.0-85175371853",
@@ -8951,12 +8954,12 @@
         "velezensis",
         "Lasiodiplodia theobromae"
       ],
-      "titleHtml": "Antagonistic potential of <i>Bacillus amyloliquefaciens</i> and <i>B</i>. <i>velezensis</i> as biocontrol agents against <i>Lasiodiplodia theobromae</i>",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Bacillus amyloliquefaciens",
         "Lasiodiplodia theobromae"
-      ]
+      ],
+      "titleHtml": "Antagonistic potential of <i>Bacillus amyloliquefaciens</i> and <i>B</i>. <i>velezensis</i> as biocontrol agents against <i>Lasiodiplodia theobromae</i>"
     },
     {
       "id": "2-s2.0-105024221801",
@@ -9217,12 +9220,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -9463,13 +9466,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Pattana Kakumyan": "co_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Pattana Kakumyan": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -9651,12 +9654,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -9745,7 +9748,7 @@
       "quartileYear": "2025",
       "citeScore": "19.4",
       "citeScorePercentile": "99",
-      "citations": 1,
+      "citations": 2,
       "authors": [
         "Jitkokkruad K.",
         "Ruksakulpiwat C.",
@@ -9871,8 +9874,8 @@
       "titleItalics": [
         "N"
       ],
-      "titleHtml": "Bromoform-Mediated Diblock Copolymerization of Acrylamide and <i>N</i>,N-Dimethylacrylamide in Aqueous Solution",
-      "sciNamesChecked": true
+      "sciNamesChecked": true,
+      "titleHtml": "Bromoform-Mediated Diblock Copolymerization of Acrylamide and <i>N</i>,N-Dimethylacrylamide in Aqueous Solution"
     },
     {
       "id": "2-s2.0-105026195759",
@@ -9932,12 +9935,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -10154,7 +10157,7 @@
       "quartileYear": "2024",
       "citeScore": "46.0",
       "citeScorePercentile": "99",
-      "citations": 11,
+      "citations": 12,
       "authors": [
         "Lu L.",
         "Karunarathna S.C.",
@@ -10200,12 +10203,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -10353,7 +10356,7 @@
       "quartileYear": "2025",
       "citeScore": "1.9",
       "citeScorePercentile": "40",
-      "citations": 2,
+      "citations": 4,
       "authors": [
         "Chia P.",
         "Han M.Y.",
@@ -11195,7 +11198,7 @@
       "quartileYear": "2025",
       "citeScore": "7.4",
       "citeScorePercentile": "79",
-      "citations": 6,
+      "citations": 7,
       "authors": [
         "Chanmontri M.",
         "Kiti K.",
@@ -11253,7 +11256,7 @@
       "quartileYear": "2025",
       "citeScore": "11.4",
       "citeScorePercentile": "93",
-      "citations": 10,
+      "citations": 11,
       "authors": [
         "Kiti K.",
         "Sirikarn P.",
@@ -11422,7 +11425,7 @@
       "quartileYear": "2025",
       "citeScore": "1.6",
       "citeScorePercentile": "54",
-      "citations": 1,
+      "citations": 2,
       "authors": [
         "Tun Z.L.",
         "Thiyagaraja V.",
@@ -11450,12 +11453,12 @@
       "sdgs": [],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -11482,7 +11485,7 @@
       "quartileYear": "2024",
       "citeScore": "46.0",
       "citeScorePercentile": "99",
-      "citations": 2,
+      "citations": 3,
       "authors": [
         "Samaradiwakara N.P.",
         "Perera R.H.",
@@ -11529,12 +11532,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -11557,7 +11560,7 @@
       "quartileYear": "2024",
       "citeScore": "46.0",
       "citeScorePercentile": "99",
-      "citations": 16,
+      "citations": 18,
       "authors": [
         "Shen H.W.",
         "Bao D.F.",
@@ -11785,12 +11788,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -11845,13 +11848,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Somrudee Nilthong": "co_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Somrudee Nilthong": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -11915,12 +11918,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -12404,11 +12407,11 @@
       "titleItalics": [
         "Goniothalamus tortilipetalus"
       ],
-      "titleHtml": "Alkaloids and Styryl Lactones from <i>Goniothalamus tortilipetalus</i> and Their Biological Activities",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Goniothalamus tortilipetalus"
-      ]
+      ],
+      "titleHtml": "Alkaloids and Styryl Lactones from <i>Goniothalamus tortilipetalus</i> and Their Biological Activities"
     },
     {
       "id": "2-s2.0-105011491956",
@@ -12494,7 +12497,7 @@
       "quartileYear": "2025",
       "citeScore": "1.9",
       "citeScorePercentile": "40",
-      "citations": 5,
+      "citations": 6,
       "authors": [
         "Han M.",
         "Karunarathna S.C.",
@@ -12694,12 +12697,12 @@
       "sdgs": [],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -12722,7 +12725,7 @@
       "quartileYear": "2025",
       "citeScore": "7.1",
       "citeScorePercentile": "99",
-      "citations": 7,
+      "citations": 9,
       "authors": [
         "Anatachodwanit A.",
         "Chanpirom S.",
@@ -12817,13 +12820,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Pattana Kakumyan": "co_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Pattana Kakumyan": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -13656,13 +13659,13 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
         "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
         "Ajarn Dr. Naritsada Thongklang": "co_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
         "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
         "Ajarn Dr. Naritsada Thongklang": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
@@ -13705,7 +13708,7 @@
         "Asst. Prof. Dr. Kitiphong Khongphinitbunjong",
         "Asst. Prof. Dr. Ruvishika Jayawardena"
       ],
-      "affiliation": "Kyung Hee University; Martin-Luther-Universität Halle-Wittenberg; College of Sciences; University of Arkansas; Chiang Mai University; Mae Fah Luang University; Manaaki Whenua – Landcare Research; Faculty of Science",
+      "affiliation": "Kyung Hee University; Martin-Luther-Universität Halle-Wittenberg; College of Sciences; Chiang Mai University; University of Arkansas; Mae Fah Luang University; Manaaki Whenua – Landcare Research; Faculty of Science",
       "affiliationCountries": [
         "Australia",
         "Germany",
@@ -13735,13 +13738,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Kitiphong Khongphinitbunjong": "co_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Kitiphong Khongphinitbunjong": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -13827,7 +13830,7 @@
       "quartileYear": "2025",
       "citeScore": "1.4",
       "citeScorePercentile": "50",
-      "citations": 1,
+      "citations": 3,
       "authors": [
         "Afshari N.",
         "Gomes de Farias A.R.",
@@ -13857,12 +13860,12 @@
       "sdgs": [],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -14086,7 +14089,7 @@
       "quartileYear": "2024",
       "citeScore": "46.0",
       "citeScorePercentile": "99",
-      "citations": 31,
+      "citations": 33,
       "authors": [
         "Cao B.",
         "Phurbu D.",
@@ -14386,7 +14389,7 @@
       "quartileYear": "2025",
       "citeScore": "8.7",
       "citeScorePercentile": "93",
-      "citations": 7,
+      "citations": 8,
       "authors": [
         "Absalan S.",
         "Armand A.",
@@ -14430,12 +14433,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -14458,7 +14461,7 @@
       "quartileYear": "2025",
       "citeScore": "5.3",
       "citeScorePercentile": "68",
-      "citations": 17,
+      "citations": 19,
       "authors": [
         "Pongpiachan S.",
         "Khruengsai S.",
@@ -14565,12 +14568,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -14708,13 +14711,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Prapassorn Damrongkool Eungwanichayapant": "corresponding_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Prapassorn Damrongkool Eungwanichayapant": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -14987,7 +14990,7 @@
       "quartileYear": "2024",
       "citeScore": "46.0",
       "citeScorePercentile": "99",
-      "citations": 51,
+      "citations": 53,
       "authors": [
         "Sun Y.R.",
         "Hyde K.D.",
@@ -15027,12 +15030,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -15101,11 +15104,11 @@
       "titleItalics": [
         "Wurfbainia schmidtii"
       ],
-      "titleHtml": "An Anisole Derivative in the Essential oil of <i>Wurfbainia schmidtii</i> with Virucidal Activity Against SARS-CoV-2 and Anti-Inflammatory Properties",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Wurfbainia schmidtii"
-      ]
+      ],
+      "titleHtml": "An Anisole Derivative in the Essential oil of <i>Wurfbainia schmidtii</i> with Virucidal Activity Against SARS-CoV-2 and Anti-Inflammatory Properties"
     },
     {
       "id": "2-s2.0-105001071638",
@@ -15120,7 +15123,7 @@
       "quartileYear": "2025",
       "citeScore": "7.7",
       "citeScorePercentile": "91",
-      "citations": 16,
+      "citations": 17,
       "authors": [
         "Du T.Y.",
         "Tibpromma S.",
@@ -15140,7 +15143,7 @@
       "matchedStaff": [
         "Adjunct Prof. Dr. Kevin Hyde"
       ],
-      "affiliation": "University of Electronic Science and Technology of China; College of Sciences; University of Arkansas; Chiang Mai University; Mae Fah Luang University; Qujing Normal University; Agharkar Research Institute; National Institute of Fundamental Studies, Sri Lanka",
+      "affiliation": "University of Electronic Science and Technology of China; College of Sciences; Chiang Mai University; University of Arkansas; Mae Fah Luang University; Qujing Normal University; Agharkar Research Institute; National Institute of Fundamental Studies, Sri Lanka",
       "affiliationCountries": [
         "China",
         "India",
@@ -16024,13 +16027,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Somrudee Nilthong": "co_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Somrudee Nilthong": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -16057,7 +16060,7 @@
       "quartileYear": "2025",
       "citeScore": "1.9",
       "citeScorePercentile": "40",
-      "citations": 6,
+      "citations": 7,
       "authors": [
         "Luo L.",
         "Chethana K.W.T.",
@@ -16594,11 +16597,11 @@
       "titleItalics": [
         "Tacca chantrieri"
       ],
-      "titleHtml": "<i>Tacca chantrieri</i> André Rhizome Extract Alleviates Scopolamine-Induced Cognitive Impairment and Neuroinflammation in Rats",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Tacca chantrieri"
-      ]
+      ],
+      "titleHtml": "<i>Tacca chantrieri</i> André Rhizome Extract Alleviates Scopolamine-Induced Cognitive Impairment and Neuroinflammation in Rats"
     },
     {
       "id": "2-s2.0-105004560906",
@@ -16936,11 +16939,11 @@
       "titleItalics": [
         "Phlebiopsis friesii"
       ],
-      "titleHtml": "<i>Phlebiopsis friesii</i> (Phanerochaetaceae, Polyporales), a New Record in Thailand and the First Preliminary Characterization of Its Potential in Mycelium Mats",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Phlebiopsis friesii"
-      ]
+      ],
+      "titleHtml": "<i>Phlebiopsis friesii</i> (Phanerochaetaceae, Polyporales), a New Record in Thailand and the First Preliminary Characterization of Its Potential in Mycelium Mats"
     },
     {
       "id": "2-s2.0-105000304336",
@@ -17550,8 +17553,8 @@
       "titleItalics": [
         "Geoglossomycetes"
       ],
-      "titleHtml": "Phylogeny of <i>Geoglossomycetes</i> with species diversity in China",
-      "sciNamesChecked": true
+      "sciNamesChecked": true,
+      "titleHtml": "Phylogeny of <i>Geoglossomycetes</i> with species diversity in China"
     },
     {
       "id": "2-s2.0-105008334882",
@@ -17867,12 +17870,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -18123,13 +18126,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Somrudee Nilthong": "co_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Somrudee Nilthong": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -18208,11 +18211,11 @@
       "titleItalics": [
         "Goniothalamus tapis"
       ],
-      "titleHtml": "Styryl lactone derivatives and aristolactam alkaloids from <i>Goniothalamus tapis</i> Miq. and their α-glucosidase inhibitory activity",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Goniothalamus tapis"
-      ]
+      ],
+      "titleHtml": "Styryl lactone derivatives and aristolactam alkaloids from <i>Goniothalamus tapis</i> Miq. and their α-glucosidase inhibitory activity"
     },
     {
       "id": "2-s2.0-105015410637",
@@ -18403,13 +18406,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Pattana Kakumyan": "co_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Pattana Kakumyan": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -18673,12 +18676,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -18752,11 +18755,11 @@
         "Rhexoacrodictys chiangraiensis",
         "Pleurotheciales, Ascomycota"
       ],
-      "titleHtml": "A new lignicolous fungus, <i>Rhexoacrodictys chiangraiensis</i> (<i>Pleurotheciales, Ascomycota</i>), from Northern Thailand",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Rhexoacrodictys chiangraiensis"
-      ]
+      ],
+      "titleHtml": "A new lignicolous fungus, <i>Rhexoacrodictys chiangraiensis</i> (<i>Pleurotheciales, Ascomycota</i>), from Northern Thailand"
     },
     {
       "id": "2-s2.0-105015380954",
@@ -18771,7 +18774,7 @@
       "quartileYear": "2024",
       "citeScore": "18.6",
       "citeScorePercentile": "98",
-      "citations": 8,
+      "citations": 10,
       "authors": [
         "Karimi O.",
         "Hyde K.D.",
@@ -18940,7 +18943,7 @@
       "quartileYear": "2025",
       "citeScore": "4.8",
       "citeScorePercentile": "80",
-      "citations": 14,
+      "citations": 16,
       "authors": [
         "Xiao X.J.",
         "Liu N.G.",
@@ -19070,7 +19073,7 @@
       "quartileYear": "2025",
       "citeScore": "4.8",
       "citeScorePercentile": "80",
-      "citations": 2,
+      "citations": 3,
       "authors": [
         "Zhang J.Y.",
         "Hyde K.D.",
@@ -19157,12 +19160,12 @@
       "sdgs": [],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -19237,7 +19240,7 @@
       "quartileYear": "2025",
       "citeScore": "4.0",
       "citeScorePercentile": "59",
-      "citations": 1,
+      "citations": 2,
       "authors": [
         "Zhao Y.",
         "Qian Z.",
@@ -19280,11 +19283,11 @@
       "titleItalics": [
         "Dendrobium"
       ],
-      "titleHtml": "Rapid Authentication of <i>Dendrobium</i> Species Using Attenuated Total Reflectance Fourier Transform Infrared (ATR-FTIR) and Fourier Transform Near–Infrared (FT-NIR) Spectroscopies with Orthogonal Partial Least Squares–Discriminant Analysis (OPLS-DA)",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Dendrobium"
-      ]
+      ],
+      "titleHtml": "Rapid Authentication of <i>Dendrobium</i> Species Using Attenuated Total Reflectance Fourier Transform Infrared (ATR-FTIR) and Fourier Transform Near–Infrared (FT-NIR) Spectroscopies with Orthogonal Partial Least Squares–Discriminant Analysis (OPLS-DA)"
     },
     {
       "id": "2-s2.0-105018709216",
@@ -19341,13 +19344,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Somrudee Nilthong": "co_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Somrudee Nilthong": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -19373,7 +19376,7 @@
       "quartileYear": "2025",
       "citeScore": "4.8",
       "citeScorePercentile": "80",
-      "citations": 5,
+      "citations": 6,
       "authors": [
         "Apurillo C.C.S.",
         "Phukhamsakda C.",
@@ -19488,7 +19491,7 @@
       "quartileYear": "2025",
       "citeScore": "4.8",
       "citeScorePercentile": "80",
-      "citations": 8,
+      "citations": 9,
       "authors": [
         "Han M.Y.",
         "Karunarathna S.C.",
@@ -19786,12 +19789,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -19989,11 +19992,11 @@
       "titleItalics": [
         "Fusarium"
       ],
-      "titleHtml": "Living with bats: polyphasic approach reveals a new <i>Fusarium</i> species in Yunnan Province, China",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Fusarium"
-      ]
+      ],
+      "titleHtml": "Living with bats: polyphasic approach reveals a new <i>Fusarium</i> species in Yunnan Province, China"
     },
     {
       "id": "2-s2.0-105001499405",
@@ -20046,12 +20049,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -20063,11 +20066,11 @@
         "Ijuhya",
         "Ijuhyaceae"
       ],
-      "titleHtml": "Two new species of <i>Ijuhya</i> (<i>Ijuhyaceae</i>, Hypocreales) from ferns in tropical China",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Ijuhya"
-      ]
+      ],
+      "titleHtml": "Two new species of <i>Ijuhya</i> (<i>Ijuhyaceae</i>, Hypocreales) from ferns in tropical China"
     },
     {
       "id": "2-s2.0-105010031986",
@@ -20082,7 +20085,7 @@
       "quartileYear": "2025",
       "citeScore": "4.8",
       "citeScorePercentile": "80",
-      "citations": 6,
+      "citations": 8,
       "authors": [
         "Gomdola D.",
         "Jeewon R.",
@@ -20123,12 +20126,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -20334,12 +20337,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -20406,12 +20409,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -20473,12 +20476,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "first_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "first_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -20538,12 +20541,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -20569,7 +20572,7 @@
       "quartileYear": "2025",
       "citeScore": "4.8",
       "citeScorePercentile": "80",
-      "citations": 4,
+      "citations": 5,
       "authors": [
         "Du T.Y.",
         "Karunarathna S.C.",
@@ -20644,7 +20647,7 @@
       "quartileYear": "2025",
       "citeScore": "4.8",
       "citeScorePercentile": "80",
-      "citations": 3,
+      "citations": 4,
       "authors": [
         "Meng Q.",
         "Diederich P.",
@@ -20687,13 +20690,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Natsaran Saichana": "co_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Natsaran Saichana": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -20912,11 +20915,11 @@
       "titleItalics": [
         "Abutilon indicum"
       ],
-      "titleHtml": "<i>Abutilon indicum</i> (L.) Sweet Extracts Inhibit Key Glucose Metabolic Enzymes While Enhancing Glucose Transport in L6 Myotubes and 3T3L1 Adipocytes",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Abutilon indicum"
-      ]
+      ],
+      "titleHtml": "<i>Abutilon indicum</i> (L.) Sweet Extracts Inhibit Key Glucose Metabolic Enzymes While Enhancing Glucose Transport in L6 Myotubes and 3T3L1 Adipocytes"
     },
     {
       "id": "2-s2.0-105018309457",
@@ -20931,7 +20934,7 @@
       "quartileYear": "2025",
       "citeScore": "5.5",
       "citeScorePercentile": "84",
-      "citations": 15,
+      "citations": 18,
       "authors": [
         "Lu L.",
         "Karunarathna S.C.",
@@ -20985,12 +20988,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -21012,7 +21015,7 @@
       "quartileYear": "2024",
       "citeScore": "18.6",
       "citeScorePercentile": "98",
-      "citations": 3,
+      "citations": 4,
       "authors": [
         "Htet Z.H.",
         "Chethana K.W.T.",
@@ -21071,7 +21074,7 @@
       "quartileYear": "2024",
       "citeScore": "18.6",
       "citeScorePercentile": "98",
-      "citations": 5,
+      "citations": 6,
       "authors": [
         "Du H.Z.",
         "Chi M.F.",
@@ -21244,7 +21247,7 @@
       "quartileYear": "2024",
       "citeScore": "18.6",
       "citeScorePercentile": "98",
-      "citations": 7,
+      "citations": 8,
       "authors": [
         "Du T.Y.",
         "Tibpromma S.",
@@ -21319,7 +21322,7 @@
       "quartileYear": "2025",
       "citeScore": "2.2",
       "citeScorePercentile": "60",
-      "citations": 6,
+      "citations": 8,
       "authors": [
         "Lu W.",
         "Alfagham A.T.",
@@ -21454,7 +21457,7 @@
       "quartileYear": "2024",
       "citeScore": "18.6",
       "citeScorePercentile": "98",
-      "citations": 12,
+      "citations": 14,
       "authors": [
         "Xiao X.J.",
         "Liu N.G.",
@@ -21530,7 +21533,7 @@
       "quartileYear": "2025",
       "citeScore": "3.2",
       "citeScorePercentile": "63",
-      "citations": 270,
+      "citations": 276,
       "authors": [
         "Rathnayaka A.R.",
         "Tennakoon D.S.",
@@ -21543,7 +21546,7 @@
         "Karunarathna S.C."
       ],
       "matchedStaff": [],
-      "affiliation": "King Saud University; College of Sciences; University of Arkansas; Chiang Mai University; Kunming Institute of Botany; Jiangxi Agricultural University; Mae Fah Luang University; Qujing Normal University; National Institute of Fundamental Studies, Sri Lanka; Vishnugupta Vishwavidyapeetam",
+      "affiliation": "King Saud University; College of Sciences; Chiang Mai University; University of Arkansas; Kunming Institute of Botany; Jiangxi Agricultural University; Mae Fah Luang University; Qujing Normal University; National Institute of Fundamental Studies, Sri Lanka; Vishnugupta Vishwavidyapeetam",
       "affiliationCountries": [
         "China",
         "India",
@@ -21607,7 +21610,7 @@
       "matchedStaff": [
         "Asst. Prof. Dr. Ekachai Chukeatirote"
       ],
-      "affiliation": "University of Electronic Science and Technology of China; Shenzhen University; University of Arkansas; Chiang Mai University; Faculdade de Ciências da Universidade de Lisboa; Gauhati University; Mae Fah Luang University; University of Sri Jayewardenepura; Qujing Normal University; National Institute of Fundamental Studies, Sri Lanka",
+      "affiliation": "University of Electronic Science and Technology of China; Shenzhen University; Chiang Mai University; University of Arkansas; Faculdade de Ciências da Universidade de Lisboa; Gauhati University; Mae Fah Luang University; University of Sri Jayewardenepura; Qujing Normal University; National Institute of Fundamental Studies, Sri Lanka",
       "affiliationCountries": [
         "China",
         "India",
@@ -21726,7 +21729,7 @@
       "quartileYear": "2024",
       "citeScore": "46.0",
       "citeScorePercentile": "99",
-      "citations": 17,
+      "citations": 18,
       "authors": [
         "Jayawardena R.S.",
         "Hyde K.D.",
@@ -21806,13 +21809,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Prapassorn Damrongkool Eungwanichayapant": "co_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "first_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "first_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Prapassorn Damrongkool Eungwanichayapant": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -21836,7 +21839,7 @@
       "quartileYear": "2024",
       "citeScore": "18.6",
       "citeScorePercentile": "98",
-      "citations": 44,
+      "citations": 46,
       "authors": [
         "Hongsanan S.",
         "Khuna S.",
@@ -21949,12 +21952,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author",
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author"
       },
       "matchedStaffGroups": {
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -21977,7 +21980,7 @@
       "quartileYear": "2024",
       "citeScore": "18.6",
       "citeScorePercentile": "98",
-      "citations": 32,
+      "citations": 33,
       "authors": [
         "Wijesinghe S.N.",
         "Deng Y.L.",
@@ -22110,7 +22113,7 @@
       "quartileYear": "2024",
       "citeScore": "46.0",
       "citeScorePercentile": "99",
-      "citations": 69,
+      "citations": 71,
       "authors": [
         "Manawasinghe I.S.",
         "Hyde K.D.",
@@ -22290,7 +22293,7 @@
       "quartileYear": "2024",
       "citeScore": "18.6",
       "citeScorePercentile": "98",
-      "citations": 39,
+      "citations": 41,
       "authors": [
         "Thiyagaraja V.",
         "Hyde K.D.",
@@ -22447,12 +22450,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -60913,12 +60916,12 @@
       "sdgs": [],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -60929,11 +60932,11 @@
       "titleItalics": [
         "Rhytidhysteron phayaoense"
       ],
-      "titleHtml": "Morphological and Phylogenetic Evidence for <i>Rhytidhysteron phayaoense</i> sp. nov. (Hysteriaceae) From Northern Thailand",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Rhytidhysteron phayaoense"
-      ]
+      ],
+      "titleHtml": "Morphological and Phylogenetic Evidence for <i>Rhytidhysteron phayaoense</i> sp. nov. (Hysteriaceae) From Northern Thailand"
     },
     {
       "id": "2-s2.0-105051436770",
@@ -61205,12 +61208,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -61277,13 +61280,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Pattana Kakumyan": "co_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Pattana Kakumyan": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -61341,13 +61344,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Natsaran Saichana": "co_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Natsaran Saichana": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -61358,11 +61361,11 @@
       "titleItalics": [
         "Gibellula tengchongensis"
       ],
-      "titleHtml": "<i>Gibellula tengchongensis</i> sp. nov., a New Spider-Parasitic Fungus From China",
       "sciNamesChecked": true,
       "titleSciNames": [
         "Gibellula tengchongensis"
-      ]
+      ],
+      "titleHtml": "<i>Gibellula tengchongensis</i> sp. nov., a New Spider-Parasitic Fungus From China"
     },
     {
       "id": "2-s2.0-105050705843",
@@ -61413,12 +61416,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
       },
       "matchedStaffGroups": {
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -61527,12 +61530,12 @@
       "sdgs": [],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Assoc. Prof. Dr. Orawan Suwantong": "corresponding_author",
-        "Prof. Dr. Surat Laphookhieo": "co_author"
+        "Prof. Dr. Surat Laphookhieo": "co_author",
+        "Assoc. Prof. Dr. Orawan Suwantong": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Assoc. Prof. Dr. Orawan Suwantong": "APC",
-        "Prof. Dr. Surat Laphookhieo": "APC"
+        "Prof. Dr. Surat Laphookhieo": "APC",
+        "Assoc. Prof. Dr. Orawan Suwantong": "APC"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -61600,6 +61603,178 @@
       "academicStaffMatchMethod": "author indexed-name last name plus first-initial match",
       "quartileSource": "Scopus CiteScore",
       "crossrefChecked": true,
+      "sciNamesChecked": true
+    },
+    {
+      "id": "2-s2.0-105054143829",
+      "year": 2026,
+      "title": "Optimized Self-Healing and Antioxidant Hydrogels Based on Gallic Acid–Blended Quaternized Chitosan and Oxidized Pectin for Potential Wound Dressing Applications",
+      "doi": "10.1002/jbm.a.70167",
+      "journal": "Journal of Biomedical Materials Research Part A",
+      "sourceId": "98028",
+      "issn": "15493296",
+      "eIssn": "15524965",
+      "quartile": "Q1",
+      "quartileYear": "2026",
+      "citeScore": "6.8",
+      "citeScorePercentile": "80",
+      "citations": 0,
+      "authors": [
+        "Pankongadisak P.",
+        "Kiti K.",
+        "Faijai P.",
+        "Chanmontri M.",
+        "Grøndahl L.",
+        "Suwantong O."
+      ],
+      "matchedStaff": [
+        "Assoc. Prof. Dr. Orawan Suwantong"
+      ],
+      "affiliation": "The University of Queensland; Mae Fah Luang University",
+      "affiliationCountries": [
+        "Australia",
+        "Thailand"
+      ],
+      "status": "verified",
+      "reviewReason": "Matched by affiliation-wide School of Science query",
+      "schoolAffiliationVerified": true,
+      "schoolAffiliationScope": "School of Science, Mae Fah Luang University",
+      "schoolFilterEvidence": "Matched by Scopus query: AFFIL(\"Mae Fah Luang University\") AND AFFIL(\"School of Science\")",
+      "type": "Article",
+      "sdgs": [
+        {
+          "code": "SDG 3",
+          "label": "Good Health and Well-being",
+          "matchedTerms": [
+            "biomedical"
+          ]
+        }
+      ],
+      "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
+      "matchedStaffRoles": {
+        "Assoc. Prof. Dr. Orawan Suwantong": "corresponding_author"
+      },
+      "matchedStaffGroups": {
+        "Assoc. Prof. Dr. Orawan Suwantong": "APC"
+      },
+      "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
+      "quartileSource": "Scopus CiteScore",
+      "volume": "114",
+      "issue": "11",
+      "articleNumber": "e70167",
+      "crossrefChecked": true,
+      "sciNamesChecked": true
+    },
+    {
+      "id": "2-s2.0-105053590020",
+      "year": 2026,
+      "title": "Kosmimatomyces formicicola sp. nov., an ant-nest-associated fungus in Northern Thailand",
+      "doi": "10.11646/phytotaxa.778.3.2",
+      "journal": "Phytotaxa",
+      "sourceId": "21100209326",
+      "issn": "11793155",
+      "eIssn": "11793163",
+      "quartile": "Q3",
+      "quartileYear": "2026",
+      "citeScore": "1.7",
+      "citeScorePercentile": "40",
+      "citations": 0,
+      "authors": [
+        "Weerasinghe G.O.",
+        "Bhunjun C.S.",
+        "Phukhamsakda C.",
+        "de Hoog S.",
+        "Madagammana A.D.",
+        "Hyde K.D.",
+        "Alghamdi A.",
+        "Halawani I.F."
+      ],
+      "matchedStaff": [
+        "Adjunct Prof. Dr. Kevin Hyde",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun"
+      ],
+      "affiliation": "Guizhou University; Taif University; Mae Fah Luang University; Canisius Wilhelmina Ziekenhuis",
+      "affiliationCountries": [
+        "China",
+        "Netherlands",
+        "Saudi Arabia",
+        "Thailand"
+      ],
+      "status": "verified",
+      "reviewReason": "Matched by affiliation-wide School of Science query",
+      "schoolAffiliationVerified": true,
+      "schoolAffiliationScope": "School of Science, Mae Fah Luang University",
+      "schoolFilterEvidence": "Matched by Scopus query: AFFIL(\"Mae Fah Luang University\") AND AFFIL(\"School of Science\")",
+      "type": "Article",
+      "sdgs": [],
+      "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
+      "matchedStaffRoles": {
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
+      },
+      "matchedStaffGroups": {
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+      },
+      "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
+      "quartileSource": "Scopus CiteScore",
+      "volume": "778",
+      "issue": "3",
+      "pages": "225-243",
+      "crossrefChecked": true,
+      "sciNamesChecked": true,
+      "titleSciNames": [
+        "Kosmimatomyces formicicola"
+      ],
+      "titleHtml": "<i>Kosmimatomyces formicicola</i> sp. nov., an ant-nest-associated fungus in Northern Thailand"
+    },
+    {
+      "id": "2-s2.0-105054438055",
+      "year": 2026,
+      "title": "Microwave-Assisted Extraction of a Quercetin-Containing Onion Leaf Extract for Potential Anti-Aging Cosmetic Applications",
+      "doi": "10.3390/cosmetics13050235",
+      "journal": "Cosmetics",
+      "sourceId": "21100873055",
+      "issn": "",
+      "eIssn": "20799284",
+      "quartile": "Q1",
+      "quartileYear": "2026",
+      "citeScore": "6.3",
+      "citeScorePercentile": "95",
+      "citations": 0,
+      "authors": [
+        "Anatachodwanit A.",
+        "Jaidee W.",
+        "Chanpirom S.",
+        "Tree-Udom T.",
+        "Noppradit B.",
+        "Thammachot P.",
+        "Kham N.K.",
+        "Tantapakul C.",
+        "Ditthawutthikul N.",
+        "Charoensup R.",
+        "Tipbunjong C.",
+        "Vinardell M.P.",
+        "Sripisut T."
+      ],
+      "matchedStaff": [],
+      "affiliation": "Universitat de Barcelona; Prince of Songkla University; Walailak University; Mae Fah Luang University; Institute of Entrepreneurial Science Ayothaya",
+      "affiliationCountries": [
+        "Spain",
+        "Thailand"
+      ],
+      "status": "verified",
+      "reviewReason": "Matched by affiliation-wide School of Science query",
+      "schoolAffiliationVerified": true,
+      "schoolAffiliationScope": "School of Science, Mae Fah Luang University",
+      "schoolFilterEvidence": "Matched by Scopus query: AFFIL(\"Mae Fah Luang University\") AND AFFIL(\"School of Science\")",
+      "type": "Article",
+      "sdgs": [],
+      "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
+      "matchedStaffRoles": {},
+      "matchedStaffGroups": {},
+      "academicStaffMatchMethod": "author indexed-name last name plus first-initial match",
+      "quartileSource": "Scopus CiteScore",
       "sciNamesChecked": true
     }
   ]

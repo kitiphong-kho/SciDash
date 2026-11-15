@@ -413,11 +413,11 @@
     "Material Science and Engineering": "https://science.mfu.ac.th/en/sci-staff/sci-academic-staff/sci-staff-material-and-enginee.html",
     "Computational Science": "https://science.mfu.ac.th/en/sci-staff/sci-academic-staff/sci-staff-computational-science.html"
   },
-  "lastSyncedAt": "2026-11-01T09:53:09.329442+00:00",
+  "lastSyncedAt": "2026-11-15T10:05:38.679832+00:00",
   "lastFullSyncAt": "2026-10-20T15:45:51.132940+00:00",
   "lastSyncMode": "incremental",
   "lastSyncDateRange": "2025-2026",
-  "totalPublications": 955,
+  "totalPublications": 963,
   "publications": [
     {
       "id": "2-s2.0-105033874976",
@@ -488,7 +488,7 @@
       "eIssn": "20452322",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "7.3",
+      "citeScore": "7.5",
       "citeScorePercentile": "88",
       "citations": 2,
       "authors": [
@@ -557,7 +557,7 @@
       "eIssn": "20452322",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "7.3",
+      "citeScore": "7.5",
       "citeScorePercentile": "88",
       "citations": 2,
       "authors": [
@@ -633,7 +633,7 @@
       "eIssn": "27740226",
       "quartile": "Q2",
       "quartileYear": "2026",
-      "citeScore": "2.8",
+      "citeScore": "2.9",
       "citeScorePercentile": "71",
       "citations": 0,
       "authors": [
@@ -692,7 +692,7 @@
       "eIssn": "11793163",
       "quartile": "Q3",
       "quartileYear": "2026",
-      "citeScore": "1.7",
+      "citeScore": "1.8",
       "citeScorePercentile": "40",
       "citations": 0,
       "authors": [
@@ -761,7 +761,7 @@
       "eIssn": "14715007",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "9.8",
+      "citeScore": "9.9",
       "citeScorePercentile": "97",
       "citations": 0,
       "authors": [
@@ -819,8 +819,8 @@
       "eIssn": "17561051",
       "quartile": "Q2",
       "quartileYear": "2026",
-      "citeScore": "2.2",
-      "citeScorePercentile": "51",
+      "citeScore": "2.3",
+      "citeScorePercentile": "50",
       "citations": 0,
       "authors": [
         "Tun Z.L.",
@@ -894,7 +894,7 @@
       "eIssn": "11793163",
       "quartile": "Q3",
       "quartileYear": "2026",
-      "citeScore": "1.7",
+      "citeScore": "1.8",
       "citeScorePercentile": "40",
       "citations": 0,
       "authors": [
@@ -960,9 +960,9 @@
       "eIssn": "22237747",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "8.7",
+      "citeScore": "8.9",
       "citeScorePercentile": "95",
-      "citations": 0,
+      "citations": 1,
       "authors": [
         "Nilthong R.",
         "Umalee P.",
@@ -1019,7 +1019,7 @@
       "eIssn": "2309608X",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "7.9",
+      "citeScore": "8.1",
       "citeScorePercentile": "93",
       "citations": 0,
       "authors": [
@@ -1098,7 +1098,7 @@
       "eIssn": "",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "4.1",
+      "citeScore": "4.2",
       "citeScorePercentile": "77",
       "citations": 0,
       "authors": [
@@ -1162,8 +1162,8 @@
       "eIssn": "22279059",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "7.9",
-      "citeScorePercentile": "88",
+      "citeScore": "8.1",
+      "citeScorePercentile": "87",
       "citations": 0,
       "authors": [
         "Thoe E.S.",
@@ -1218,7 +1218,7 @@
       "eIssn": "25901575",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "12.6",
+      "citeScore": "12.8",
       "citeScorePercentile": "94",
       "citations": 0,
       "authors": [
@@ -1283,7 +1283,7 @@
       "eIssn": "25891529",
       "quartile": "Q2",
       "quartileYear": "2026",
-      "citeScore": "4.9",
+      "citeScore": "5.0",
       "citeScorePercentile": "58",
       "citations": 0,
       "authors": [
@@ -1343,7 +1343,7 @@
       "eIssn": "23048158",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "10.9",
+      "citeScore": "11.3",
       "citeScorePercentile": "99",
       "citations": 0,
       "authors": [
@@ -1397,8 +1397,8 @@
       "eIssn": "26511339",
       "quartile": "Q3",
       "quartileYear": "2026",
-      "citeScore": "1.6",
-      "citeScorePercentile": "43",
+      "citeScore": "1.7",
+      "citeScorePercentile": "47",
       "citations": 0,
       "authors": [
         "Walker A.",
@@ -1455,7 +1455,7 @@
       "eIssn": "24701343",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "7.8",
+      "citeScore": "8.0",
       "citeScorePercentile": "80",
       "citations": 0,
       "authors": [
@@ -1519,7 +1519,7 @@
       "eIssn": "24701343",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "7.8",
+      "citeScore": "8.0",
       "citeScorePercentile": "80",
       "citations": 1,
       "authors": [
@@ -1568,8 +1568,8 @@
       "eIssn": "",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "9.7",
-      "citeScorePercentile": "91",
+      "citeScore": "9.9",
+      "citeScorePercentile": "90",
       "citations": 0,
       "authors": [
         "Srichumpong T.",
@@ -1627,7 +1627,7 @@
       "eIssn": "11793163",
       "quartile": "Q3",
       "quartileYear": "2026",
-      "citeScore": "1.7",
+      "citeScore": "1.8",
       "citeScorePercentile": "40",
       "citations": 0,
       "authors": [
@@ -1695,7 +1695,7 @@
       "eIssn": "11793163",
       "quartile": "Q3",
       "quartileYear": "2026",
-      "citeScore": "1.7",
+      "citeScore": "1.8",
       "citeScorePercentile": "40",
       "citations": 1,
       "authors": [
@@ -1770,7 +1770,7 @@
       "eIssn": "11793163",
       "quartile": "Q3",
       "quartileYear": "2026",
-      "citeScore": "1.7",
+      "citeScore": "1.8",
       "citeScorePercentile": "40",
       "citations": 0,
       "authors": [
@@ -1832,7 +1832,7 @@
       "eIssn": "11793163",
       "quartile": "Q3",
       "quartileYear": "2026",
-      "citeScore": "1.7",
+      "citeScore": "1.8",
       "citeScorePercentile": "40",
       "citations": 0,
       "authors": [
@@ -1896,7 +1896,7 @@
       "eIssn": "15677257",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "4.4",
+      "citeScore": "4.5",
       "citeScorePercentile": "80",
       "citations": 0,
       "authors": [
@@ -1960,8 +1960,8 @@
       "eIssn": "23663987",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "6.2",
-      "citeScorePercentile": "83",
+      "citeScore": "6.4",
+      "citeScorePercentile": "82",
       "citations": 0,
       "authors": [
         "Buntum T.",
@@ -2030,8 +2030,8 @@
       "eIssn": "15308030",
       "quartile": "Q3",
       "quartileYear": "2026",
-      "citeScore": "3.9",
-      "citeScorePercentile": "46",
+      "citeScore": "3.8",
+      "citeScorePercentile": "44",
       "citations": 0,
       "authors": [
         "Chanakul W.",
@@ -2090,7 +2090,7 @@
       "eIssn": "11793163",
       "quartile": "Q3",
       "quartileYear": "2026",
-      "citeScore": "1.7",
+      "citeScore": "1.8",
       "citeScorePercentile": "40",
       "citations": 0,
       "authors": [
@@ -2145,10 +2145,10 @@
       "sourceId": "16645",
       "issn": "02381249",
       "eIssn": "15882691",
-      "quartile": "Q4",
+      "quartile": "Q3",
       "quartileYear": "2026",
-      "citeScore": "1.0",
-      "citeScorePercentile": "24",
+      "citeScore": "1.1",
+      "citeScorePercentile": "27",
       "citations": 0,
       "authors": [
         "Tosorn P.",
@@ -2207,7 +2207,7 @@
       "eIssn": "27542734",
       "quartile": "Q2",
       "quartileYear": "2026",
-      "citeScore": "3.9",
+      "citeScore": "3.8",
       "citeScorePercentile": "50",
       "citations": 0,
       "authors": [
@@ -2253,8 +2253,8 @@
       "eIssn": "20499442",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "4.3",
-      "citeScorePercentile": "81",
+      "citeScore": "4.5",
+      "citeScorePercentile": "82",
       "citations": 0,
       "authors": [
         "Sriraksa N.",
@@ -2321,7 +2321,7 @@
       "eIssn": "2309608X",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "7.9",
+      "citeScore": "8.1",
       "citeScorePercentile": "93",
       "citations": 0,
       "authors": [
@@ -2449,7 +2449,7 @@
       "quartileYear": "2026",
       "citeScore": "3.2",
       "citeScorePercentile": "67",
-      "citations": 1,
+      "citations": 2,
       "authors": [
         "Li H.",
         "Wanasinghe D.N.",
@@ -2517,8 +2517,8 @@
       "eIssn": "15376613",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "7.2",
-      "citeScorePercentile": "87",
+      "citeScore": "7.4",
+      "citeScorePercentile": "86",
       "citations": 0,
       "authors": [
         "Wannigama D.L.",
@@ -2570,7 +2570,7 @@
         "Hamamoto H."
       ],
       "matchedStaff": [],
-      "affiliation": "The University of Queensland; Monash University; Tohoku University; The University of Sheffield; University of Toronto Faculty of Medicine; University of Auckland; Universidade Federal de Minas Gerais; Curtin University; Mahidol University; Chulalongkorn University; Academy of Scientific and Innovative Research (AcSIR); American University of Beirut; Jichi Medical University; Graduate School of Medicine; Thammasat University; UK Centre for Ecology & Hydrology; National Chemical Laboratory India; Juntendo University School of Medicine; Faculty of Science, Mahidol University; The Kids Research Institute Australia; Yamagata University Faculty of Medicine; Medizinische Fakultät; Acıbadem Mehmet Ali Aydınlar Üniversitesi; School of Public Health; Faculty of Medicine, Chulalongkorn University; King Chulalongkorn Memorial Hospital; UWA Medical School; Mae Fah Luang University; Ministry of Higher Education, Science, Research and Innovation; Perth Children's Hospital; Faculty of Medicine, Thammasat University; University of Malaya Medical Centre; University of the Philippines College of Medicine; Armed Forces Research Institute of Medical Sciences, Thailand; Chulabhorn Royal Academy; Wayamba University of Sri Lanka; Yamagata Prefectural Central Hospital; Kitasato University Graduate School of Medical Science; Royal University of Phnom Penh; The Tokyo Foundation for Policy Research; Hospital of Chongqing University; Yamagata Prefectural University of Health Sciences; Adamawa State University, Mubi; Mahidol University, Center of Excellence for Vectors and Vector-Borne Diseases; St. Carolus Hospital; University of Goroka; Partner Site Bonn-Cologne; Centre of Excellence in Mathematics; Fuyang Women and Children's Hospital; National Institute of Health; Bioberrys Healthcare and Research Centre; National University of Vanuatu; Mahosot Hospital; So Pyay Clinic",
+      "affiliation": "The University of Queensland; Monash University; Tohoku University; The University of Sheffield; University of Toronto Faculty of Medicine; University of Auckland; Universidade Federal de Minas Gerais; Curtin University; Mahidol University; Chulalongkorn University; Academy of Scientific and Innovative Research (AcSIR); American University of Beirut; Jichi Medical University; Graduate School of Medicine; Thammasat University; UK Centre for Ecology & Hydrology; National Chemical Laboratory India; Juntendo University School of Medicine; Faculty of Science, Mahidol University; The Kids Research Institute Australia; Yamagata University Faculty of Medicine; Medizinische Fakultät; Acıbadem Mehmet Ali Aydınlar Üniversitesi; School of Public Health; Faculty of Medicine, Chulalongkorn University; UWA Medical School; King Chulalongkorn Memorial Hospital; Mae Fah Luang University; Ministry of Higher Education, Science, Research and Innovation; Perth Children's Hospital; Faculty of Medicine, Thammasat University; University of Malaya Medical Centre; University of the Philippines College of Medicine; Armed Forces Research Institute of Medical Sciences, Thailand; Chulabhorn Royal Academy; Wayamba University of Sri Lanka; Yamagata Prefectural Central Hospital; Kitasato University Graduate School of Medical Science; Royal University of Phnom Penh; Hospital of Chongqing University; The Tokyo Foundation for Policy Research; Yamagata Prefectural University of Health Sciences; Adamawa State University, Mubi; Mahidol University, Center of Excellence for Vectors and Vector-Borne Diseases; St. Carolus Hospital; University of Goroka; Partner Site Bonn-Cologne; Centre of Excellence in Mathematics; National Institute of Health; Fuyang Women and Children's Hospital; Bioberrys Healthcare and Research Centre; National University of Vanuatu; Mahosot Hospital; So Pyay Clinic",
       "affiliationCountries": [
         "Australia",
         "Brazil",
@@ -2628,7 +2628,7 @@
       "eIssn": "11793163",
       "quartile": "Q3",
       "quartileYear": "2026",
-      "citeScore": "1.7",
+      "citeScore": "1.8",
       "citeScorePercentile": "40",
       "citations": 0,
       "authors": [
@@ -2700,7 +2700,7 @@
       "quartile": "Q2",
       "quartileYear": "2026",
       "citeScore": "3.1",
-      "citeScorePercentile": "68",
+      "citeScorePercentile": "67",
       "citations": 0,
       "authors": [
         "Meleshko S.V.",
@@ -2746,8 +2746,8 @@
       "eIssn": "15590305",
       "quartile": "Q2",
       "quartileYear": "2026",
-      "citeScore": "7.1",
-      "citeScorePercentile": "73",
+      "citeScore": "7.4",
+      "citeScorePercentile": "74",
       "citations": 1,
       "authors": [
         "Sritusnee W.",
@@ -2803,7 +2803,7 @@
       "eIssn": "26670313",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "5.1",
+      "citeScore": "5.3",
       "citeScorePercentile": "82",
       "citations": 0,
       "authors": [
@@ -2859,8 +2859,8 @@
       "eIssn": "18750052",
       "quartile": "Q2",
       "quartileYear": "2026",
-      "citeScore": "4.9",
-      "citeScorePercentile": "64",
+      "citeScore": "5.1",
+      "citeScorePercentile": "63",
       "citations": 0,
       "authors": [
         "Suwunwong T.",
@@ -2930,7 +2930,7 @@
       "eIssn": "15272648",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "6.1",
+      "citeScore": "6.3",
       "citeScorePercentile": "76",
       "citations": 2,
       "authors": [
@@ -3001,7 +3001,7 @@
       "eIssn": "11793163",
       "quartile": "Q3",
       "quartileYear": "2026",
-      "citeScore": "1.7",
+      "citeScore": "1.8",
       "citeScorePercentile": "40",
       "citations": 1,
       "authors": [
@@ -3065,8 +3065,8 @@
       "eIssn": "21650497",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "6.9",
-      "citeScorePercentile": "86",
+      "citeScore": "7.1",
+      "citeScorePercentile": "87",
       "citations": 0,
       "authors": [
         "Noe M.M.",
@@ -3125,7 +3125,7 @@
       "eIssn": "25868470",
       "quartile": "Q4",
       "quartileYear": "2026",
-      "citeScore": "0.9",
+      "citeScore": "1.0",
       "citeScorePercentile": "22",
       "citations": 0,
       "authors": [
@@ -3193,7 +3193,7 @@
       "eIssn": "16121880",
       "quartile": "Q2",
       "quartileYear": "2026",
-      "citeScore": "4.1",
+      "citeScore": "4.2",
       "citeScorePercentile": "58",
       "citations": 0,
       "authors": [
@@ -3269,7 +3269,7 @@
       "quartile": "Q2",
       "quartileYear": "2026",
       "citeScore": "5.8",
-      "citeScorePercentile": "70",
+      "citeScorePercentile": "69",
       "citations": 0,
       "authors": [
         "Pongpiachan S.",
@@ -3334,7 +3334,7 @@
       "eIssn": "1572980X",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "12.5",
+      "citeScore": "13.2",
       "citeScorePercentile": "97",
       "citations": 3,
       "authors": [
@@ -3386,7 +3386,7 @@
       "eIssn": "15504654",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "4.5",
+      "citeScore": "4.7",
       "citeScorePercentile": "84",
       "citations": 0,
       "authors": [
@@ -3442,7 +3442,7 @@
       "eIssn": "11793163",
       "quartile": "Q3",
       "quartileYear": "2026",
-      "citeScore": "1.7",
+      "citeScore": "1.8",
       "citeScorePercentile": "40",
       "citations": 0,
       "authors": [
@@ -3503,7 +3503,7 @@
       "eIssn": "11793163",
       "quartile": "Q3",
       "quartileYear": "2026",
-      "citeScore": "1.7",
+      "citeScore": "1.8",
       "citeScorePercentile": "40",
       "citations": 3,
       "authors": [
@@ -3579,7 +3579,7 @@
       "eIssn": "11793163",
       "quartile": "Q3",
       "quartileYear": "2026",
-      "citeScore": "1.7",
+      "citeScore": "1.8",
       "citeScorePercentile": "40",
       "citations": 0,
       "authors": [
@@ -3647,8 +3647,8 @@
       "eIssn": "25869396",
       "quartile": "Q3",
       "quartileYear": "2026",
-      "citeScore": "1.9",
-      "citeScorePercentile": "47",
+      "citeScore": "2.0",
+      "citeScorePercentile": "46",
       "citations": 0,
       "authors": [
         "Yunyi L.",
@@ -3707,7 +3707,7 @@
       "eIssn": "11793163",
       "quartile": "Q3",
       "quartileYear": "2026",
-      "citeScore": "1.7",
+      "citeScore": "1.8",
       "citeScorePercentile": "40",
       "citations": 1,
       "authors": [
@@ -3767,7 +3767,7 @@
       "eIssn": "18790003",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "13.9",
+      "citeScore": "14.3",
       "citeScorePercentile": "95",
       "citations": 4,
       "authors": [
@@ -3874,8 +3874,8 @@
       "eIssn": "",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "5.9",
-      "citeScorePercentile": "87",
+      "citeScore": "6.2",
+      "citeScorePercentile": "88",
       "citations": 0,
       "authors": [
         "Salem G.E.M.",
@@ -4009,8 +4009,8 @@
       "eIssn": "18733700",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "5.8",
-      "citeScorePercentile": "89",
+      "citeScore": "6.0",
+      "citeScorePercentile": "90",
       "citations": 1,
       "authors": [
         "Teerapongpisan P.",
@@ -4073,7 +4073,7 @@
       "eIssn": "29497981",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "12.6",
+      "citeScore": "13.1",
       "citeScorePercentile": "97",
       "citations": 1,
       "authors": [
@@ -4404,7 +4404,7 @@
       "eIssn": "18736971",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "4.4",
+      "citeScore": "4.5",
       "citeScorePercentile": "79",
       "citations": 1,
       "authors": [
@@ -4466,8 +4466,8 @@
       "eIssn": "18733700",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "5.8",
-      "citeScorePercentile": "89",
+      "citeScore": "6.0",
+      "citeScorePercentile": "90",
       "citations": 1,
       "authors": [
         "Teerapongpisan P.",
@@ -4532,7 +4532,7 @@
       "eIssn": "2309608X",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "7.9",
+      "citeScore": "8.1",
       "citeScorePercentile": "93",
       "citations": 0,
       "authors": [
@@ -4600,7 +4600,7 @@
       "eIssn": "18793363",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "8.5",
+      "citeScore": "8.8",
       "citeScorePercentile": "95",
       "citations": 1,
       "authors": [
@@ -4665,7 +4665,7 @@
       "eIssn": "",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "14.7",
+      "citeScore": "15.1",
       "citeScorePercentile": "97",
       "citations": 2,
       "authors": [
@@ -4725,7 +4725,7 @@
       "eIssn": "11793163",
       "quartile": "Q3",
       "quartileYear": "2026",
-      "citeScore": "1.7",
+      "citeScore": "1.8",
       "citeScorePercentile": "40",
       "citations": 1,
       "authors": [
@@ -4796,9 +4796,9 @@
       "eIssn": "15264602",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "9.1",
+      "citeScore": "9.3",
       "citeScorePercentile": "80",
-      "citations": 2,
+      "citations": 4,
       "authors": [
         "Madech P.",
         "Khammata N.",
@@ -4863,7 +4863,7 @@
       "eIssn": "24701343",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "7.8",
+      "citeScore": "8.0",
       "citeScorePercentile": "80",
       "citations": 0,
       "authors": [
@@ -4935,8 +4935,8 @@
       "eIssn": "",
       "quartile": "Q2",
       "quartileYear": "2026",
-      "citeScore": "3.7",
-      "citeScorePercentile": "67",
+      "citeScore": "3.9",
+      "citeScorePercentile": "68",
       "citations": 0,
       "authors": [
         "Athinuwat D.",
@@ -5017,7 +5017,7 @@
       "eIssn": "14320991",
       "quartile": "Q3",
       "quartileYear": "2026",
-      "citeScore": "4.2",
+      "citeScore": "4.3",
       "citeScorePercentile": "47",
       "citations": 0,
       "authors": [
@@ -5093,7 +5093,7 @@
       "eIssn": "16121880",
       "quartile": "Q2",
       "quartileYear": "2026",
-      "citeScore": "4.1",
+      "citeScore": "4.2",
       "citeScorePercentile": "58",
       "citations": 0,
       "authors": [
@@ -5154,7 +5154,7 @@
       "eIssn": "27725820",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "11.9",
+      "citeScore": "12.1",
       "citeScorePercentile": "93",
       "citations": 3,
       "authors": [
@@ -5202,9 +5202,9 @@
       "eIssn": "27740226",
       "quartile": "Q2",
       "quartileYear": "2026",
-      "citeScore": "2.8",
+      "citeScore": "2.9",
       "citeScorePercentile": "71",
-      "citations": 1,
+      "citations": 2,
       "authors": [
         "Nooin T.",
         "Hawiset T.",
@@ -5265,7 +5265,7 @@
       "eIssn": "26661462",
       "quartile": "Q3",
       "quartileYear": "2026",
-      "citeScore": "2.1",
+      "citeScore": "2.2",
       "citeScorePercentile": "30",
       "citations": 2,
       "authors": [
@@ -5324,8 +5324,8 @@
       "eIssn": "26511339",
       "quartile": "Q3",
       "quartileYear": "2026",
-      "citeScore": "1.6",
-      "citeScorePercentile": "43",
+      "citeScore": "1.7",
+      "citeScorePercentile": "47",
       "citations": 0,
       "authors": [
         "Htet Z.H.",
@@ -5384,8 +5384,8 @@
       "eIssn": "18051421",
       "quartile": "Q4",
       "quartileYear": "2026",
-      "citeScore": "1.0",
-      "citeScorePercentile": "22",
+      "citeScore": "1.1",
+      "citeScorePercentile": "24",
       "citations": 0,
       "authors": [
         "Saentaweesuk M.",
@@ -5454,8 +5454,8 @@
       "eIssn": "15882535",
       "quartile": "Q2",
       "quartileYear": "2026",
-      "citeScore": "3.2",
-      "citeScorePercentile": "51",
+      "citeScore": "3.4",
+      "citeScorePercentile": "52",
       "citations": 0,
       "authors": [
         "Yingchutrakul Y.",
@@ -5503,7 +5503,7 @@
       "eIssn": "27740226",
       "quartile": "Q2",
       "quartileYear": "2026",
-      "citeScore": "2.8",
+      "citeScore": "2.9",
       "citeScorePercentile": "71",
       "citations": 0,
       "authors": [
@@ -5567,8 +5567,8 @@
       "eIssn": "13653059",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "4.6",
-      "citeScorePercentile": "81",
+      "citeScore": "4.7",
+      "citeScorePercentile": "82",
       "citations": 1,
       "authors": [
         "Wijesinghe S.N.",
@@ -5636,8 +5636,8 @@
       "eIssn": "17506239",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "9.5",
-      "citeScorePercentile": "83",
+      "citeScore": "9.4",
+      "citeScorePercentile": "82",
       "citations": 0,
       "authors": [
         "Unroj P.",
@@ -5750,9 +5750,9 @@
       "eIssn": "14772213",
       "quartile": "Q2",
       "quartileYear": "2026",
-      "citeScore": "2.9",
-      "citeScorePercentile": "63",
-      "citations": 4,
+      "citeScore": "3.0",
+      "citeScorePercentile": "64",
+      "citations": 5,
       "authors": [
         "Gunter N.V.",
         "Ong Y.S.",
@@ -5819,7 +5819,7 @@
       "eIssn": "23915439",
       "quartile": "Q2",
       "quartileYear": "2026",
-      "citeScore": "3.8",
+      "citeScore": "3.9",
       "citeScorePercentile": "64",
       "citations": 0,
       "authors": [
@@ -5922,8 +5922,8 @@
       "eIssn": "22971769",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "4.9",
-      "citeScorePercentile": "94",
+      "citeScore": "5.1",
+      "citeScorePercentile": "95",
       "citations": 0,
       "authors": [
         "Pun K.I.",
@@ -5992,8 +5992,8 @@
       "eIssn": "26511339",
       "quartile": "Q3",
       "quartileYear": "2026",
-      "citeScore": "1.6",
-      "citeScorePercentile": "43",
+      "citeScore": "1.7",
+      "citeScorePercentile": "47",
       "citations": 0,
       "authors": [
         "Hein K.H.",
@@ -6070,8 +6070,8 @@
       "eIssn": "26511339",
       "quartile": "Q3",
       "quartileYear": "2026",
-      "citeScore": "1.6",
-      "citeScorePercentile": "43",
+      "citeScore": "1.7",
+      "citeScorePercentile": "47",
       "citations": 0,
       "authors": [
         "Chukeatirote E.",
@@ -6129,7 +6129,7 @@
       "quartile": "Q1",
       "quartileYear": "2026",
       "citeScore": "4.5",
-      "citeScorePercentile": "81",
+      "citeScorePercentile": "80",
       "citations": 2,
       "authors": [
         "He L.Z.",
@@ -6189,8 +6189,8 @@
       "eIssn": "24654973",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "4.3",
-      "citeScorePercentile": "80",
+      "citeScore": "4.6",
+      "citeScorePercentile": "81",
       "citations": 0,
       "authors": [
         "Kakumyan P.",
@@ -6253,7 +6253,7 @@
       "quartile": "Q1",
       "quartileYear": "2026",
       "citeScore": "4.5",
-      "citeScorePercentile": "81",
+      "citeScorePercentile": "80",
       "citations": 1,
       "authors": [
         "Bhagya A.T.",
@@ -6307,7 +6307,7 @@
       "eIssn": "18789080",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "14.9",
+      "citeScore": "15.8",
       "citeScorePercentile": "98",
       "citations": 0,
       "authors": [
@@ -6381,8 +6381,8 @@
       "quartile": "Q1",
       "quartileYear": "2026",
       "citeScore": "4.5",
-      "citeScorePercentile": "81",
-      "citations": 0,
+      "citeScorePercentile": "80",
+      "citations": 1,
       "authors": [
         "Yang Y.Y.",
         "Li T.S.",
@@ -6446,7 +6446,7 @@
       "quartile": "Q3",
       "quartileYear": "2026",
       "citeScore": "1.2",
-      "citeScorePercentile": "33",
+      "citeScorePercentile": "32",
       "citations": 0,
       "authors": [
         "Laprom A.",
@@ -6505,7 +6505,7 @@
       "eIssn": "21678359",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "5.0",
+      "citeScore": "5.3",
       "citeScorePercentile": "85",
       "citations": 0,
       "authors": [
@@ -6567,7 +6567,7 @@
       "quartile": "Q1",
       "quartileYear": "2026",
       "citeScore": "4.5",
-      "citeScorePercentile": "81",
+      "citeScorePercentile": "80",
       "citations": 1,
       "authors": [
         "Zhang X.",
@@ -6636,8 +6636,8 @@
       "eIssn": "1868503X",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "7.6",
-      "citeScorePercentile": "82",
+      "citeScore": "7.9",
+      "citeScorePercentile": "83",
       "citations": 0,
       "authors": [
         "Chukeatirote E.",
@@ -6687,7 +6687,7 @@
       "quartile": "Q1",
       "quartileYear": "2026",
       "citeScore": "4.5",
-      "citeScorePercentile": "81",
+      "citeScorePercentile": "80",
       "citations": 0,
       "authors": [
         "Zhang L.J.",
@@ -6748,7 +6748,7 @@
       "eIssn": "15572536",
       "quartile": "Q2",
       "quartileYear": "2026",
-      "citeScore": "3.7",
+      "citeScore": "3.8",
       "citeScorePercentile": "73",
       "citations": 3,
       "authors": [
@@ -6823,8 +6823,8 @@
       "eIssn": "18787665",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "4.6",
-      "citeScorePercentile": "78",
+      "citeScore": "4.7",
+      "citeScorePercentile": "77",
       "citations": 0,
       "authors": [
         "Gunarathne A.",
@@ -6890,8 +6890,8 @@
       "eIssn": "24654973",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "4.3",
-      "citeScorePercentile": "80",
+      "citeScore": "4.6",
+      "citeScorePercentile": "81",
       "citations": 0,
       "authors": [
         "Chukeatirote E.",
@@ -6956,7 +6956,7 @@
       "quartile": "Q1",
       "quartileYear": "2026",
       "citeScore": "4.5",
-      "citeScorePercentile": "81",
+      "citeScorePercentile": "80",
       "citations": 0,
       "authors": [
         "Xu R.F.",
@@ -7027,7 +7027,7 @@
       "quartile": "Q2",
       "quartileYear": "2026",
       "citeScore": "4.8",
-      "citeScorePercentile": "58",
+      "citeScorePercentile": "55",
       "citations": 0,
       "authors": [
         "Loh Z.H.",
@@ -7091,7 +7091,7 @@
       "eIssn": "22106359",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "5.4",
+      "citeScore": "5.6",
       "citeScorePercentile": "86",
       "citations": 8,
       "authors": [
@@ -7161,7 +7161,7 @@
       "eIssn": "22106359",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "5.4",
+      "citeScore": "5.6",
       "citeScorePercentile": "86",
       "citations": 0,
       "authors": [
@@ -7230,7 +7230,7 @@
       "eIssn": "22106359",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "5.4",
+      "citeScore": "5.6",
       "citeScorePercentile": "86",
       "citations": 1,
       "authors": [
@@ -7300,7 +7300,7 @@
       "quartile": "Q1",
       "quartileYear": "2026",
       "citeScore": "4.5",
-      "citeScorePercentile": "81",
+      "citeScorePercentile": "80",
       "citations": 1,
       "authors": [
         "Xu R.F.",
@@ -7374,7 +7374,7 @@
       "quartile": "Q1",
       "quartileYear": "2026",
       "citeScore": "4.5",
-      "citeScorePercentile": "81",
+      "citeScorePercentile": "80",
       "citations": 1,
       "authors": [
         "Shen H.W.",
@@ -7425,7 +7425,7 @@
       "eIssn": "",
       "quartile": "Q2",
       "quartileYear": "2026",
-      "citeScore": "1.5",
+      "citeScore": "1.6",
       "citeScorePercentile": "55",
       "citations": 5,
       "authors": [
@@ -7485,7 +7485,7 @@
       "eIssn": "",
       "quartile": "Q2",
       "quartileYear": "2026",
-      "citeScore": "1.5",
+      "citeScore": "1.6",
       "citeScorePercentile": "55",
       "citations": 1,
       "authors": [
@@ -7558,7 +7558,7 @@
       "quartile": "Q1",
       "quartileYear": "2026",
       "citeScore": "4.5",
-      "citeScorePercentile": "81",
+      "citeScorePercentile": "80",
       "citations": 0,
       "authors": [
         "Aumentado H.D.R.",
@@ -7640,8 +7640,8 @@
       "quartile": "Q1",
       "quartileYear": "2026",
       "citeScore": "4.5",
-      "citeScorePercentile": "81",
-      "citations": 1,
+      "citeScorePercentile": "80",
+      "citations": 2,
       "authors": [
         "Zhang L.J.",
         "Liu H.X.",
@@ -7697,7 +7697,7 @@
       "eIssn": "15213773",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "27.5",
+      "citeScore": "27.8",
       "citeScorePercentile": "97",
       "citations": 0,
       "authors": [
@@ -7760,7 +7760,7 @@
       "eIssn": "2090908X",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "4.7",
+      "citeScore": "4.9",
       "citeScorePercentile": "83",
       "citations": 1,
       "authors": [
@@ -7812,7 +7812,7 @@
       "eIssn": "22106359",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "5.4",
+      "citeScore": "5.6",
       "citeScorePercentile": "86",
       "citations": 0,
       "authors": [
@@ -7879,8 +7879,8 @@
       "eIssn": "26511339",
       "quartile": "Q3",
       "quartileYear": "2026",
-      "citeScore": "1.6",
-      "citeScorePercentile": "43",
+      "citeScore": "1.7",
+      "citeScorePercentile": "47",
       "citations": 2,
       "authors": [
         "Luangharn T.",
@@ -7983,7 +7983,7 @@
       "quartile": "Q1",
       "quartileYear": "2026",
       "citeScore": "4.5",
-      "citeScorePercentile": "81",
+      "citeScorePercentile": "80",
       "citations": 0,
       "authors": [
         "Dayarathne M.C.",
@@ -8729,13 +8729,13 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author",
         "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author",
         "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
         "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
         "Adjunct Prof. Dr. Kevin Hyde": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
@@ -9045,7 +9045,7 @@
       "quartileYear": "2025",
       "citeScore": "8.7",
       "citeScorePercentile": "93",
-      "citations": 3,
+      "citations": 4,
       "authors": [
         "Khyaju S.",
         "Hyde K.D.",
@@ -9353,7 +9353,7 @@
       "quartileYear": "2025",
       "citeScore": "6.4",
       "citeScorePercentile": "87",
-      "citations": 2,
+      "citations": 4,
       "authors": [
         "Banerjee S.",
         "Jaidee W.",
@@ -10024,7 +10024,7 @@
       "quartileYear": "2025",
       "citeScore": "7.4",
       "citeScorePercentile": "79",
-      "citations": 2,
+      "citations": 3,
       "authors": [
         "Buntum T.",
         "Jaruseranee N.",
@@ -10955,7 +10955,7 @@
       "quartileYear": "2025",
       "citeScore": "4.8",
       "citeScorePercentile": "83",
-      "citations": 2,
+      "citations": 3,
       "authors": [
         "Seetaraso T.",
         "Gruneck L.",
@@ -11076,7 +11076,7 @@
       "quartileYear": "2025",
       "citeScore": "3.8",
       "citeScorePercentile": "53",
-      "citations": 6,
+      "citations": 7,
       "authors": [
         "Klayya S.",
         "Pripdeevech P.",
@@ -11636,7 +11636,7 @@
       "quartileYear": "2024",
       "citeScore": "46.0",
       "citeScorePercentile": "99",
-      "citations": 24,
+      "citations": 25,
       "authors": [
         "Dong W.",
         "Hyde K.D.",
@@ -12185,7 +12185,7 @@
       "quartileYear": "2025",
       "citeScore": "6.4",
       "citeScorePercentile": "78",
-      "citations": 13,
+      "citations": 14,
       "authors": [
         "Nisoa M.",
         "Kaewpradit S.",
@@ -12725,7 +12725,7 @@
       "quartileYear": "2025",
       "citeScore": "7.1",
       "citeScorePercentile": "99",
-      "citations": 9,
+      "citations": 11,
       "authors": [
         "Anatachodwanit A.",
         "Chanpirom S.",
@@ -14089,7 +14089,7 @@
       "quartileYear": "2024",
       "citeScore": "46.0",
       "citeScorePercentile": "99",
-      "citations": 33,
+      "citations": 34,
       "authors": [
         "Cao B.",
         "Phurbu D.",
@@ -14193,7 +14193,7 @@
         "Rodriguez-Flakus P."
       ],
       "matchedStaff": [],
-      "affiliation": "Universiteit Gent; University of Electronic Science and Technology of China; University of Montreal; University of Tsukuba; Goethe-Universität Frankfurt am Main; Universität Hamburg; Universidade Federal do Rio Grande do Sul; Guizhou University; Chiang Mai University; Beijing Forestry University; USDA Forest Service; Hebei University; Fujian Agriculture and Forestry University; Chinese Academy of Forestry; Universidad de Guadalajara; University of Madras; Hebei Agricultural University; Mendelova Univerzita v Brně; Kunming Institute of Botany; Institute of Microbiology Chinese Academy of Sciences; Yunnan Agricultural University; Clark University; Southwest Forestry University; Royal Botanic Gardens, Kew; Gauhati University; Zhongkai University of Agriculture and Engineering; National University of Uzbekistan named after Mirzo Ulugbek; Naturalis Biodiversity Center; Minjiang University; Instituto de Ecología, A.C.; Dali University; Mae Fah Luang University; Manaaki Whenua – Landcare Research; Guizhou University of Traditional Chinese Medicine; Ministry for Primary Industries; National Institute of Polar Research; Institute of Biodiversity and Ecosystem Research at the Bulgarian Academy of Sciences; Luonnontieteellinen Keskusmuseo; Institute of Microbiology, Guangdong Academy of Sciences; Qujing Normal University; New Uzbekistan University; Władysław Szafer Institute of Botany of the Polish Academy of Sciences; International Union for Conservation of Nature and Natural Resources; Hachinohe Institute of Technology; Royal Botanic Gardens Victoria; Government of South Australia; Tangshan Normal University; Natural History Museum of Utah; Xizang Agricultural and Animal Husbandry University; Museo Nacional de Historia Natural Bolivia; Institute of Plateau Biology of Xizang Autonomous Region; Royal Botanic Gardens; Moridhal College; Guizhou Academy of Sciences; Plant Diagnostics Limited",
+      "affiliation": "Universiteit Gent; University of Electronic Science and Technology of China; University of Montreal; University of Tsukuba; Goethe-Universität Frankfurt am Main; Universität Hamburg; Universidade Federal do Rio Grande do Sul; Guizhou University; Chiang Mai University; Beijing Forestry University; USDA Forest Service; Hebei University; Fujian Agriculture and Forestry University; Chinese Academy of Forestry; Universidad de Guadalajara; University of Madras; Hebei Agricultural University; Mendelova Univerzita v Brně; Kunming Institute of Botany; Institute of Microbiology Chinese Academy of Sciences; Yunnan Agricultural University; Clark University; Southwest Forestry University; Royal Botanic Gardens, Kew; Gauhati University; Zhongkai University of Agriculture and Engineering; National University of Uzbekistan named after Mirzo Ulugbek; Naturalis Biodiversity Center; Minjiang University; Instituto de Ecología, A.C.; Dali University; Mae Fah Luang University; Guizhou University of Traditional Chinese Medicine; Manaaki Whenua – Landcare Research; Ministry for Primary Industries; National Institute of Polar Research; Institute of Biodiversity and Ecosystem Research at the Bulgarian Academy of Sciences; Luonnontieteellinen Keskusmuseo; Institute of Microbiology, Guangdong Academy of Sciences; Qujing Normal University; New Uzbekistan University; Władysław Szafer Institute of Botany of the Polish Academy of Sciences; International Union for Conservation of Nature and Natural Resources; Hachinohe Institute of Technology; Royal Botanic Gardens Victoria; Government of South Australia; Tangshan Normal University; Natural History Museum of Utah; Xizang Agricultural and Animal Husbandry University; Museo Nacional de Historia Natural Bolivia; Institute of Plateau Biology of Xizang Autonomous Region; Royal Botanic Gardens; Moridhal College; Guizhou Academy of Sciences; Plant Diagnostics Limited",
       "affiliationCountries": [
         "Australia",
         "Belgium",
@@ -14990,7 +14990,7 @@
       "quartileYear": "2024",
       "citeScore": "46.0",
       "citeScorePercentile": "99",
-      "citations": 53,
+      "citations": 54,
       "authors": [
         "Sun Y.R.",
         "Hyde K.D.",
@@ -15196,7 +15196,7 @@
       "quartileYear": "2024",
       "citeScore": "46.0",
       "citeScorePercentile": "99",
-      "citations": 103,
+      "citations": 110,
       "authors": [
         "Liao C.",
         "Doilom M.",
@@ -15858,7 +15858,7 @@
       "quartileYear": "2025",
       "citeScore": "6.7",
       "citeScorePercentile": "81",
-      "citations": 14,
+      "citations": 15,
       "authors": [
         "Zhou Y.",
         "Zhang W.",
@@ -15934,7 +15934,7 @@
       "quartileYear": "2025",
       "citeScore": "11.4",
       "citeScorePercentile": "93",
-      "citations": 11,
+      "citations": 12,
       "authors": [
         "Hau E.H.",
         "Chew L.Y.",
@@ -17259,7 +17259,7 @@
     },
     {
       "id": "2-s2.0-105047608128",
-      "year": 2025,
+      "year": 2026,
       "title": "Two new species of Pleosporales from northern Thailand: Anastomitrabeculia chiangraiensis sp. nov. (Anastomitrabeculiaceae) and Roussoella chiangraiensis sp. nov. (Roussoellaceae)",
       "doi": "10.3897/mycokeys.138.189855",
       "journal": "Mycokeys",
@@ -17267,8 +17267,8 @@
       "issn": "13144057",
       "eIssn": "13144049",
       "quartile": "Q1",
-      "quartileYear": "2025",
-      "citeScore": "4.8",
+      "quartileYear": "2026",
+      "citeScore": "4.5",
       "citeScorePercentile": "80",
       "citations": 0,
       "authors": [
@@ -17834,7 +17834,7 @@
       "quartileYear": "2025",
       "citeScore": "4.8",
       "citeScorePercentile": "80",
-      "citations": 4,
+      "citations": 5,
       "authors": [
         "Fallahi M.",
         "Armand A.",
@@ -17897,7 +17897,7 @@
       "quartileYear": "2025",
       "citeScore": "2.3",
       "citeScorePercentile": "50",
-      "citations": 0,
+      "citations": 1,
       "authors": [
         "Thoe E.S.",
         "Chia Y.Y.",
@@ -18765,7 +18765,7 @@
       "id": "2-s2.0-105015380954",
       "year": 2025,
       "title": "Peat swamp Ascomycota associated with palms (Arecaceae) from Narathiwat, Thailand",
-      "doi": "10.5943/mycosphere",
+      "doi": "10.5943/mycosphere/16/1/14",
       "journal": "Mycosphere",
       "sourceId": "21100447118",
       "issn": "20777000",
@@ -18774,7 +18774,7 @@
       "quartileYear": "2024",
       "citeScore": "18.6",
       "citeScorePercentile": "98",
-      "citations": 10,
+      "citations": 11,
       "authors": [
         "Karimi O.",
         "Hyde K.D.",
@@ -19491,7 +19491,7 @@
       "quartileYear": "2025",
       "citeScore": "4.8",
       "citeScorePercentile": "80",
-      "citations": 9,
+      "citations": 10,
       "authors": [
         "Han M.Y.",
         "Karunarathna S.C.",
@@ -20647,7 +20647,7 @@
       "quartileYear": "2025",
       "citeScore": "4.8",
       "citeScorePercentile": "80",
-      "citations": 4,
+      "citations": 5,
       "authors": [
         "Meng Q.",
         "Diederich P.",
@@ -20786,7 +20786,7 @@
       "quartileYear": "2025",
       "citeScore": "4.8",
       "citeScorePercentile": "80",
-      "citations": 5,
+      "citations": 6,
       "authors": [
         "Pem D.",
         "Jeewon R.",
@@ -21457,7 +21457,7 @@
       "quartileYear": "2024",
       "citeScore": "18.6",
       "citeScorePercentile": "98",
-      "citations": 14,
+      "citations": 15,
       "authors": [
         "Xiao X.J.",
         "Liu N.G.",
@@ -21533,7 +21533,7 @@
       "quartileYear": "2025",
       "citeScore": "3.2",
       "citeScorePercentile": "63",
-      "citations": 276,
+      "citations": 279,
       "authors": [
         "Rathnayaka A.R.",
         "Tennakoon D.S.",
@@ -21839,7 +21839,7 @@
       "quartileYear": "2024",
       "citeScore": "18.6",
       "citeScorePercentile": "98",
-      "citations": 46,
+      "citations": 47,
       "authors": [
         "Hongsanan S.",
         "Khuna S.",
@@ -21952,12 +21952,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author"
       },
       "matchedStaffGroups": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio"
+        "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -22220,7 +22220,7 @@
         "Adjunct Prof. Dr. Kevin Hyde",
         "Ajarn Dr. Naritsada Thongklang"
       ],
-      "affiliation": "University of Electronic Science and Technology of China; King Saud University; Universität Wien; Universidade Estadual Paulista \"Júlio de Mesquita Filho\"; Universidade Federal do Rio de Janeiro; City University of Hong Kong; Universität Hamburg; Universidade Federal de Minas Gerais; Carleton University; Universidade Federal de Santa Catarina; College of Sciences; Universidade Federal de Pernambuco; Guizhou University; Chiang Mai University; Universidade Federal de Vicosa; Universidad de Alcalá; Universidade Federal do Rio Grande do Norte; Universitat Rovira i Virgili; Universität Greifswald; University of the Punjab; Uniwersytet Śląski w Katowicach; Universität Kassel; Uniwersytet Gdański; Universidade Federal de Lavras; University of Madras; Heilongjiang University; National Taiwan Ocean University; Universidade Federal Rural de Pernambuco; Universidade Federal de Mato Grosso do Sul; Federal University of Sergipe; Università degli Studi della Tuscia Viterbo; Kunming Institute of Botany; Universidade Federal do Piauí; Southwest Forestry University; Guizhou Normal University; Royal Botanic Gardens, Kew; Beijing Academy of Agriculture and Forestry Sciences; Zhongkai University of Agriculture and Engineering; Universidade Estadual de Feira de Santana; Thailand National Center for Genetic Engineering and Biotechnology; Dali University; Mae Fah Luang University; Institute of Biodiversity and Ecosystem Research at the Bulgarian Academy of Sciences; Luonnontieteellinen Keskusmuseo; Guizhou Institute of Technology; Qujing Normal University; Iranian Research Organization for Science and Technology; Birbal Sahni Institute of Palaeobotany; Agharkar Research Institute; National Institute of Fundamental Studies, Sri Lanka; Francisk Skorina Gomel State University; Władysław Szafer Institute of Botany of the Polish Academy of Sciences; University of the Philippines Visayas; Embrapa Milho e Sorgo; Universidade Federal do Agreste de Pernambuco; Uva Wellassa University; Gomel State Medical University; Royal Botanic Gardens; Italian National Antarctic Museum (MNA); IUCN SSC Rusts and Smuts Specialist Group",
+      "affiliation": "University of Electronic Science and Technology of China; King Saud University; Universität Wien; Universidade Estadual Paulista \"Júlio de Mesquita Filho\"; Universidade Federal do Rio de Janeiro; City University of Hong Kong; Universität Hamburg; Universidade Federal de Minas Gerais; Carleton University; Universidade Federal de Santa Catarina; College of Sciences; Universidade Federal de Pernambuco; Guizhou University; Chiang Mai University; Universidade Federal de Vicosa; Universidad de Alcalá; Universidade Federal do Rio Grande do Norte; Universitat Rovira i Virgili; Universität Greifswald; University of the Punjab; Uniwersytet Śląski w Katowicach; Universität Kassel; Uniwersytet Gdański; Universidade Federal de Lavras; University of Madras; Heilongjiang University; National Taiwan Ocean University; Universidade Federal Rural de Pernambuco; Universidade Federal de Mato Grosso do Sul; Federal University of Sergipe; Università degli Studi della Tuscia Viterbo; Kunming Institute of Botany; Universidade Federal do Piauí; Southwest Forestry University; Guizhou Normal University; Royal Botanic Gardens, Kew; Beijing Academy of Agriculture and Forestry Sciences; Zhongkai University of Agriculture and Engineering; Universidade Estadual de Feira de Santana; Thailand National Center for Genetic Engineering and Biotechnology; Dali University; Mae Fah Luang University; Institute of Biodiversity and Ecosystem Research at the Bulgarian Academy of Sciences; Luonnontieteellinen Keskusmuseo; Guizhou Institute of Technology; Qujing Normal University; Iranian Research Organization for Science and Technology; Birbal Sahni Institute of Palaeobotany; Agharkar Research Institute; National Institute of Fundamental Studies, Sri Lanka; Francisk Skorina Gomel State University; Władysław Szafer Institute of Botany of the Polish Academy of Sciences; University of the Philippines Visayas; Embrapa Milho e Sorgo; Universidade Federal do Agreste de Pernambuco; Uva Wellassa University; Gomel State Medical University; Prof. Ramkrishna More Arts, Commerce & Science College; Royal Botanic Gardens; Italian National Antarctic Museum (MNA); IUCN SSC Rusts and Smuts Specialist Group",
       "affiliationCountries": [
         "Austria",
         "Belarus",
@@ -60840,8 +60840,8 @@
       "eIssn": "26300508",
       "quartile": "Q2",
       "quartileYear": "2026",
-      "citeScore": "3.7",
-      "citeScorePercentile": "64",
+      "citeScore": "3.8",
+      "citeScorePercentile": "66",
       "citations": 0,
       "authors": [
         "Premwichit P.",
@@ -60949,7 +60949,7 @@
       "eIssn": "27310450",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "8.7",
+      "citeScore": "9.2",
       "citeScorePercentile": "97",
       "citations": 0,
       "authors": [
@@ -61012,7 +61012,7 @@
       "eIssn": "20452322",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "7.3",
+      "citeScore": "7.5",
       "citeScorePercentile": "88",
       "citations": 1,
       "authors": [
@@ -61088,7 +61088,7 @@
       "eIssn": "26669161",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "11.9",
+      "citeScore": "12.1",
       "citeScorePercentile": "92",
       "citations": 0,
       "authors": [
@@ -61166,7 +61166,7 @@
       "eIssn": "11793163",
       "quartile": "Q3",
       "quartileYear": "2026",
-      "citeScore": "1.7",
+      "citeScore": "1.8",
       "citeScorePercentile": "40",
       "citations": 0,
       "authors": [
@@ -61239,7 +61239,7 @@
       "eIssn": "11793163",
       "quartile": "Q3",
       "quartileYear": "2026",
-      "citeScore": "1.7",
+      "citeScore": "1.8",
       "citeScorePercentile": "40",
       "citations": 0,
       "authors": [
@@ -61378,7 +61378,7 @@
       "eIssn": "11793163",
       "quartile": "Q3",
       "quartileYear": "2026",
-      "citeScore": "1.7",
+      "citeScore": "1.8",
       "citeScorePercentile": "40",
       "citations": 0,
       "authors": [
@@ -61446,7 +61446,7 @@
       "eIssn": "11793163",
       "quartile": "Q3",
       "quartileYear": "2026",
-      "citeScore": "1.7",
+      "citeScore": "1.8",
       "citeScorePercentile": "40",
       "citations": 0,
       "authors": [
@@ -61501,8 +61501,8 @@
       "eIssn": "",
       "quartile": "Q3",
       "quartileYear": "2026",
-      "citeScore": "1.3",
-      "citeScorePercentile": "48",
+      "citeScore": "1.4",
+      "citeScorePercentile": "49",
       "citations": 0,
       "authors": [
         "Bureekaew K.",
@@ -61530,12 +61530,12 @@
       "sdgs": [],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Prof. Dr. Surat Laphookhieo": "co_author",
-        "Assoc. Prof. Dr. Orawan Suwantong": "corresponding_author"
+        "Assoc. Prof. Dr. Orawan Suwantong": "corresponding_author",
+        "Prof. Dr. Surat Laphookhieo": "co_author"
       },
       "matchedStaffGroups": {
-        "Prof. Dr. Surat Laphookhieo": "APC",
-        "Assoc. Prof. Dr. Orawan Suwantong": "APC"
+        "Assoc. Prof. Dr. Orawan Suwantong": "APC",
+        "Prof. Dr. Surat Laphookhieo": "APC"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -61560,7 +61560,7 @@
       "eIssn": "16118227",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "6.8",
+      "citeScore": "7.1",
       "citeScorePercentile": "79",
       "citations": 0,
       "authors": [
@@ -61616,8 +61616,8 @@
       "eIssn": "15524965",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "6.8",
-      "citeScorePercentile": "80",
+      "citeScore": "6.9",
+      "citeScorePercentile": "79",
       "citations": 0,
       "authors": [
         "Pankongadisak P.",
@@ -61676,7 +61676,7 @@
       "eIssn": "11793163",
       "quartile": "Q3",
       "quartileYear": "2026",
-      "citeScore": "1.7",
+      "citeScore": "1.8",
       "citeScorePercentile": "40",
       "citations": 0,
       "authors": [
@@ -61739,8 +61739,8 @@
       "eIssn": "20799284",
       "quartile": "Q1",
       "quartileYear": "2026",
-      "citeScore": "6.3",
-      "citeScorePercentile": "95",
+      "citeScore": "6.2",
+      "citeScorePercentile": "93",
       "citations": 0,
       "authors": [
         "Anatachodwanit A.",
@@ -61775,6 +61775,507 @@
       "matchedStaffGroups": {},
       "academicStaffMatchMethod": "author indexed-name last name plus first-initial match",
       "quartileSource": "Scopus CiteScore",
+      "sciNamesChecked": true,
+      "crossrefChecked": true
+    },
+    {
+      "id": "2-s2.0-105054893840",
+      "year": 2026,
+      "title": "Modulation of Thai arabica coffee cupping profiles using Saccharomyces cerevisiae and Pichia spp. Fermentation",
+      "doi": "10.1016/j.jafr.2026.103414",
+      "journal": "Journal of Agriculture and Food Research",
+      "sourceId": "21101044948",
+      "issn": "",
+      "eIssn": "26661543",
+      "quartile": "Q1",
+      "quartileYear": "2026",
+      "citeScore": "10.7",
+      "citeScorePercentile": "95",
+      "citations": 0,
+      "authors": [
+        "Aung Moon S.",
+        "Mathupo N.",
+        "Owatworakit A.",
+        "Khongphinitbunjong K.",
+        "Wongsakul S.",
+        "Saengrayap R."
+      ],
+      "matchedStaff": [
+        "Asst. Prof. Dr. Amorn Owatworakit",
+        "Asst. Prof. Dr. Kitiphong Khongphinitbunjong"
+      ],
+      "affiliation": "Mae Fah Luang University",
+      "affiliationCountries": [
+        "Thailand"
+      ],
+      "status": "verified",
+      "reviewReason": "Matched by affiliation-wide School of Science query",
+      "schoolAffiliationVerified": true,
+      "schoolAffiliationScope": "School of Science, Mae Fah Luang University",
+      "schoolFilterEvidence": "Matched by Scopus query: AFFIL(\"Mae Fah Luang University\") AND AFFIL(\"School of Science\")",
+      "type": "Article",
+      "sdgs": [
+        {
+          "code": "SDG 2",
+          "label": "Zero Hunger",
+          "matchedTerms": [
+            "agriculture",
+            "food",
+            "coffee"
+          ]
+        }
+      ],
+      "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
+      "matchedStaffRoles": {
+        "Asst. Prof. Dr. Kitiphong Khongphinitbunjong": "co_author",
+        "Asst. Prof. Dr. Amorn Owatworakit": "co_author"
+      },
+      "matchedStaffGroups": {
+        "Asst. Prof. Dr. Kitiphong Khongphinitbunjong": "Bio",
+        "Asst. Prof. Dr. Amorn Owatworakit": "Bio"
+      },
+      "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
+      "quartileSource": "Scopus CiteScore",
+      "volume": "32",
+      "articleNumber": "103414",
+      "crossrefChecked": true,
+      "sciNamesChecked": true,
+      "titleSciNames": [
+        "Saccharomyces cerevisiae",
+        "Pichia"
+      ],
+      "titleHtml": "Modulation of Thai arabica coffee cupping profiles using <i>Saccharomyces cerevisiae</i> and <i>Pichia</i> spp. Fermentation"
+    },
+    {
+      "id": "2-s2.0-105056000575",
+      "year": 2026,
+      "title": "Integrated assays with in silico analyses indicated the biocontrol potential of Bacillus velezensis BJ1 against fungal phytopathogens",
+      "doi": "10.1128/spectrum.00944-26",
+      "journal": "Microbiology Spectrum",
+      "sourceId": "21100433120",
+      "issn": "",
+      "eIssn": "21650497",
+      "quartile": "Q1",
+      "quartileYear": "2026",
+      "citeScore": "7.1",
+      "citeScorePercentile": "87",
+      "citations": 0,
+      "authors": [
+        "Li Y.",
+        "Madushani M.A.",
+        "Liu M.",
+        "Wang C.",
+        "Wang H.",
+        "Li X.",
+        "Hyde K.D.",
+        "Zhang W.",
+        "Yan J."
+      ],
+      "matchedStaff": [
+        "Adjunct Prof. Dr. Kevin Hyde"
+      ],
+      "affiliation": "Ministry of Agriculture of the People's Republic of China; Mae Fah Luang University",
+      "affiliationCountries": [
+        "China",
+        "Thailand"
+      ],
+      "status": "verified",
+      "reviewReason": "Matched by affiliation-wide School of Science query",
+      "schoolAffiliationVerified": true,
+      "schoolAffiliationScope": "School of Science, Mae Fah Luang University",
+      "schoolFilterEvidence": "Matched by Scopus query: AFFIL(\"Mae Fah Luang University\") AND AFFIL(\"School of Science\")",
+      "type": "Article",
+      "sdgs": [
+        {
+          "code": "SDG 15",
+          "label": "Life on Land",
+          "matchedTerms": [
+            "fungal"
+          ]
+        }
+      ],
+      "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
+      "matchedStaffRoles": {
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
+      },
+      "matchedStaffGroups": {
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+      },
+      "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
+      "quartileSource": "Scopus CiteScore",
+      "volume": "14",
+      "issue": "11",
+      "pages": "e0094426",
+      "crossrefChecked": true,
+      "titleItalics": [
+        "in silico",
+        "Bacillus velezensis"
+      ],
+      "sciNamesChecked": true,
+      "titleSciNames": [
+        "Bacillus velezensis"
+      ],
+      "titleHtml": "Integrated assays with <i>in silico</i> analyses indicated the biocontrol potential of <i>Bacillus velezensis</i> BJ1 against fungal phytopathogens"
+    },
+    {
+      "id": "2-s2.0-105055462893",
+      "year": 2026,
+      "title": "Novel records of saprobic Dothideomycetes from Chukrasia tabularis (Meliaceae) with a compilation of associated fungi",
+      "doi": "10.11646/phytotaxa.782.1.2",
+      "journal": "Phytotaxa",
+      "sourceId": "21100209326",
+      "issn": "11793155",
+      "eIssn": "11793163",
+      "quartile": "Q3",
+      "quartileYear": "2026",
+      "citeScore": "1.8",
+      "citeScorePercentile": "40",
+      "citations": 0,
+      "authors": [
+        "Madagammana A.D.",
+        "Bhunjun C.S.",
+        "Phukhamsakda C.",
+        "Hyde K.D."
+      ],
+      "matchedStaff": [
+        "Adjunct Prof. Dr. Kevin Hyde",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun"
+      ],
+      "affiliation": "Mae Fah Luang University; Mushroom Research Foundation",
+      "affiliationCountries": [
+        "Thailand"
+      ],
+      "status": "verified",
+      "reviewReason": "Matched by affiliation-wide School of Science query",
+      "schoolAffiliationVerified": true,
+      "schoolAffiliationScope": "School of Science, Mae Fah Luang University",
+      "schoolFilterEvidence": "Matched by Scopus query: AFFIL(\"Mae Fah Luang University\") AND AFFIL(\"School of Science\")",
+      "type": "Article",
+      "sdgs": [
+        {
+          "code": "SDG 15",
+          "label": "Life on Land",
+          "matchedTerms": [
+            "fungi"
+          ]
+        }
+      ],
+      "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
+      "matchedStaffRoles": {
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
+      },
+      "matchedStaffGroups": {
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+      },
+      "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
+      "quartileSource": "Scopus CiteScore",
+      "volume": "782",
+      "issue": "1",
+      "pages": "29-45",
+      "crossrefChecked": true,
+      "sciNamesChecked": true,
+      "titleSciNames": [
+        "Chukrasia tabularis"
+      ],
+      "titleHtml": "Novel records of saprobic Dothideomycetes from <i>Chukrasia tabularis</i> (Meliaceae) with a compilation of associated fungi"
+    },
+    {
+      "id": "2-s2.0-105054965973",
+      "year": 2026,
+      "title": "Eco-Friendly Ethyl Cellulose Coating for Molded Kraft Paper Food Packaging with Multifunctional Barriers and Promising Recyclability",
+      "doi": "10.1021/acsomega.6c05004",
+      "journal": "ACS Omega",
+      "sourceId": "21100828963",
+      "issn": "",
+      "eIssn": "24701343",
+      "quartile": "Q1",
+      "quartileYear": "2026",
+      "citeScore": "8.0",
+      "citeScorePercentile": "80",
+      "citations": 0,
+      "authors": [
+        "Klayya S.",
+        "Rattanawongkun P.",
+        "Intatha U.",
+        "Pripdeevech P.",
+        "Meng N.",
+        "Bilotti E.",
+        "Zhang H.",
+        "Soykeabkaew N."
+      ],
+      "matchedStaff": [
+        "Assoc. Prof. Dr. Nattakan Soykeabkaew",
+        "Assoc. Prof. Dr. Patcharee Pripdeevech",
+        "Asst. Prof. Dr. Uraiwan Intatha"
+      ],
+      "affiliation": "Imperial College London; University of Warwick; Donghua University; Mae Fah Luang University",
+      "affiliationCountries": [
+        "China",
+        "Thailand",
+        "United Kingdom"
+      ],
+      "status": "verified",
+      "reviewReason": "Matched by affiliation-wide School of Science query",
+      "schoolAffiliationVerified": true,
+      "schoolAffiliationScope": "School of Science, Mae Fah Luang University",
+      "schoolFilterEvidence": "Matched by Scopus query: AFFIL(\"Mae Fah Luang University\") AND AFFIL(\"School of Science\")",
+      "type": "Article",
+      "sdgs": [
+        {
+          "code": "SDG 2",
+          "label": "Zero Hunger",
+          "matchedTerms": [
+            "food"
+          ]
+        },
+        {
+          "code": "SDG 12",
+          "label": "Responsible Consumption and Production",
+          "matchedTerms": [
+            "packaging"
+          ]
+        }
+      ],
+      "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
+      "matchedStaffRoles": {
+        "Assoc. Prof. Dr. Patcharee Pripdeevech": "co_author",
+        "Assoc. Prof. Dr. Nattakan Soykeabkaew": "corresponding_author",
+        "Asst. Prof. Dr. Uraiwan Intatha": "co_author"
+      },
+      "matchedStaffGroups": {
+        "Assoc. Prof. Dr. Patcharee Pripdeevech": "APC",
+        "Assoc. Prof. Dr. Nattakan Soykeabkaew": "MSE",
+        "Asst. Prof. Dr. Uraiwan Intatha": "MSE"
+      },
+      "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
+      "quartileSource": "Scopus CiteScore",
+      "volume": "11",
+      "issue": "41",
+      "pages": "62919-62935",
+      "crossrefChecked": true,
+      "sciNamesChecked": true
+    },
+    {
+      "id": "2-s2.0-105055138676",
+      "year": 2026,
+      "title": "In Vitro Probiotic Characterization and Whole-Genome-Based Safety Screening of Bacillus spp. Isolated from the Gastrointestinal Tract of Betta splendens Regan",
+      "doi": "10.3390/sci8100298",
+      "journal": "Sci",
+      "sourceId": "21101126971",
+      "issn": "",
+      "eIssn": "24134155",
+      "quartile": "Q1",
+      "quartileYear": "2026",
+      "citeScore": "4.9",
+      "citeScorePercentile": "83",
+      "citations": 0,
+      "authors": [
+        "Jinatham V.",
+        "Saninjuk K.",
+        "Suwannawong B.",
+        "Eungwanichayapant P.D.",
+        "Gonçalves D.",
+        "Popluechai S."
+      ],
+      "matchedStaff": [
+        "Assoc. Prof. Dr. Siam Popluechai",
+        "Asst. Prof. Dr. Kritsakorn Saninjuk",
+        "Asst. Prof. Dr. Prapassorn Damrongkool Eungwanichayapant"
+      ],
+      "affiliation": "Mae Fah Luang University; ISPA - Instituto Universitário; University of Saint Joseph",
+      "affiliationCountries": [
+        "Macao",
+        "Portugal",
+        "Thailand"
+      ],
+      "status": "verified",
+      "reviewReason": "Matched by affiliation-wide School of Science query",
+      "schoolAffiliationVerified": true,
+      "schoolAffiliationScope": "School of Science, Mae Fah Luang University",
+      "schoolFilterEvidence": "Matched by Scopus query: AFFIL(\"Mae Fah Luang University\") AND AFFIL(\"School of Science\")",
+      "type": "Article",
+      "sdgs": [],
+      "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
+      "matchedStaffRoles": {
+        "Assoc. Prof. Dr. Siam Popluechai": "corresponding_author",
+        "Asst. Prof. Dr. Prapassorn Damrongkool Eungwanichayapant": "co_author",
+        "Asst. Prof. Dr. Kritsakorn Saninjuk": "co_author"
+      },
+      "matchedStaffGroups": {
+        "Assoc. Prof. Dr. Siam Popluechai": "Bio",
+        "Asst. Prof. Dr. Prapassorn Damrongkool Eungwanichayapant": "Bio",
+        "Asst. Prof. Dr. Kritsakorn Saninjuk": "Bio"
+      },
+      "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
+      "quartileSource": "Scopus CiteScore",
+      "volume": "8",
+      "issue": "10",
+      "articleNumber": "298",
+      "crossrefChecked": true,
+      "sciNamesChecked": true,
+      "titleSciNames": [
+        "Bacillus",
+        "Betta splendens"
+      ],
+      "titleHtml": "In Vitro Probiotic Characterization and Whole-Genome-Based Safety Screening of <i>Bacillus</i> spp. Isolated from the Gastrointestinal Tract of <i>Betta splendens</i> Regan"
+    },
+    {
+      "id": "2-s2.0-105054978471",
+      "year": 2026,
+      "title": "A Bioactive Microbial Extract from Priestia aryabhattai PTKU-123 Suppresses Phytophthora palmivora Disease and Reprograms Defense-Associated Metabolism in Durian Seedlings",
+      "doi": "10.3390/sci8100275",
+      "journal": "Sci",
+      "sourceId": "21101126971",
+      "issn": "",
+      "eIssn": "24134155",
+      "quartile": "Q1",
+      "quartileYear": "2026",
+      "citeScore": "4.9",
+      "citeScorePercentile": "83",
+      "citations": 0,
+      "authors": [
+        "Chaloeykram N.",
+        "Ongputhza C.",
+        "Saengsurin P.",
+        "Bunroengsak P.",
+        "Thongpech A.",
+        "Watthanasakphuban N.",
+        "Popluechai S.",
+        "Morakul S.",
+        "Kuncharoen N.",
+        "Tunsagool P."
+      ],
+      "matchedStaff": [
+        "Assoc. Prof. Dr. Siam Popluechai"
+      ],
+      "affiliation": "Kasetsart University; Mae Fah Luang University",
+      "affiliationCountries": [
+        "Thailand"
+      ],
+      "status": "verified",
+      "reviewReason": "Matched by affiliation-wide School of Science query",
+      "schoolAffiliationVerified": true,
+      "schoolAffiliationScope": "School of Science, Mae Fah Luang University",
+      "schoolFilterEvidence": "Matched by Scopus query: AFFIL(\"Mae Fah Luang University\") AND AFFIL(\"School of Science\")",
+      "type": "Article",
+      "sdgs": [
+        {
+          "code": "SDG 3",
+          "label": "Good Health and Well-being",
+          "matchedTerms": [
+            "disease"
+          ]
+        }
+      ],
+      "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
+      "matchedStaffRoles": {
+        "Assoc. Prof. Dr. Siam Popluechai": "co_author"
+      },
+      "matchedStaffGroups": {
+        "Assoc. Prof. Dr. Siam Popluechai": "Bio"
+      },
+      "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
+      "quartileSource": "Scopus CiteScore",
+      "volume": "8",
+      "issue": "10",
+      "articleNumber": "275",
+      "crossrefChecked": true,
+      "sciNamesChecked": true,
+      "titleSciNames": [
+        "Priestia aryabhattai",
+        "Phytophthora palmivora"
+      ],
+      "titleHtml": "A Bioactive Microbial Extract from <i>Priestia aryabhattai</i> PTKU-123 Suppresses <i>Phytophthora palmivora</i> Disease and Reprograms Defense-Associated Metabolism in Durian Seedlings"
+    },
+    {
+      "id": "2-s2.0-105055497168",
+      "year": 2026,
+      "title": "Comparative Study of Ethanolic and Propylene Glycol Extraction of Hemp Leaf Extracts: Phytochemical Analysis and Skincare Formulation Development",
+      "doi": "10.69523/sej.2026.42.17324",
+      "journal": "Science Essence Journal",
+      "sourceId": "21101296126",
+      "issn": "",
+      "eIssn": "29850290",
+      "quartile": "Q4",
+      "quartileYear": "2026",
+      "citeScore": "0.5",
+      "citeScorePercentile": "9",
+      "citations": 0,
+      "authors": [
+        "Nusontra N.",
+        "Ditthawutthikul N.",
+        "Wattanasiri C.",
+        "Pansanit A."
+      ],
+      "matchedStaff": [
+        "Asst. Prof. Dr. Acharavadee Pansanit"
+      ],
+      "affiliation": "Mae Fah Luang University; Institute of Entrepreneurial Science Ayothaya",
+      "affiliationCountries": [
+        "Thailand"
+      ],
+      "status": "verified",
+      "reviewReason": "Matched by affiliation-wide School of Science query",
+      "schoolAffiliationVerified": true,
+      "schoolAffiliationScope": "School of Science, Mae Fah Luang University",
+      "schoolFilterEvidence": "Matched by Scopus query: AFFIL(\"Mae Fah Luang University\") AND AFFIL(\"School of Science\")",
+      "type": "Article",
+      "sdgs": [],
+      "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
+      "matchedStaffRoles": {
+        "Asst. Prof. Dr. Acharavadee Pansanit": "corresponding_author"
+      },
+      "matchedStaffGroups": {
+        "Asst. Prof. Dr. Acharavadee Pansanit": "APC"
+      },
+      "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
+      "quartileSource": "Scopus CiteScore",
+      "volume": "42",
+      "issue": "2",
+      "pages": "185-204",
+      "crossrefChecked": true,
+      "sciNamesChecked": true
+    },
+    {
+      "id": "2-s2.0-105055236268",
+      "year": 2026,
+      "title": "Hematological and Molecular Characterizations of the β-50(G > A) [HBB:c.-100G > A] Promoter Variant in Northern Thailand",
+      "doi": "10.1007/s12288-026-02622-1",
+      "journal": "Indian Journal of Hematology and Blood Transfusion",
+      "sourceId": "29867",
+      "issn": "09714502",
+      "eIssn": "09740449",
+      "quartile": "Q4",
+      "quartileYear": "2026",
+      "citeScore": "1.0",
+      "citeScorePercentile": "22",
+      "citations": 0,
+      "authors": [
+        "Khin C.K.",
+        "Ruengdit C.",
+        "Punyamung M.",
+        "Pornprasert S."
+      ],
+      "matchedStaff": [],
+      "affiliation": "Chiang Mai University; Mae Fah Luang University",
+      "affiliationCountries": [
+        "Thailand"
+      ],
+      "status": "verified",
+      "reviewReason": "Matched by affiliation-wide School of Science query",
+      "schoolAffiliationVerified": true,
+      "schoolAffiliationScope": "School of Science, Mae Fah Luang University",
+      "schoolFilterEvidence": "Matched by Scopus query: AFFIL(\"Mae Fah Luang University\") AND AFFIL(\"School of Science\")",
+      "type": "Article",
+      "sdgs": [],
+      "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
+      "matchedStaffRoles": {},
+      "matchedStaffGroups": {},
+      "academicStaffMatchMethod": "author indexed-name last name plus first-initial match",
+      "quartileSource": "Scopus CiteScore",
+      "crossrefChecked": true,
       "sciNamesChecked": true
     }
   ]

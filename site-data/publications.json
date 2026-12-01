@@ -413,11 +413,11 @@
     "Material Science and Engineering": "https://science.mfu.ac.th/en/sci-staff/sci-academic-staff/sci-staff-material-and-enginee.html",
     "Computational Science": "https://science.mfu.ac.th/en/sci-staff/sci-academic-staff/sci-staff-computational-science.html"
   },
-  "lastSyncedAt": "2026-11-15T10:05:38.679832+00:00",
+  "lastSyncedAt": "2026-12-01T20:06:20.343942+00:00",
   "lastFullSyncAt": "2026-10-20T15:45:51.132940+00:00",
   "lastSyncMode": "incremental",
   "lastSyncDateRange": "2025-2026",
-  "totalPublications": 963,
+  "totalPublications": 967,
   "publications": [
     {
       "id": "2-s2.0-105033874976",
@@ -1570,7 +1570,7 @@
       "quartileYear": "2026",
       "citeScore": "9.9",
       "citeScorePercentile": "90",
-      "citations": 0,
+      "citations": 1,
       "authors": [
         "Srichumpong T.",
         "Poolprasroed S.",
@@ -2255,7 +2255,7 @@
       "quartileYear": "2026",
       "citeScore": "4.5",
       "citeScorePercentile": "82",
-      "citations": 0,
+      "citations": 1,
       "authors": [
         "Sriraksa N.",
         "Praman S.",
@@ -2861,7 +2861,7 @@
       "quartileYear": "2026",
       "citeScore": "5.1",
       "citeScorePercentile": "63",
-      "citations": 0,
+      "citations": 1,
       "authors": [
         "Suwunwong T.",
         "Intra P.",
@@ -2932,7 +2932,7 @@
       "quartileYear": "2026",
       "citeScore": "6.3",
       "citeScorePercentile": "76",
-      "citations": 2,
+      "citations": 3,
       "authors": [
         "Rattanawongkun P.",
         "Zou H.",
@@ -3067,7 +3067,7 @@
       "quartileYear": "2026",
       "citeScore": "7.1",
       "citeScorePercentile": "87",
-      "citations": 0,
+      "citations": 1,
       "authors": [
         "Noe M.M.",
         "Meesilpavikkai K.",
@@ -4798,7 +4798,7 @@
       "quartileYear": "2026",
       "citeScore": "9.3",
       "citeScorePercentile": "80",
-      "citations": 4,
+      "citations": 5,
       "authors": [
         "Madech P.",
         "Khammata N.",
@@ -6750,7 +6750,7 @@
       "quartileYear": "2026",
       "citeScore": "3.8",
       "citeScorePercentile": "73",
-      "citations": 3,
+      "citations": 4,
       "authors": [
         "Aumentado H.D.R.",
         "Thilini Chethana K.W.",
@@ -7093,7 +7093,7 @@
       "quartileYear": "2026",
       "citeScore": "5.6",
       "citeScorePercentile": "86",
-      "citations": 8,
+      "citations": 9,
       "authors": [
         "Zhang X.",
         "Peng X.C.",
@@ -7699,7 +7699,7 @@
       "quartileYear": "2026",
       "citeScore": "27.8",
       "citeScorePercentile": "97",
-      "citations": 0,
+      "citations": 1,
       "authors": [
         "Tian F.",
         "Duan J.",
@@ -8767,7 +8767,7 @@
       "quartileYear": "2025",
       "citeScore": "3.2",
       "citeScorePercentile": "63",
-      "citations": 2,
+      "citations": 3,
       "authors": [
         "Gunarathne A.",
         "Bhunjun C.S.",
@@ -9890,7 +9890,7 @@
       "quartileYear": "2025",
       "citeScore": "8.0",
       "citeScorePercentile": "83",
-      "citations": 1,
+      "citations": 2,
       "authors": [
         "Thirumaran S.",
         "George C.",
@@ -10157,7 +10157,7 @@
       "quartileYear": "2024",
       "citeScore": "46.0",
       "citeScorePercentile": "99",
-      "citations": 12,
+      "citations": 14,
       "authors": [
         "Lu L.",
         "Karunarathna S.C.",
@@ -10235,7 +10235,7 @@
       "quartileYear": "2024",
       "citeScore": "46.0",
       "citeScorePercentile": "99",
-      "citations": 9,
+      "citations": 12,
       "authors": [
         "Li J.",
         "Zhao R.",
@@ -10733,7 +10733,7 @@
       "quartileYear": "2025",
       "citeScore": "10.3",
       "citeScorePercentile": "89",
-      "citations": 2,
+      "citations": 3,
       "authors": [
         "Nacha J.",
         "Chen H.",
@@ -11348,13 +11348,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Assoc. Prof. Dr. Darunee Wattanasiriwech": "co_author",
-        "Assoc. Prof. Dr. Nattakan Soykeabkaew": "co_author",
-        "Assoc. Prof. Dr. Suthee Wattanasiriwech": "corresponding_author"
+        "Assoc. Prof. Dr. Suthee Wattanasiriwech": "corresponding_author",
+        "Assoc. Prof. Dr. Nattakan Soykeabkaew": "co_author"
       },
       "matchedStaffGroups": {
         "Assoc. Prof. Dr. Darunee Wattanasiriwech": "MSE",
-        "Assoc. Prof. Dr. Nattakan Soykeabkaew": "MSE",
-        "Assoc. Prof. Dr. Suthee Wattanasiriwech": "MSE"
+        "Assoc. Prof. Dr. Suthee Wattanasiriwech": "MSE",
+        "Assoc. Prof. Dr. Nattakan Soykeabkaew": "MSE"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -11560,7 +11560,7 @@
       "quartileYear": "2024",
       "citeScore": "46.0",
       "citeScorePercentile": "99",
-      "citations": 18,
+      "citations": 19,
       "authors": [
         "Shen H.W.",
         "Bao D.F.",
@@ -11636,7 +11636,7 @@
       "quartileYear": "2024",
       "citeScore": "46.0",
       "citeScorePercentile": "99",
-      "citations": 25,
+      "citations": 28,
       "authors": [
         "Dong W.",
         "Hyde K.D.",
@@ -11743,7 +11743,7 @@
         "Adjunct Prof. Dr. Kevin Hyde",
         "Asst. Prof. Dr. Ruvishika Jayawardena"
       ],
-      "affiliation": "University of Electronic Science and Technology of China; Goethe-Universität Frankfurt am Main; Shenzhen University; Uniwersytet Jagielloński; College of Sciences; Università degli Studi di Cagliari; Banaras Hindu University; Guizhou University; Chiang Mai University; Università degli Studi dell'Aquila; Universidade Federal de Vicosa; University of Wyoming; University of Calcutta; Sichuan Agricultural University; University of the Punjab; Uniwersytet Gdański; University of Hyderabad; College of Agriculture; University of Madras; Urmia University; Kunming Institute of Botany; University of Mysore; Linyi University; University of Kurdistan; Zhongkai University of Agriculture and Engineering; National University of Uzbekistan named after Mirzo Ulugbek; Dali University; Mae Fah Luang University; Faculty of Science; University of Mauritius; California State Polytechnic University, Humboldt; Technická univerzita vo Zvolene; Guizhou Institute of Technology; Ministry of Environment, Forest and Climate Change; Qujing Normal University; Isparta University of Applied Sciences; New Uzbekistan University; Władysław Szafer Institute of Botany of the Polish Academy of Sciences; University of the Philippines Visayas; Kerala Forest Research Institute; Guiyang Healthcare Vocational University; Associazione Micologica Bresadola",
+      "affiliation": "University of Electronic Science and Technology of China; Goethe-Universität Frankfurt am Main; Shenzhen University; Uniwersytet Jagielloński; Banaras Hindu University; College of Sciences; Università degli Studi di Cagliari; Guizhou University; Chiang Mai University; Università degli Studi dell'Aquila; Universidade Federal de Vicosa; University of Wyoming; University of Calcutta; Sichuan Agricultural University; University of the Punjab; Uniwersytet Gdański; University of Hyderabad; College of Agriculture; University of Madras; Urmia University; Kunming Institute of Botany; University of Mysore; Linyi University; University of Kurdistan; National University of Uzbekistan named after Mirzo Ulugbek; Zhongkai University of Agriculture and Engineering; Dali University; Mae Fah Luang University; Faculty of Science; University of Mauritius; California State Polytechnic University, Humboldt; Technická univerzita vo Zvolene; Guizhou Institute of Technology; Ministry of Environment, Forest and Climate Change; Qujing Normal University; Isparta University of Applied Sciences; New Uzbekistan University; Władysław Szafer Institute of Botany of the Polish Academy of Sciences; University of the Philippines Visayas; Kerala Forest Research Institute; Guiyang Healthcare Vocational University; Associazione Micologica Bresadola",
       "affiliationCountries": [
         "Brazil",
         "China",
@@ -11881,7 +11881,7 @@
       "quartileYear": "2025",
       "citeScore": "1.9",
       "citeScorePercentile": "40",
-      "citations": 0,
+      "citations": 1,
       "authors": [
         "Weerasinghe G.O.",
         "Bhunjun C.S.",
@@ -13887,7 +13887,7 @@
       "quartileYear": "2024",
       "citeScore": "46.0",
       "citeScorePercentile": "99",
-      "citations": 15,
+      "citations": 16,
       "authors": [
         "Zhang J.Y.",
         "Hyde K.D.",
@@ -14193,7 +14193,7 @@
         "Rodriguez-Flakus P."
       ],
       "matchedStaff": [],
-      "affiliation": "Universiteit Gent; University of Electronic Science and Technology of China; University of Montreal; University of Tsukuba; Goethe-Universität Frankfurt am Main; Universität Hamburg; Universidade Federal do Rio Grande do Sul; Guizhou University; Chiang Mai University; Beijing Forestry University; USDA Forest Service; Hebei University; Fujian Agriculture and Forestry University; Chinese Academy of Forestry; Universidad de Guadalajara; University of Madras; Hebei Agricultural University; Mendelova Univerzita v Brně; Kunming Institute of Botany; Institute of Microbiology Chinese Academy of Sciences; Yunnan Agricultural University; Clark University; Southwest Forestry University; Royal Botanic Gardens, Kew; Gauhati University; Zhongkai University of Agriculture and Engineering; National University of Uzbekistan named after Mirzo Ulugbek; Naturalis Biodiversity Center; Minjiang University; Instituto de Ecología, A.C.; Dali University; Mae Fah Luang University; Guizhou University of Traditional Chinese Medicine; Manaaki Whenua – Landcare Research; Ministry for Primary Industries; National Institute of Polar Research; Institute of Biodiversity and Ecosystem Research at the Bulgarian Academy of Sciences; Luonnontieteellinen Keskusmuseo; Institute of Microbiology, Guangdong Academy of Sciences; Qujing Normal University; New Uzbekistan University; Władysław Szafer Institute of Botany of the Polish Academy of Sciences; International Union for Conservation of Nature and Natural Resources; Hachinohe Institute of Technology; Royal Botanic Gardens Victoria; Government of South Australia; Tangshan Normal University; Natural History Museum of Utah; Xizang Agricultural and Animal Husbandry University; Museo Nacional de Historia Natural Bolivia; Institute of Plateau Biology of Xizang Autonomous Region; Royal Botanic Gardens; Moridhal College; Guizhou Academy of Sciences; Plant Diagnostics Limited",
+      "affiliation": "Universiteit Gent; University of Electronic Science and Technology of China; University of Montreal; University of Tsukuba; Goethe-Universität Frankfurt am Main; Universität Hamburg; Universidade Federal do Rio Grande do Sul; Guizhou University; Chiang Mai University; Beijing Forestry University; USDA Forest Service; Hebei University; Fujian Agriculture and Forestry University; Chinese Academy of Forestry; Universidad de Guadalajara; University of Madras; Hebei Agricultural University; Mendelova Univerzita v Brně; Kunming Institute of Botany; Institute of Microbiology Chinese Academy of Sciences; Yunnan Agricultural University; Clark University; Southwest Forestry University; Royal Botanic Gardens, Kew; Gauhati University; National University of Uzbekistan named after Mirzo Ulugbek; Zhongkai University of Agriculture and Engineering; Naturalis Biodiversity Center; Minjiang University; Instituto de Ecología, A.C.; Dali University; Mae Fah Luang University; Guizhou University of Traditional Chinese Medicine; Manaaki Whenua – Landcare Research; Ministry for Primary Industries; National Institute of Polar Research; Institute of Biodiversity and Ecosystem Research at the Bulgarian Academy of Sciences; Luonnontieteellinen Keskusmuseo; Institute of Microbiology, Guangdong Academy of Sciences; Qujing Normal University; New Uzbekistan University; Władysław Szafer Institute of Botany of the Polish Academy of Sciences; International Union for Conservation of Nature and Natural Resources; Hachinohe Institute of Technology; Royal Botanic Gardens Victoria; Government of South Australia; Tangshan Normal University; Natural History Museum of Utah; Xizang Agricultural and Animal Husbandry University; Museo Nacional de Historia Natural Bolivia; Institute of Plateau Biology of Xizang Autonomous Region; Royal Botanic Gardens; Moridhal College; Guizhou Academy of Sciences; Plant Diagnostics Limited",
       "affiliationCountries": [
         "Australia",
         "Belgium",
@@ -14990,7 +14990,7 @@
       "quartileYear": "2024",
       "citeScore": "46.0",
       "citeScorePercentile": "99",
-      "citations": 54,
+      "citations": 56,
       "authors": [
         "Sun Y.R.",
         "Hyde K.D.",
@@ -15123,7 +15123,7 @@
       "quartileYear": "2025",
       "citeScore": "7.7",
       "citeScorePercentile": "91",
-      "citations": 17,
+      "citations": 18,
       "authors": [
         "Du T.Y.",
         "Tibpromma S.",
@@ -15196,7 +15196,7 @@
       "quartileYear": "2024",
       "citeScore": "46.0",
       "citeScorePercentile": "99",
-      "citations": 110,
+      "citations": 116,
       "authors": [
         "Liao C.",
         "Doilom M.",
@@ -15274,7 +15274,7 @@
       "quartileYear": "2025",
       "citeScore": "1.9",
       "citeScorePercentile": "40",
-      "citations": 4,
+      "citations": 5,
       "authors": [
         "Lei L.",
         "Luangharn T.",
@@ -15533,7 +15533,7 @@
       "quartileYear": "2025",
       "citeScore": "8.2",
       "citeScorePercentile": "84",
-      "citations": 2,
+      "citations": 3,
       "authors": [
         "Kakumyan P.",
         "Yang L.",
@@ -15741,7 +15741,7 @@
       "quartileYear": "2025",
       "citeScore": "11.0",
       "citeScorePercentile": "87",
-      "citations": 9,
+      "citations": 10,
       "authors": [
         "Ekbatani S.",
         "Rattanawongkun P.",
@@ -15793,7 +15793,7 @@
       "quartileYear": "2025",
       "citeScore": "8.0",
       "citeScorePercentile": "82",
-      "citations": 13,
+      "citations": 14,
       "authors": [
         "Xu B.",
         "Wang Y.",
@@ -15858,7 +15858,7 @@
       "quartileYear": "2025",
       "citeScore": "6.7",
       "citeScorePercentile": "81",
-      "citations": 15,
+      "citations": 17,
       "authors": [
         "Zhou Y.",
         "Zhang W.",
@@ -17626,7 +17626,7 @@
       "quartileYear": "2025",
       "citeScore": "4.8",
       "citeScorePercentile": "80",
-      "citations": 5,
+      "citations": 6,
       "authors": [
         "Zhang S.",
         "Li J.",
@@ -18082,7 +18082,7 @@
       "quartileYear": "2025",
       "citeScore": "4.8",
       "citeScorePercentile": "80",
-      "citations": 9,
+      "citations": 10,
       "authors": [
         "Yang Y.",
         "Xiao Y.P.",
@@ -18708,7 +18708,7 @@
       "quartileYear": "2025",
       "citeScore": "3.2",
       "citeScorePercentile": "63",
-      "citations": 6,
+      "citations": 7,
       "authors": [
         "Win H.",
         "Bhunjun C.S.",
@@ -18774,7 +18774,7 @@
       "quartileYear": "2024",
       "citeScore": "18.6",
       "citeScorePercentile": "98",
-      "citations": 11,
+      "citations": 13,
       "authors": [
         "Karimi O.",
         "Hyde K.D.",
@@ -19442,7 +19442,7 @@
       "quartileYear": "2025",
       "citeScore": "8.2",
       "citeScorePercentile": "96",
-      "citations": 2,
+      "citations": 3,
       "authors": [
         "Madushani M.A.",
         "Li Y.",
@@ -19567,7 +19567,7 @@
       "quartileYear": "2025",
       "citeScore": "6.4",
       "citeScorePercentile": "78",
-      "citations": 4,
+      "citations": 5,
       "authors": [
         "Phonchai A.",
         "Pon-in S.",
@@ -19744,7 +19744,7 @@
       "quartileYear": "2024",
       "citeScore": "18.6",
       "citeScorePercentile": "98",
-      "citations": 10,
+      "citations": 11,
       "authors": [
         "Gajanayake A.J.",
         "Jayawardena R.S.",
@@ -20101,7 +20101,7 @@
         "Adjunct Prof. Dr. Kevin Hyde",
         "Asst. Prof. Dr. Ruvishika Jayawardena"
       ],
-      "affiliation": "College of Sciences; Guizhou University; Mae Fah Luang University; Manaaki Whenua – Landcare Research; University of Mauritius; Shandong Institute of Pomology",
+      "affiliation": "College of Sciences; Guizhou University; Mae Fah Luang University; University of Mauritius; Manaaki Whenua – Landcare Research; Shandong Institute of Pomology",
       "affiliationCountries": [
         "China",
         "Mauritius",
@@ -20364,7 +20364,7 @@
       "quartileYear": "2025",
       "citeScore": "4.8",
       "citeScorePercentile": "80",
-      "citations": 3,
+      "citations": 4,
       "authors": [
         "Absalan S.",
         "Armand A.",
@@ -20436,7 +20436,7 @@
       "quartileYear": "2025",
       "citeScore": "9.6",
       "citeScorePercentile": "91",
-      "citations": 1,
+      "citations": 2,
       "authors": [
         "Hyde K.D.",
         "Chaiwan N.",
@@ -20723,7 +20723,7 @@
       "quartileYear": "2025",
       "citeScore": "4.8",
       "citeScorePercentile": "80",
-      "citations": 7,
+      "citations": 8,
       "authors": [
         "Xie S.W.",
         "Wei D.P.",
@@ -21015,7 +21015,7 @@
       "quartileYear": "2024",
       "citeScore": "18.6",
       "citeScorePercentile": "98",
-      "citations": 4,
+      "citations": 5,
       "authors": [
         "Htet Z.H.",
         "Chethana K.W.T.",
@@ -21074,7 +21074,7 @@
       "quartileYear": "2024",
       "citeScore": "18.6",
       "citeScorePercentile": "98",
-      "citations": 6,
+      "citations": 7,
       "authors": [
         "Du H.Z.",
         "Chi M.F.",
@@ -21322,7 +21322,7 @@
       "quartileYear": "2025",
       "citeScore": "2.2",
       "citeScorePercentile": "60",
-      "citations": 8,
+      "citations": 9,
       "authors": [
         "Lu W.",
         "Alfagham A.T.",
@@ -21457,7 +21457,7 @@
       "quartileYear": "2024",
       "citeScore": "18.6",
       "citeScorePercentile": "98",
-      "citations": 15,
+      "citations": 17,
       "authors": [
         "Xiao X.J.",
         "Liu N.G.",
@@ -21533,7 +21533,7 @@
       "quartileYear": "2025",
       "citeScore": "3.2",
       "citeScorePercentile": "63",
-      "citations": 279,
+      "citations": 284,
       "authors": [
         "Rathnayaka A.R.",
         "Tennakoon D.S.",
@@ -21592,7 +21592,7 @@
       "quartileYear": "2025",
       "citeScore": "9.6",
       "citeScorePercentile": "91",
-      "citations": 14,
+      "citations": 15,
       "authors": [
         "Ekanayaka A.H.",
         "Karunarathna S.C.",
@@ -21924,7 +21924,7 @@
         "Ajarn Dr. Chitrabhanu Sharma Bhunjun",
         "Asst. Prof. Dr. Ruvishika Jayawardena"
       ],
-      "affiliation": "University of Chinese Academy of Sciences; University of Electronic Science and Technology of China; King Saud University; Shenzhen University; Banaras Hindu University; Guizhou University; Chiang Mai University; Zunyi Medical University; Kunming Institute of Botany; Jiangxi Agricultural University; Institute of Microbiology Chinese Academy of Sciences; Linyi University; Beijing Academy of Agriculture and Forestry Sciences; Zhongkai University of Agriculture and Engineering; National University of Uzbekistan named after Mirzo Ulugbek; Dali University; Mae Fah Luang University; Universidade Estadual de Goias; Qujing Normal University; Zunyi Normal University; New Uzbekistan University; University of the Philippines Visayas; Kerala Forest Research Institute; Mushroom Research Foundation; Navruz International Corp. LLC",
+      "affiliation": "University of Chinese Academy of Sciences; University of Electronic Science and Technology of China; King Saud University; Shenzhen University; Banaras Hindu University; Guizhou University; Chiang Mai University; Zunyi Medical University; Kunming Institute of Botany; Jiangxi Agricultural University; Institute of Microbiology Chinese Academy of Sciences; Linyi University; Beijing Academy of Agriculture and Forestry Sciences; National University of Uzbekistan named after Mirzo Ulugbek; Zhongkai University of Agriculture and Engineering; Dali University; Mae Fah Luang University; Universidade Estadual de Goias; Qujing Normal University; Zunyi Normal University; New Uzbekistan University; University of the Philippines Visayas; Kerala Forest Research Institute; Mushroom Research Foundation; Navruz International Corp. LLC",
       "affiliationCountries": [
         "Brazil",
         "China",
@@ -21980,7 +21980,7 @@
       "quartileYear": "2024",
       "citeScore": "18.6",
       "citeScorePercentile": "98",
-      "citations": 33,
+      "citations": 37,
       "authors": [
         "Wijesinghe S.N.",
         "Deng Y.L.",
@@ -22113,7 +22113,7 @@
       "quartileYear": "2024",
       "citeScore": "46.0",
       "citeScorePercentile": "99",
-      "citations": 71,
+      "citations": 73,
       "authors": [
         "Manawasinghe I.S.",
         "Hyde K.D.",
@@ -22293,7 +22293,7 @@
       "quartileYear": "2024",
       "citeScore": "18.6",
       "citeScorePercentile": "98",
-      "citations": 41,
+      "citations": 42,
       "authors": [
         "Thiyagaraja V.",
         "Hyde K.D.",
@@ -22400,7 +22400,7 @@
         "Adjunct Prof. Dr. Kevin Hyde",
         "Asst. Prof. Dr. Ruvishika Jayawardena"
       ],
-      "affiliation": "Universiteit Gent; University of Colorado Boulder; University of Electronic Science and Technology of China; Nankai University; Radboud University Medical Center; Shenzhen University; Univerza v Ljubljani; University of Warsaw; University of Pretoria; Martin-Luther-Universität Halle-Wittenberg; College of Sciences; Guizhou University; Chiang Mai University; Université du Québec à Montréal; Ferdowsi University of Mashhad; University of Calcutta; Universidad Rey Juan Carlos; Capital Normal University; Heilongjiang University; National Taiwan Ocean University; University of Karachi; Guangdong Medical University; Universidad de Costa Rica; Universidade Federal de Mato Grosso do Sul; Università degli Studi della Tuscia Viterbo; Helmholtz Centre for Infection Research (HZI); Kunming Institute of Botany; Institute of Microbiology Chinese Academy of Sciences; Southwest Forestry University; Thailand National Science and Technology Development Agency; Guizhou Normal University; Smith College; University of Kurdistan; Zhongkai University of Agriculture and Engineering; Thailand National Center for Genetic Engineering and Biotechnology; Dali University; Mae Fah Luang University; Altai State University, Barnaul; Faculty of Science; Manaaki Whenua – Landcare Research; Illinois Natural History Survey; Goa University; Institute of Entomology, Biology Centre of the Academy of Sciences of the Czech Republic; Université du Québec en Abitibi-Témiscamingue; Westerdijk Fungal Biodiversity Institute - KNAW; Federal Scientific Center of the East Asia Terrestrial Biodiversity, Far Eastern Branch of the Russian Academy of Sciences; Jiwaji University; Universidade do Estado da Bahia; Guizhou Institute of Technology; Qujing Normal University; Academia Sinica, Biodiversity Research Center; Research Institute for Nature and Forest, Brussels; Botanic Garden Meise; Władysław Szafer Institute of Botany of the Polish Academy of Sciences; Sabaragamuwa University of Sri Lanka; University of the Philippines Visayas; Organisasi Riset Ilmu Pengetahuan Hayati; Scottish Church College Kolkata; Universidad Autónoma de Chiriquí; Patanjali Research Foundation; Institut National de Recherche Forestière (INRF); Service général de l'Enseignement supérieur et de la Recherche scientifique; University of Warsaw Botanic Garden; Białowieża National Park; Biology Division; Zest Lanka International (Private) Limited; Philippine Science High School-Eastern Visayas Campus; MYCOmmunity Applied Mycology; Patakis editions; Biologicum",
+      "affiliation": "Universiteit Gent; University of Colorado Boulder; University of Electronic Science and Technology of China; Nankai University; Radboud University Medical Center; Shenzhen University; Univerza v Ljubljani; University of Warsaw; University of Pretoria; Martin-Luther-Universität Halle-Wittenberg; College of Sciences; Guizhou University; Chiang Mai University; Université du Québec à Montréal; Ferdowsi University of Mashhad; University of Calcutta; Universidad Rey Juan Carlos; Capital Normal University; Heilongjiang University; National Taiwan Ocean University; University of Karachi; Guangdong Medical University; Universidad de Costa Rica; Universidade Federal de Mato Grosso do Sul; Università degli Studi della Tuscia Viterbo; Helmholtz Centre for Infection Research (HZI); Kunming Institute of Botany; Institute of Microbiology Chinese Academy of Sciences; Southwest Forestry University; Guizhou Normal University; Thailand National Science and Technology Development Agency; Smith College; University of Kurdistan; Zhongkai University of Agriculture and Engineering; Thailand National Center for Genetic Engineering and Biotechnology; Dali University; Mae Fah Luang University; Altai State University, Barnaul; Faculty of Science; Manaaki Whenua – Landcare Research; Illinois Natural History Survey; Goa University; Université du Québec en Abitibi-Témiscamingue; Institute of Entomology, Biology Centre of the Academy of Sciences of the Czech Republic; Westerdijk Fungal Biodiversity Institute - KNAW; Federal Scientific Center of the East Asia Terrestrial Biodiversity, Far Eastern Branch of the Russian Academy of Sciences; Jiwaji University; Universidade do Estado da Bahia; Guizhou Institute of Technology; Qujing Normal University; Academia Sinica, Biodiversity Research Center; Research Institute for Nature and Forest, Brussels; Botanic Garden Meise; Władysław Szafer Institute of Botany of the Polish Academy of Sciences; Sabaragamuwa University of Sri Lanka; University of the Philippines Visayas; Organisasi Riset Ilmu Pengetahuan Hayati; Scottish Church College Kolkata; Universidad Autónoma de Chiriquí; Patanjali Research Foundation; Institut National de Recherche Forestière (INRF); Service général de l'Enseignement supérieur et de la Recherche scientifique; University of Warsaw Botanic Garden; Białowieża National Park; Biology Division; Zest Lanka International (Private) Limited; Philippine Science High School-Eastern Visayas Campus; MYCOmmunity Applied Mycology; Biologicum; Patakis editions",
       "affiliationCountries": [
         "Algeria",
         "Australia",
@@ -61775,8 +61775,8 @@
       "matchedStaffGroups": {},
       "academicStaffMatchMethod": "author indexed-name last name plus first-initial match",
       "quartileSource": "Scopus CiteScore",
-      "sciNamesChecked": true,
-      "crossrefChecked": true
+      "crossrefChecked": true,
+      "sciNamesChecked": true
     },
     {
       "id": "2-s2.0-105054893840",
@@ -61905,7 +61905,7 @@
       "quartileSource": "Scopus CiteScore",
       "volume": "14",
       "issue": "11",
-      "pages": "e0094426",
+      "articleNumber": "e00944-26",
       "crossrefChecked": true,
       "titleItalics": [
         "in silico",
@@ -62277,6 +62277,271 @@
       "quartileSource": "Scopus CiteScore",
       "crossrefChecked": true,
       "sciNamesChecked": true
+    },
+    {
+      "id": "2-s2.0-105057299412",
+      "year": 2026,
+      "title": "Konjac glucomannan/pectin composite films enriched with essential oil for chili preservation",
+      "doi": "10.1038/s41598-026-67607-6",
+      "journal": "Scientific Reports",
+      "sourceId": "21100200805",
+      "issn": "",
+      "eIssn": "20452322",
+      "quartile": "Q1",
+      "quartileYear": "2026",
+      "citeScore": "7.5",
+      "citeScorePercentile": "88",
+      "citations": 0,
+      "authors": [
+        "Pothisarn T.",
+        "Nawakitphaitoon K.",
+        "Petchsawang P.",
+        "Pongpiachan S.",
+        "Khruengsai S.",
+        "Juntasiri P.",
+        "Sripahco T.",
+        "Soykeabkaew N.",
+        "Pripdeevech P."
+      ],
+      "matchedStaff": [
+        "Assoc. Prof. Dr. Nattakan Soykeabkaew",
+        "Assoc. Prof. Dr. Patcharee Pripdeevech"
+      ],
+      "affiliation": "Mae Fah Luang University; National Institute of Development Administration; National Astronomical Research Institute of Thailand",
+      "affiliationCountries": [
+        "Thailand"
+      ],
+      "status": "verified",
+      "reviewReason": "Matched by affiliation-wide School of Science query",
+      "schoolAffiliationVerified": true,
+      "schoolAffiliationScope": "School of Science, Mae Fah Luang University",
+      "schoolFilterEvidence": "Matched by Scopus query: AFFIL(\"Mae Fah Luang University\") AND AFFIL(\"School of Science\")",
+      "type": "Article",
+      "sdgs": [
+        {
+          "code": "SDG 9",
+          "label": "Industry, Innovation and Infrastructure",
+          "matchedTerms": [
+            "composite"
+          ]
+        }
+      ],
+      "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
+      "matchedStaffRoles": {
+        "Assoc. Prof. Dr. Patcharee Pripdeevech": "corresponding_author",
+        "Assoc. Prof. Dr. Nattakan Soykeabkaew": "co_author"
+      },
+      "matchedStaffGroups": {
+        "Assoc. Prof. Dr. Patcharee Pripdeevech": "APC",
+        "Assoc. Prof. Dr. Nattakan Soykeabkaew": "MSE"
+      },
+      "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
+      "quartileSource": "Scopus CiteScore",
+      "volume": "16",
+      "issue": "1",
+      "articleNumber": "38670",
+      "crossrefChecked": true,
+      "sciNamesChecked": true
+    },
+    {
+      "id": "2-s2.0-105058107774",
+      "year": 2026,
+      "title": "High Strength Bio-Foams of Cassava Starch/Wheat Gluten Blends by Microwave Processing",
+      "doi": "10.14416/j.asep.2025.10.004",
+      "journal": "Applied Science and Engineering Progress",
+      "sourceId": "21100939572",
+      "issn": "26729156",
+      "eIssn": "26730421",
+      "quartile": "Q2",
+      "quartileYear": "2026",
+      "citeScore": "3.8",
+      "citeScorePercentile": "66",
+      "citations": 0,
+      "authors": [
+        "Klayya S.",
+        "Pattanawongkun P.",
+        "Thanomsilp C.",
+        "Soykeabkaew N.",
+        "Duangphet S.",
+        "Intatha U."
+      ],
+      "matchedStaff": [
+        "Assoc. Prof. Dr. Nattakan Soykeabkaew",
+        "Asst. Prof. Dr. Chuleeporn Thanomsilp",
+        "Asst. Prof. Dr. Sitthi Duangphet",
+        "Asst. Prof. Dr. Uraiwan Intatha"
+      ],
+      "affiliation": "Mae Fah Luang University",
+      "affiliationCountries": [
+        "Thailand"
+      ],
+      "status": "verified",
+      "reviewReason": "Matched by affiliation-wide School of Science query",
+      "schoolAffiliationVerified": true,
+      "schoolAffiliationScope": "School of Science, Mae Fah Luang University",
+      "schoolFilterEvidence": "Matched by Scopus query: AFFIL(\"Mae Fah Luang University\") AND AFFIL(\"School of Science\")",
+      "type": "Article",
+      "sdgs": [
+        {
+          "code": "SDG 9",
+          "label": "Industry, Innovation and Infrastructure",
+          "matchedTerms": [
+            "engineering"
+          ]
+        }
+      ],
+      "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
+      "matchedStaffRoles": {
+        "Asst. Prof. Dr. Chuleeporn Thanomsilp": "co_author",
+        "Assoc. Prof. Dr. Nattakan Soykeabkaew": "corresponding_author",
+        "Asst. Prof. Dr. Sitthi Duangphet": "co_author",
+        "Asst. Prof. Dr. Uraiwan Intatha": "co_author"
+      },
+      "matchedStaffGroups": {
+        "Asst. Prof. Dr. Chuleeporn Thanomsilp": "APC",
+        "Assoc. Prof. Dr. Nattakan Soykeabkaew": "MSE",
+        "Asst. Prof. Dr. Sitthi Duangphet": "MSE",
+        "Asst. Prof. Dr. Uraiwan Intatha": "MSE"
+      },
+      "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
+      "quartileSource": "Scopus CiteScore",
+      "volume": "19",
+      "issue": "2",
+      "articleNumber": "7955",
+      "crossrefChecked": true,
+      "sciNamesChecked": true
+    },
+    {
+      "id": "2-s2.0-105056432993",
+      "year": 2026,
+      "title": "Introduction of Lasiolepiota (Agaricaceae), a new genus with two new species from Laos and Thailand",
+      "doi": "10.3897/mycokeys.142.201080",
+      "journal": "Mycokeys",
+      "sourceId": "21100414384",
+      "issn": "13144057",
+      "eIssn": "13144049",
+      "quartile": "Q1",
+      "quartileYear": "2026",
+      "citeScore": "4.5",
+      "citeScorePercentile": "80",
+      "citations": 0,
+      "authors": [
+        "Sysouphanthong P.",
+        "Wisitrassameewong K.",
+        "Liu Y.S.",
+        "Tangthirasunun N.",
+        "Vellinga E.C.",
+        "Thongklang N."
+      ],
+      "matchedStaff": [
+        "Ajarn Dr. Naritsada Thongklang"
+      ],
+      "affiliation": "University of California, Berkeley; King Mongkut's Institute of Technology Ladkrabang; Faculty of Science, Mahidol University; Thailand National Science and Technology Development Agency; Mae Fah Luang University; Yibin University; Ministry of Agriculture and Forestry",
+      "affiliationCountries": [
+        "China",
+        "Laos",
+        "Thailand",
+        "United States"
+      ],
+      "status": "verified",
+      "reviewReason": "Matched by affiliation-wide School of Science query",
+      "schoolAffiliationVerified": true,
+      "schoolAffiliationScope": "School of Science, Mae Fah Luang University",
+      "schoolFilterEvidence": "Matched by Scopus query: AFFIL(\"Mae Fah Luang University\") AND AFFIL(\"School of Science\")",
+      "type": "Article",
+      "sdgs": [
+        {
+          "code": "SDG 15",
+          "label": "Life on Land",
+          "matchedTerms": [
+            "species"
+          ]
+        }
+      ],
+      "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
+      "matchedStaffRoles": {
+        "Ajarn Dr. Naritsada Thongklang": "corresponding_author"
+      },
+      "matchedStaffGroups": {
+        "Ajarn Dr. Naritsada Thongklang": "Bio"
+      },
+      "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
+      "quartileSource": "Scopus CiteScore",
+      "issue": "142",
+      "pages": "317-333",
+      "crossrefChecked": true,
+      "sciNamesChecked": true
+    },
+    {
+      "id": "2-s2.0-105056416470",
+      "year": 2026,
+      "title": "Microfungi associated with Azadirachta (Meliaceae, Sapindales): New species, new records, and a global checklist",
+      "doi": "10.3897/mycokeys.142.208876",
+      "journal": "Mycokeys",
+      "sourceId": "21100414384",
+      "issn": "13144057",
+      "eIssn": "13144049",
+      "quartile": "Q1",
+      "quartileYear": "2026",
+      "citeScore": "4.5",
+      "citeScorePercentile": "80",
+      "citations": 0,
+      "authors": [
+        "Madagammana A.D.",
+        "Bhunjun C.S.",
+        "Phukhamsakda C.",
+        "Dai D.Q.",
+        "Ali S.",
+        "Karunarathna S.C.",
+        "Hyde K.D.",
+        "Wang H."
+      ],
+      "matchedStaff": [
+        "Adjunct Prof. Dr. Kevin Hyde",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun"
+      ],
+      "affiliation": "College of Sciences; King Faisal University; Helmholtz Centre for Infection Research (HZI); Kunming Institute of Botany; Zhongkai University of Agriculture and Engineering; Mae Fah Luang University; Qujing Normal University; National Institute of Fundamental Studies, Sri Lanka; Mushroom Research Foundation",
+      "affiliationCountries": [
+        "China",
+        "Germany",
+        "Saudi Arabia",
+        "Sri Lanka",
+        "Thailand"
+      ],
+      "status": "verified",
+      "reviewReason": "Matched by affiliation-wide School of Science query",
+      "schoolAffiliationVerified": true,
+      "schoolAffiliationScope": "School of Science, Mae Fah Luang University",
+      "schoolFilterEvidence": "Matched by Scopus query: AFFIL(\"Mae Fah Luang University\") AND AFFIL(\"School of Science\")",
+      "type": "Article",
+      "sdgs": [
+        {
+          "code": "SDG 15",
+          "label": "Life on Land",
+          "matchedTerms": [
+            "species"
+          ]
+        }
+      ],
+      "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
+      "matchedStaffRoles": {
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
+      },
+      "matchedStaffGroups": {
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+      },
+      "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
+      "quartileSource": "Scopus CiteScore",
+      "issue": "142",
+      "pages": "1-41",
+      "crossrefChecked": true,
+      "sciNamesChecked": true,
+      "titleSciNames": [
+        "Azadirachta"
+      ],
+      "titleHtml": "Microfungi associated with <i>Azadirachta</i> (Meliaceae, Sapindales): New species, new records, and a global checklist"
     }
   ]
 }

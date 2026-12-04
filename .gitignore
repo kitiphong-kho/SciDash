@@ -7,3 +7,7 @@ scidash-dashboard-*.png
 data/
 logs/
 .DS_Store
+
+# Google service account keys must never be committed
+*service-account*.json
+*-sa-key*.json

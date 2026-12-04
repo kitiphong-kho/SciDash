@@ -14,32 +14,101 @@ account's email (Editor access) -- this script does not create either.
 """
 import json
 import os
+import urllib.parse
 
 SHEET_TAB = os.environ.get("GOOGLE_SHEET_TAB", "Publications")
 COLUMNS = (
-    "id", "year", "title", "journal", "type", "doi", "citations",
-    "quartile", "citeScore", "authors", "matchedStaff", "matchedStaffGroups",
-    "sdgs", "status", "affiliation",
+    "id", "year", "title", "journal", "volume", "issue", "pages", "articleNumber",
+    "type", "doi", "doiUrl", "citations", "quartile", "quartileYear", "citeScore",
+    "citeScorePercentile", "authors", "matchedStaff", "authorRoles", "matchedStaffGroups",
+    "internationalCoauthor", "affiliationCountries", "sdgs", "status", "affiliation",
+    "apaCitation",
 )
+ROLE_LABELS = {
+    "first_author": "First author",
+    "corresponding_author": "Corresponding author",
+    "co_author": "Co-author",
+}
+
+
+def _doi_url(doi):
+    # Keep the same characters unescaped as encodeURIComponent in app.js.
+    if not doi:
+        return ""
+    return "https://doi.org/" + urllib.parse.quote(str(doi).strip(), safe="/!*'()")
+
+
+def _apa_author(name):
+    """Scopus indexed names look like "Ma Y.H."; APA wants "Ma, Y. H."."""
+    name = str(name or "").strip()
+    if " " not in name:
+        return name
+    surname, raw_initials = name.rsplit(" ", 1)
+    initials = " ".join(f"{part.strip()}." for part in raw_initials.split(".") if part.strip())
+    return f"{surname}, {initials}" if initials else surname
+
+
+def _apa_author_list(authors):
+    names = [n for n in (_apa_author(a) for a in authors or []) if n]
+    if not names:
+        return ""
+    if len(names) == 1:
+        return names[0]
+    if len(names) <= 20:
+        return f"{', '.join(names[:-1])}, & {names[-1]}"
+    return f"{', '.join(names[:19])}, . . . {names[-1]}"
+
+
+# Same rules as formatApaCitation in app.js (plain text; Sheets cells carry no italics).
+def _apa_citation(publication):
+    year = f"({publication['year']})." if publication.get("year") else "(n.d.)."
+    title = f"{str(publication['title']).rstrip('.')}." if publication.get("title") else ""
+
+    source = publication.get("journal") or ""
+    if publication.get("volume"):
+        source += f", {publication['volume']}"
+        if publication.get("issue"):
+            source += f"({publication['issue']})"
+    if publication.get("pages"):
+        source += f", {str(publication['pages']).replace('-', '–', 1)}"
+    elif publication.get("articleNumber"):
+        source += f", Article {publication['articleNumber']}"
+    source = f"{source}." if source else ""
+
+    parts = [_apa_author_list(publication.get("authors")), year, title, source, _doi_url(publication.get("doi"))]
+    return " ".join(part for part in parts if part)
 
 
 def _row_for(publication):
+    roles = publication.get("matchedStaffRoles") or {}
+    countries = publication.get("affiliationCountries") or []
     return [
         publication.get("id", ""),
         publication.get("year", ""),
         publication.get("title", ""),
         publication.get("journal", ""),
+        publication.get("volume", ""),
+        publication.get("issue", ""),
+        publication.get("pages", ""),
+        publication.get("articleNumber", ""),
         publication.get("type", ""),
         publication.get("doi", ""),
+        _doi_url(publication.get("doi")),
         publication.get("citations", 0),
         publication.get("quartile", ""),
+        publication.get("quartileYear", ""),
         publication.get("citeScore", ""),
+        publication.get("citeScorePercentile", ""),
         "; ".join(publication.get("authors", []) or []),
         "; ".join(publication.get("matchedStaff", []) or []),
+        "; ".join(f"{name}: {ROLE_LABELS.get(role, role)}" for name, role in roles.items()),
         "; ".join(sorted(set((publication.get("matchedStaffGroups") or {}).values()))),
+        ("yes" if any(str(c).lower() != "thailand" for c in countries) else "no") if countries else "",
+        "; ".join(countries),
         "; ".join(sdg.get("code", "") for sdg in publication.get("sdgs", []) or [] if isinstance(sdg, dict)),
         publication.get("status", ""),
         publication.get("affiliation", ""),
+        _apa_citation(publication),
     ]
 
 

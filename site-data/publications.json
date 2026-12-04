@@ -413,7 +413,7 @@
     "Material Science and Engineering": "https://science.mfu.ac.th/en/sci-staff/sci-academic-staff/sci-staff-material-and-enginee.html",
     "Computational Science": "https://science.mfu.ac.th/en/sci-staff/sci-academic-staff/sci-staff-computational-science.html"
   },
-  "lastSyncedAt": "2026-12-01T20:06:20.343942+00:00",
+  "lastSyncedAt": "2026-12-04T09:28:44.419008+00:00",
   "lastFullSyncAt": "2026-10-20T15:45:51.132940+00:00",
   "lastSyncMode": "incremental",
   "lastSyncDateRange": "2025-2026",
@@ -859,12 +859,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -1164,7 +1164,7 @@
       "quartileYear": "2026",
       "citeScore": "8.1",
       "citeScorePercentile": "87",
-      "citations": 0,
+      "citations": 1,
       "authors": [
         "Thoe E.S.",
         "Tan H.D.",
@@ -1740,12 +1740,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -2411,13 +2411,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Pattana Kakumyan": "co_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Pattana Kakumyan": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -2669,12 +2669,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -3473,12 +3473,12 @@
       "sdgs": [],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -3548,13 +3548,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Natsaran Saichana": "co_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Natsaran Saichana": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -3737,12 +3737,12 @@
       "sdgs": [],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -5061,13 +5061,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Pattana Kakumyan": "corresponding_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Pattana Kakumyan": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -6413,13 +6413,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Pattana Kakumyan": "co_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Pattana Kakumyan": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -6859,13 +6859,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Natsaran Saichana": "co_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Natsaran Saichana": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -7530,13 +7530,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Natsaran Saichana": "co_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Natsaran Saichana": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -8315,12 +8315,12 @@
       "sdgs": [],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -8650,12 +8650,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -8730,13 +8730,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Ruvishika Jayawardena": "co_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Ruvishika Jayawardena": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -8804,12 +8804,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -9220,12 +9220,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author"
       },
       "matchedStaffGroups": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -9353,7 +9353,7 @@
       "quartileYear": "2025",
       "citeScore": "6.4",
       "citeScorePercentile": "87",
-      "citations": 4,
+      "citations": 5,
       "authors": [
         "Banerjee S.",
         "Jaidee W.",
@@ -9466,13 +9466,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Pattana Kakumyan": "co_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Pattana Kakumyan": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -9935,12 +9935,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author"
       },
       "matchedStaffGroups": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -10157,7 +10157,7 @@
       "quartileYear": "2024",
       "citeScore": "46.0",
       "citeScorePercentile": "99",
-      "citations": 14,
+      "citations": 15,
       "authors": [
         "Lu L.",
         "Karunarathna S.C.",
@@ -10235,7 +10235,7 @@
       "quartileYear": "2024",
       "citeScore": "46.0",
       "citeScorePercentile": "99",
-      "citations": 12,
+      "citations": 13,
       "authors": [
         "Li J.",
         "Zhao R.",
@@ -11348,13 +11348,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Assoc. Prof. Dr. Darunee Wattanasiriwech": "co_author",
-        "Assoc. Prof. Dr. Suthee Wattanasiriwech": "corresponding_author",
-        "Assoc. Prof. Dr. Nattakan Soykeabkaew": "co_author"
+        "Assoc. Prof. Dr. Nattakan Soykeabkaew": "co_author",
+        "Assoc. Prof. Dr. Suthee Wattanasiriwech": "corresponding_author"
       },
       "matchedStaffGroups": {
         "Assoc. Prof. Dr. Darunee Wattanasiriwech": "MSE",
-        "Assoc. Prof. Dr. Suthee Wattanasiriwech": "MSE",
-        "Assoc. Prof. Dr. Nattakan Soykeabkaew": "MSE"
+        "Assoc. Prof. Dr. Nattakan Soykeabkaew": "MSE",
+        "Assoc. Prof. Dr. Suthee Wattanasiriwech": "MSE"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -11453,12 +11453,12 @@
       "sdgs": [],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -11532,12 +11532,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author"
       },
       "matchedStaffGroups": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -11918,12 +11918,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -12820,13 +12820,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Pattana Kakumyan": "co_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Pattana Kakumyan": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -13860,12 +13860,12 @@
       "sdgs": [],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author"
       },
       "matchedStaffGroups": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -14089,7 +14089,7 @@
       "quartileYear": "2024",
       "citeScore": "46.0",
       "citeScorePercentile": "99",
-      "citations": 34,
+      "citations": 35,
       "authors": [
         "Cao B.",
         "Phurbu D.",
@@ -14389,7 +14389,7 @@
       "quartileYear": "2025",
       "citeScore": "8.7",
       "citeScorePercentile": "93",
-      "citations": 8,
+      "citations": 9,
       "authors": [
         "Absalan S.",
         "Armand A.",
@@ -15858,7 +15858,7 @@
       "quartileYear": "2025",
       "citeScore": "6.7",
       "citeScorePercentile": "81",
-      "citations": 17,
+      "citations": 18,
       "authors": [
         "Zhou Y.",
         "Zhang W.",
@@ -18291,7 +18291,7 @@
       "quartileYear": "2025",
       "citeScore": "8.7",
       "citeScorePercentile": "93",
-      "citations": 6,
+      "citations": 7,
       "authors": [
         "Han X.X.",
         "Phurbu D.",
@@ -18406,13 +18406,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Pattana Kakumyan": "co_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Pattana Kakumyan": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -19160,12 +19160,12 @@
       "sdgs": [],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -20049,12 +20049,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -20541,12 +20541,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author"
       },
       "matchedStaffGroups": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -21839,7 +21839,7 @@
       "quartileYear": "2024",
       "citeScore": "18.6",
       "citeScorePercentile": "98",
-      "citations": 47,
+      "citations": 48,
       "authors": [
         "Hongsanan S.",
         "Khuna S.",
@@ -22220,7 +22220,7 @@
         "Adjunct Prof. Dr. Kevin Hyde",
         "Ajarn Dr. Naritsada Thongklang"
       ],
-      "affiliation": "University of Electronic Science and Technology of China; King Saud University; Universität Wien; Universidade Estadual Paulista \"Júlio de Mesquita Filho\"; Universidade Federal do Rio de Janeiro; City University of Hong Kong; Universität Hamburg; Universidade Federal de Minas Gerais; Carleton University; Universidade Federal de Santa Catarina; College of Sciences; Universidade Federal de Pernambuco; Guizhou University; Chiang Mai University; Universidade Federal de Vicosa; Universidad de Alcalá; Universidade Federal do Rio Grande do Norte; Universitat Rovira i Virgili; Universität Greifswald; University of the Punjab; Uniwersytet Śląski w Katowicach; Universität Kassel; Uniwersytet Gdański; Universidade Federal de Lavras; University of Madras; Heilongjiang University; National Taiwan Ocean University; Universidade Federal Rural de Pernambuco; Universidade Federal de Mato Grosso do Sul; Federal University of Sergipe; Università degli Studi della Tuscia Viterbo; Kunming Institute of Botany; Universidade Federal do Piauí; Southwest Forestry University; Guizhou Normal University; Royal Botanic Gardens, Kew; Beijing Academy of Agriculture and Forestry Sciences; Zhongkai University of Agriculture and Engineering; Universidade Estadual de Feira de Santana; Thailand National Center for Genetic Engineering and Biotechnology; Dali University; Mae Fah Luang University; Institute of Biodiversity and Ecosystem Research at the Bulgarian Academy of Sciences; Luonnontieteellinen Keskusmuseo; Guizhou Institute of Technology; Qujing Normal University; Iranian Research Organization for Science and Technology; Birbal Sahni Institute of Palaeobotany; Agharkar Research Institute; National Institute of Fundamental Studies, Sri Lanka; Francisk Skorina Gomel State University; Władysław Szafer Institute of Botany of the Polish Academy of Sciences; University of the Philippines Visayas; Embrapa Milho e Sorgo; Universidade Federal do Agreste de Pernambuco; Uva Wellassa University; Gomel State Medical University; Prof. Ramkrishna More Arts, Commerce & Science College; Royal Botanic Gardens; Italian National Antarctic Museum (MNA); IUCN SSC Rusts and Smuts Specialist Group",
+      "affiliation": "University of Electronic Science and Technology of China; King Saud University; Universität Wien; Universidade Estadual Paulista \"Júlio de Mesquita Filho\"; Universidade Federal do Rio de Janeiro; City University of Hong Kong; Universität Hamburg; Universidade Federal de Minas Gerais; Carleton University; Universidade Federal de Santa Catarina; College of Sciences; Universidade Federal de Pernambuco; Guizhou University; Chiang Mai University; Universidade Federal de Vicosa; Universidad de Alcalá; Universidade Federal do Rio Grande do Norte; Universitat Rovira i Virgili; Universität Greifswald; University of the Punjab; Uniwersytet Śląski w Katowicach; Universität Kassel; Uniwersytet Gdański; Universidade Federal de Lavras; University of Madras; Heilongjiang University; National Taiwan Ocean University; Universidade Federal Rural de Pernambuco; Universidade Federal de Mato Grosso do Sul; Federal University of Sergipe; Università degli Studi della Tuscia Viterbo; Kunming Institute of Botany; Universidade Federal do Piauí; Southwest Forestry University; Guizhou Normal University; Beijing Academy of Agriculture and Forestry Sciences; Royal Botanic Gardens, Kew; Zhongkai University of Agriculture and Engineering; Universidade Estadual de Feira de Santana; Thailand National Center for Genetic Engineering and Biotechnology; Dali University; Mae Fah Luang University; Institute of Biodiversity and Ecosystem Research at the Bulgarian Academy of Sciences; Luonnontieteellinen Keskusmuseo; Guizhou Institute of Technology; Qujing Normal University; Iranian Research Organization for Science and Technology; Birbal Sahni Institute of Palaeobotany; Agharkar Research Institute; National Institute of Fundamental Studies, Sri Lanka; Francisk Skorina Gomel State University; Władysław Szafer Institute of Botany of the Polish Academy of Sciences; University of the Philippines Visayas; Embrapa Milho e Sorgo; Universidade Federal do Agreste de Pernambuco; Uva Wellassa University; Gomel State Medical University; Prof. Ramkrishna More Arts, Commerce & Science College; Royal Botanic Gardens; Italian National Antarctic Museum (MNA); IUCN SSC Rusts and Smuts Specialist Group",
       "affiliationCountries": [
         "Austria",
         "Belarus",
@@ -61280,13 +61280,13 @@
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
         "Asst. Prof. Dr. Pattana Kakumyan": "co_author",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "co_author"
       },
       "matchedStaffGroups": {
         "Asst. Prof. Dr. Pattana Kakumyan": "Bio",
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -61709,12 +61709,12 @@
       "sdgs": [],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -61962,12 +61962,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "corresponding_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",
@@ -62525,12 +62525,12 @@
       ],
       "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
       "matchedStaffRoles": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author",
-        "Adjunct Prof. Dr. Kevin Hyde": "co_author"
+        "Adjunct Prof. Dr. Kevin Hyde": "co_author",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "corresponding_author"
       },
       "matchedStaffGroups": {
-        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio",
-        "Adjunct Prof. Dr. Kevin Hyde": "Bio"
+        "Adjunct Prof. Dr. Kevin Hyde": "Bio",
+        "Ajarn Dr. Chitrabhanu Sharma Bhunjun": "Bio"
       },
       "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
       "quartileSource": "Scopus CiteScore",

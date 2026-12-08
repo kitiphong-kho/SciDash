@@ -14,7 +14,9 @@ browse/edit) if GOOGLE_SHEET_ID + service account credentials are configured
 
 Sync strategy:
   - First run ever (no site-data/publications.json yet) or `--full`: fetch
-    the full 5-year window.
+    the full 5-year window. The scheduled GitHub Actions runs on 1 Jan and
+    1 Jul are also full syncs, so papers older than the incremental window
+    still get refreshed citations and the final CiteScore released each June.
   - Otherwise (incremental, the normal scheduled case): only re-fetch the
     last 2 calendar years. This is enough to pick up newly indexed
     publications and refreshed citation counts without re-querying Scopus

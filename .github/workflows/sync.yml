@@ -2,7 +2,8 @@ name: Sync Scopus data
 
 on:
   schedule:
-    # 03:00 UTC on the 1st and 15th of every month = 10:00 Bangkok time
+    # 03:00 UTC on the 1st and 15th of every month = 10:00 Bangkok time.
+    # The 1 Jan and 1 Jul runs are full re-syncs (see "Run sync" below).
     - cron: "0 3 1,15 * *"
   workflow_dispatch:
     inputs:
@@ -34,7 +35,12 @@ jobs:
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
         run: |
           cd scripts
-          if [ "${{ inputs.full }}" = "true" ]; then
+          # Scheduled runs on 1 Jan and 1 Jul are full 5-year re-syncs so older
+          # papers (outside the 2-year incremental window) still get refreshed
+          # citations and the final CiteScore that Scopus releases each June.
+          today="$(date -u +%m-%d)"
+          if [ "${{ inputs.full }}" = "true" ] || { [ "${{ github.event_name }}" = "schedule" ] && { [ "$today" = "01-01" ] || [ "$today" = "07-01" ]; }; }; then
+            echo "Running full sync"
             python3 sync_scopus.py --full
           else
             python3 sync_scopus.py

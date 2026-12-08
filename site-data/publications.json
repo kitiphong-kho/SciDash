@@ -413,11 +413,11 @@
     "Material Science and Engineering": "https://science.mfu.ac.th/en/sci-staff/sci-academic-staff/sci-staff-material-and-enginee.html",
     "Computational Science": "https://science.mfu.ac.th/en/sci-staff/sci-academic-staff/sci-staff-computational-science.html"
   },
-  "lastSyncedAt": "2026-12-04T09:28:44.419008+00:00",
+  "lastSyncedAt": "2026-12-08T08:11:44.908056+00:00",
   "lastFullSyncAt": "2026-10-20T15:45:51.132940+00:00",
   "lastSyncMode": "incremental",
-  "lastSyncDateRange": "2025-2026",
-  "totalPublications": 967,
+  "lastSyncDateRange": "2025-2027",
+  "totalPublications": 968,
   "publications": [
     {
       "id": "2-s2.0-105033874976",
@@ -7559,7 +7559,7 @@
       "quartileYear": "2026",
       "citeScore": "4.5",
       "citeScorePercentile": "80",
-      "citations": 0,
+      "citations": 1,
       "authors": [
         "Aumentado H.D.R.",
         "Jayawardena R.S.",
@@ -11076,7 +11076,7 @@
       "quartileYear": "2025",
       "citeScore": "3.8",
       "citeScorePercentile": "53",
-      "citations": 7,
+      "citations": 8,
       "authors": [
         "Klayya S.",
         "Pripdeevech P.",
@@ -11130,7 +11130,7 @@
       "quartileYear": "2025",
       "citeScore": "1.9",
       "citeScorePercentile": "40",
-      "citations": 1,
+      "citations": 2,
       "authors": [
         "Khyaju S.",
         "Bera I.",
@@ -11636,7 +11636,7 @@
       "quartileYear": "2024",
       "citeScore": "46.0",
       "citeScorePercentile": "99",
-      "citations": 28,
+      "citations": 29,
       "authors": [
         "Dong W.",
         "Hyde K.D.",
@@ -11743,7 +11743,7 @@
         "Adjunct Prof. Dr. Kevin Hyde",
         "Asst. Prof. Dr. Ruvishika Jayawardena"
       ],
-      "affiliation": "University of Electronic Science and Technology of China; Goethe-Universität Frankfurt am Main; Shenzhen University; Uniwersytet Jagielloński; Banaras Hindu University; College of Sciences; Università degli Studi di Cagliari; Guizhou University; Chiang Mai University; Università degli Studi dell'Aquila; Universidade Federal de Vicosa; University of Wyoming; University of Calcutta; Sichuan Agricultural University; University of the Punjab; Uniwersytet Gdański; University of Hyderabad; College of Agriculture; University of Madras; Urmia University; Kunming Institute of Botany; University of Mysore; Linyi University; University of Kurdistan; National University of Uzbekistan named after Mirzo Ulugbek; Zhongkai University of Agriculture and Engineering; Dali University; Mae Fah Luang University; Faculty of Science; University of Mauritius; California State Polytechnic University, Humboldt; Technická univerzita vo Zvolene; Guizhou Institute of Technology; Ministry of Environment, Forest and Climate Change; Qujing Normal University; Isparta University of Applied Sciences; New Uzbekistan University; Władysław Szafer Institute of Botany of the Polish Academy of Sciences; University of the Philippines Visayas; Kerala Forest Research Institute; Guiyang Healthcare Vocational University; Associazione Micologica Bresadola",
+      "affiliation": "University of Electronic Science and Technology of China; Goethe-Universität Frankfurt am Main; Shenzhen University; Uniwersytet Jagielloński; College of Sciences; Università degli Studi di Cagliari; Guizhou University; Chiang Mai University; Università degli Studi dell'Aquila; Universidade Federal de Vicosa; University of Wyoming; University of Calcutta; Sichuan Agricultural University; University of the Punjab; Uniwersytet Gdański; University of Hyderabad; College of Agriculture; University of Madras; Urmia University; Kunming Institute of Botany; University of Mysore; Linyi University; Banaras Hindu University, Institute of Medical Sciences; University of Kurdistan; National University of Uzbekistan named after Mirzo Ulugbek; Zhongkai University of Agriculture and Engineering; Dali University; Mae Fah Luang University; Faculty of Science; University of Mauritius; California State Polytechnic University, Humboldt; Technická univerzita vo Zvolene; Guizhou Institute of Technology; Ministry of Environment, Forest and Climate Change; Qujing Normal University; Isparta University of Applied Sciences; New Uzbekistan University; Władysław Szafer Institute of Botany of the Polish Academy of Sciences; University of the Philippines Visayas; Kerala Forest Research Institute; Guiyang Healthcare Vocational University; Associazione Micologica Bresadola",
       "affiliationCountries": [
         "Brazil",
         "China",
@@ -12725,7 +12725,7 @@
       "quartileYear": "2025",
       "citeScore": "7.1",
       "citeScorePercentile": "99",
-      "citations": 11,
+      "citations": 12,
       "authors": [
         "Anatachodwanit A.",
         "Chanpirom S.",
@@ -13887,7 +13887,7 @@
       "quartileYear": "2024",
       "citeScore": "46.0",
       "citeScorePercentile": "99",
-      "citations": 16,
+      "citations": 17,
       "authors": [
         "Zhang J.Y.",
         "Hyde K.D.",
@@ -14089,7 +14089,7 @@
       "quartileYear": "2024",
       "citeScore": "46.0",
       "citeScorePercentile": "99",
-      "citations": 35,
+      "citations": 36,
       "authors": [
         "Cao B.",
         "Phurbu D.",
@@ -14990,7 +14990,7 @@
       "quartileYear": "2024",
       "citeScore": "46.0",
       "citeScorePercentile": "99",
-      "citations": 56,
+      "citations": 57,
       "authors": [
         "Sun Y.R.",
         "Hyde K.D.",
@@ -15196,7 +15196,7 @@
       "quartileYear": "2024",
       "citeScore": "46.0",
       "citeScorePercentile": "99",
-      "citations": 116,
+      "citations": 118,
       "authors": [
         "Liao C.",
         "Doilom M.",
@@ -17834,7 +17834,7 @@
       "quartileYear": "2025",
       "citeScore": "4.8",
       "citeScorePercentile": "80",
-      "citations": 5,
+      "citations": 6,
       "authors": [
         "Fallahi M.",
         "Armand A.",
@@ -18082,7 +18082,7 @@
       "quartileYear": "2025",
       "citeScore": "4.8",
       "citeScorePercentile": "80",
-      "citations": 10,
+      "citations": 11,
       "authors": [
         "Yang Y.",
         "Xiao Y.P.",
@@ -18774,7 +18774,7 @@
       "quartileYear": "2024",
       "citeScore": "18.6",
       "citeScorePercentile": "98",
-      "citations": 13,
+      "citations": 14,
       "authors": [
         "Karimi O.",
         "Hyde K.D.",
@@ -19618,7 +19618,7 @@
       "quartileYear": "2025",
       "citeScore": "4.8",
       "citeScorePercentile": "80",
-      "citations": 4,
+      "citations": 5,
       "authors": [
         "Liu X.",
         "Chen Q.",
@@ -21074,7 +21074,7 @@
       "quartileYear": "2024",
       "citeScore": "18.6",
       "citeScorePercentile": "98",
-      "citations": 7,
+      "citations": 8,
       "authors": [
         "Du H.Z.",
         "Chi M.F.",
@@ -21322,7 +21322,7 @@
       "quartileYear": "2025",
       "citeScore": "2.2",
       "citeScorePercentile": "60",
-      "citations": 9,
+      "citations": 10,
       "authors": [
         "Lu W.",
         "Alfagham A.T.",
@@ -21457,7 +21457,7 @@
       "quartileYear": "2024",
       "citeScore": "18.6",
       "citeScorePercentile": "98",
-      "citations": 17,
+      "citations": 18,
       "authors": [
         "Xiao X.J.",
         "Liu N.G.",
@@ -21533,7 +21533,7 @@
       "quartileYear": "2025",
       "citeScore": "3.2",
       "citeScorePercentile": "63",
-      "citations": 284,
+      "citations": 286,
       "authors": [
         "Rathnayaka A.R.",
         "Tennakoon D.S.",
@@ -21592,7 +21592,7 @@
       "quartileYear": "2025",
       "citeScore": "9.6",
       "citeScorePercentile": "91",
-      "citations": 15,
+      "citations": 16,
       "authors": [
         "Ekanayaka A.H.",
         "Karunarathna S.C.",
@@ -21924,7 +21924,7 @@
         "Ajarn Dr. Chitrabhanu Sharma Bhunjun",
         "Asst. Prof. Dr. Ruvishika Jayawardena"
       ],
-      "affiliation": "University of Chinese Academy of Sciences; University of Electronic Science and Technology of China; King Saud University; Shenzhen University; Banaras Hindu University; Guizhou University; Chiang Mai University; Zunyi Medical University; Kunming Institute of Botany; Jiangxi Agricultural University; Institute of Microbiology Chinese Academy of Sciences; Linyi University; Beijing Academy of Agriculture and Forestry Sciences; National University of Uzbekistan named after Mirzo Ulugbek; Zhongkai University of Agriculture and Engineering; Dali University; Mae Fah Luang University; Universidade Estadual de Goias; Qujing Normal University; Zunyi Normal University; New Uzbekistan University; University of the Philippines Visayas; Kerala Forest Research Institute; Mushroom Research Foundation; Navruz International Corp. LLC",
+      "affiliation": "University of Chinese Academy of Sciences; University of Electronic Science and Technology of China; King Saud University; Shenzhen University; Guizhou University; Chiang Mai University; Zunyi Medical University; Kunming Institute of Botany; Jiangxi Agricultural University; Institute of Microbiology Chinese Academy of Sciences; Linyi University; Banaras Hindu University, Institute of Medical Sciences; Beijing Academy of Agriculture and Forestry Sciences; National University of Uzbekistan named after Mirzo Ulugbek; Zhongkai University of Agriculture and Engineering; Dali University; Mae Fah Luang University; Universidade Estadual de Goias; Qujing Normal University; Zunyi Normal University; New Uzbekistan University; University of the Philippines Visayas; Kerala Forest Research Institute; Mushroom Research Foundation; Navruz International Corp. LLC",
       "affiliationCountries": [
         "Brazil",
         "China",
@@ -21980,7 +21980,7 @@
       "quartileYear": "2024",
       "citeScore": "18.6",
       "citeScorePercentile": "98",
-      "citations": 37,
+      "citations": 38,
       "authors": [
         "Wijesinghe S.N.",
         "Deng Y.L.",
@@ -62542,6 +62542,64 @@
         "Azadirachta"
       ],
       "titleHtml": "Microfungi associated with <i>Azadirachta</i> (Meliaceae, Sapindales): New species, new records, and a global checklist"
+    },
+    {
+      "id": "2-s2.0-105058875442",
+      "year": 2026,
+      "title": "Preliminary evaluation of the antimicrobial activity of crude extracts from the sooty mould fungus Capnodium coartatum",
+      "doi": "10.1556/038.2026.00295",
+      "journal": "Acta Phytopathologica Et Entomologica Hungarica",
+      "sourceId": "16645",
+      "issn": "02381249",
+      "eIssn": "15882691",
+      "quartile": "Q3",
+      "quartileYear": "2026",
+      "citeScore": "1.1",
+      "citeScorePercentile": "27",
+      "citations": 0,
+      "authors": [
+        "Chukeatirote E.",
+        "Pobsuwan P.",
+        "Pimkaew S.",
+        "Chomnunti P."
+      ],
+      "matchedStaff": [
+        "Asst. Prof. Dr. Ekachai Chukeatirote"
+      ],
+      "affiliation": "Mae Fah Luang University",
+      "affiliationCountries": [
+        "Thailand"
+      ],
+      "status": "verified",
+      "reviewReason": "Matched by affiliation-wide School of Science query",
+      "schoolAffiliationVerified": true,
+      "schoolAffiliationScope": "School of Science, Mae Fah Luang University",
+      "schoolFilterEvidence": "Matched by Scopus query: AFFIL(\"Mae Fah Luang University\") AND AFFIL(\"School of Science\")",
+      "type": "Article",
+      "sdgs": [
+        {
+          "code": "SDG 3",
+          "label": "Good Health and Well-being",
+          "matchedTerms": [
+            "antimicrobial"
+          ]
+        }
+      ],
+      "sdgMethod": "Rule-based keyword inference from title, journal, and publication type",
+      "matchedStaffRoles": {
+        "Asst. Prof. Dr. Ekachai Chukeatirote": "corresponding_author"
+      },
+      "matchedStaffGroups": {
+        "Asst. Prof. Dr. Ekachai Chukeatirote": "Bio"
+      },
+      "academicStaffMatchMethod": "overlaid from current academic staff Scopus queries by EID",
+      "quartileSource": "Scopus CiteScore",
+      "crossrefChecked": true,
+      "sciNamesChecked": true,
+      "titleSciNames": [
+        "Capnodium coartatum"
+      ],
+      "titleHtml": "Preliminary evaluation of the antimicrobial activity of crude extracts from the sooty mould fungus <i>Capnodium coartatum</i>"
     }
   ]
 }

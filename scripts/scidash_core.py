@@ -862,9 +862,10 @@ def parse_non_negative_int(value, default):
 
 
 def default_five_year_range():
-    end_year = datetime.now().year
-    start_year = end_year - 4
-    return f"{start_year}-{end_year}"
+    # Last 5 calendar years plus next year (articles in press with next
+    # year's cover date).
+    current_year = datetime.now().year
+    return f"{current_year - 4}-{current_year + 1}"
 
 
 def merge_publication(merged, publication, staff_name):

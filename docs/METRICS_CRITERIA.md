@@ -87,6 +87,12 @@
 
 การแก้ไขเกณฑ์ข้างต้นทุกครั้งต้องบันทึกที่นี่ (วันที่ / เกณฑ์ที่แก้ / เหตุผล)
 
+### 2026-12-08
+- **ดึงผลงานปีถัดไป (in press) และ Year range รองรับปีถัดไป** — ผู้ใช้ต้องการให้ SciDash รองรับปี 2027 และดึงบทความ in press ที่ Scopus มีข้อมูลแล้ว
+  - ช่วงปีที่ sync ขยายถึงปีถัดไป: incremental = ปีที่แล้ว ถึง ปีหน้า, full = 4 ปีก่อน ถึง ปีหน้า
+  - หน้าเว็บ: ตัวเลือก Year range มีถึงปีหน้าเสมอ แต่ช่วงเริ่มต้นยังเป็น 5 ปีล่าสุดถึงปีปัจจุบัน (ปีหน้าต้องเลือกเอง); กราฟ Publication Trend / SDGs Trend แสดงเฉพาะปีที่เลือก รวมปีที่ยังไม่มีผลงาน; KPI "records in ปี" ใช้ปีปลายของช่วงที่เลือก
+- **Full sync อัตโนมัติทุก 1 ม.ค. และ 1 ก.ค.** — เดิม incremental refresh แค่ 2 ปีล่าสุด ผลงานเก่ากว่านั้นค้าง citation และไม่ได้ CiteScore ค่าสุดท้ายที่ Scopus ประกาศราวเดือนมิถุนายน
+
 ### 2026-10-20
 - **เพิ่มข้อมูล volume/issue/pages สำหรับ export APA citation** (`scripts/scidash_core.py: extract_bibliographic_details`) — ผู้ใช้อยากเพิ่มปุ่ม export แบบ APA แต่ข้อมูลเดิมไม่มี volume/issue/page range เก็บไว้ (มีแค่ title/authors/journal/year/DOI) แก้โดยดึงฟิลด์เหล่านี้จาก response ของ Abstract Retrieval API ที่เรียกอยู่แล้วสำหรับ corresponding author (ไม่เพิ่ม API call ใหม่)
   - trade-off ที่ตกลงกันไว้: มีเฉพาะผลงานที่มี `matchedStaff` เท่านั้น (เหมือนข้อจำกัดเดิมของ corresponding author) แทนที่จะขยายไปทุกผลงานซึ่งจะเพิ่มเวลา sync และความเสี่ยงชน rate limit

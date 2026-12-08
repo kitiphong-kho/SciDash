@@ -23,6 +23,9 @@ Sync strategy:
     for years of history that will not change, keeping API usage small and
     bounded regardless of how much history has already accumulated.
 
+Both windows also include next calendar year, so articles in press that
+already carry next year's cover date are picked up early.
+
 Either way, publications are merged by Scopus EID, so nothing already
 stored is lost -- incremental runs only add/refresh the recent window.
 """
@@ -42,9 +45,10 @@ SNAPSHOT_PATH = ROOT / "site-data" / "publications.json"
 
 
 def incremental_date_range():
-    end_year = datetime.now().year
-    start_year = end_year - 1
-    return f"{start_year}-{end_year}"
+    # Last 2 calendar years plus next year, so articles in press that already
+    # carry next year's cover date are picked up as soon as Scopus indexes them.
+    current_year = datetime.now().year
+    return f"{current_year - 1}-{current_year + 1}"
 
 
 def load_existing_snapshot():

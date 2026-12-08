@@ -474,8 +474,11 @@ function populateYearRange(years) {
     return;
   }
 
+  // Always offer up to next year so articles in press with next year's
+  // cover date can be selected, even before any have been synced.
+  const currentYear = new Date().getFullYear();
   const minYear = Math.min(...years);
-  const maxYear = Math.max(...years);
+  const maxYear = Math.max(...years, currentYear + 1);
   const options = [];
   for (let year = maxYear; year >= minYear; year -= 1) {
     options.push(year);
@@ -485,9 +488,10 @@ function populateYearRange(years) {
   elements.yearFromFilter.innerHTML = optionsHtml;
   elements.yearToFilter.innerHTML = optionsHtml;
 
-  // Default to the last DEFAULT_YEAR_WINDOW years -- keeps the initial load
-  // fast and focused even as data accumulates across many more years.
-  defaultYearRange = { from: Math.max(minYear, maxYear - (DEFAULT_YEAR_WINDOW - 1)), to: maxYear };
+  // Default to the last DEFAULT_YEAR_WINDOW years ending at the current
+  // calendar year -- next year (articles in press) is opt-in.
+  const defaultTo = Math.min(maxYear, Math.max(minYear, currentYear));
+  defaultYearRange = { from: Math.max(minYear, defaultTo - (DEFAULT_YEAR_WINDOW - 1)), to: defaultTo };
   state.yearFrom = defaultYearRange.from;
   state.yearTo = defaultYearRange.to;
   syncYearRangeControls();
@@ -567,11 +571,23 @@ function calculateHIndex(items) {
   return h;
 }
 
+// Years shown on the trend charts: every year in the selected Year range,
+// including years with no publications (e.g. next year before any are out).
+function getChartYears() {
+  if (state.yearFrom !== null && state.yearTo !== null) {
+    const years = [];
+    for (let year = state.yearFrom; year <= state.yearTo; year += 1) years.push(year);
+    return years;
+  }
+  return [...new Set(publications.map((item) => item.year))].filter(Boolean).sort((a, b) => a - b);
+}
+
 function getTrend(items) {
-  const trend = new Map();
-  publications.forEach((item) => trend.set(item.year, 0));
-  items.forEach((item) => trend.set(item.year, (trend.get(item.year) || 0) + 1));
-  return [...trend.entries()].sort((a, b) => a[0] - b[0]).map(([year, count]) => ({ year, count }));
+  const trend = new Map(getChartYears().map((year) => [year, 0]));
+  items.forEach((item) => {
+    if (trend.has(item.year)) trend.set(item.year, trend.get(item.year) + 1);
+  });
+  return [...trend.entries()].map(([year, count]) => ({ year, count }));
 }
 
 function getQuartiles(items) {
@@ -583,7 +599,7 @@ function getQuartiles(items) {
 }
 
 function getSdgTrend(items) {
-  const years = [...new Set(publications.map((item) => item.year))].filter(Boolean).sort((a, b) => a - b);
+  const years = getChartYears();
   const totalByCode = new Map();
   const labelByCode = new Map();
   const countsByCode = new Map();
@@ -865,8 +881,10 @@ function renderKpis(items) {
   const internationalItems = items.filter(hasForeignCoauthorAffiliation);
   const ratio = items.length ? Math.round((q1Publications / items.length) * 100) : 0;
   const internationalRatio = items.length ? Math.round((internationalItems.length / items.length) * 100) : 0;
+  // "Latest year" is the end of the selected Year range, so the KPI never
+  // points at a year that is filtered out (e.g. next year's in-press papers).
   const years = publications.map((item) => item.year).filter(Boolean);
-  const latestYear = years.length ? Math.max(...years) : "-";
+  const latestYear = state.yearTo ?? (years.length ? Math.max(...years) : "-");
   const latestCount = items.filter((item) => item.year === latestYear).length;
 
   elements.totalPublications.textContent = items.length.toLocaleString("en-US");
